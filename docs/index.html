@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>node-pipeline · 节点流水线状态</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+         max-width: 860px; margin: 2rem auto; padding: 0 1rem; color: #1a1a1a;
+         background: #fafafa; line-height: 1.55; }
+  h1 { font-size: 1.4rem; margin-bottom: .2rem; }
+  .sub { color: #666; font-size: .9rem; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; background: #fff; }
+  th, td { border: 1px solid #ddd; padding: .45rem .6rem; text-align: left; font-size: .92rem; }
+  th { background: #f0f0f0; }
+  code { background: #f0f0f0; padding: .1rem .3rem; border-radius: 3px; font-size: .82rem; word-break: break-all; }
+  .warn { background: #fff7e0; border: 1px solid #e5c100; padding: .7rem 1rem; border-radius: 6px; }
+  .funnel { display: flex; gap: .5rem; flex-wrap: wrap; margin: 1rem 0; }
+  .funnel div { background: #fff; border: 1px solid #ddd; border-radius: 6px; padding: .5rem .8rem; }
+  .funnel b { display: block; font-size: 1.15rem; }
+  a { color: #0b5cad; }
+</style>
+</head>
+<body>
+<h1>节点流水线 · node-pipeline</h1>
+<p class="sub">每 2 小时自动运行一轮：抓取公开源 → 去重 → 存活验证 → ASN 分类 → 发布订阅。数据来自 <code>meta.json</code>，页面本身不做任何加工。</p>
+<p class="sub" id="updated">正在读取状态…</p>
+
+<div class="funnel" id="funnel"></div>
+
+<h2>订阅（固定地址，内容自动更新）</h2>
+<table>
+  <thead><tr><th>分类</th><th>节点数</th><th>Clash YAML</th><th>base64 URI</th></tr></thead>
+  <tbody id="cats"></tbody>
+</table>
+
+<div class="warn">
+  <b>一句实话：</b>流水线跑在 GitHub Actions 的海外机器上，存活和延迟都是<b>海外视角</b>实测的。
+  <b>国内能不能直连，从海外测不出来，本流水线不做这个验证</b>，请不要把这里的节点当作“已验证国内直连”。
+  家宽/原生的判定方法是 ip-api 浅筛加 ASN/机构复核，宁缺毋滥，机房 IP 不会标成家宽；
+  但任何自动判定都可能有个别误判，重要用途请自行复核出口。
+</div>
+
+<h2>方法</h2>
+<ul>
+  <li>只发布通过验证的节点：verify 模式下由代理内核（mihomo）真实转发一次请求，拿到响应才算活；prefilter 模式下至少通过 TCP 连通预筛（UDP 协议节点延后到内核验证）。</li>
+  <li>国家归属以 IP 的实际登记/运营商数据为准，不信节点名自称的国家（自称与归属不符的公开池很常见）。</li>
+  <li>第三大类（3A/3B）是家宽硬骨头：YAML 里内置了前置节点组（FRONT），家宽节点通过 dialer-proxy 经前置节点出网；base64 版无法表达链式，只含家宽节点直连。</li>
+</ul>
+
+<script>
+const RAW = "https://raw.githubusercontent.com/xzm1219311/node-pipeline/main/out/";
+const LABELS = {
+  "1a-us-home": "1A 美国家宽 + 原生",
+  "1b-other-home": "1B 其他国家家宽 + 原生",
+  "1c-dc": "1C 干净机房",
+  "1d-general": "1D 普通兜底",
+  "2-fast": "2 高速稳定",
+  "3a-us-home-chain": "3A 美国家宽硬骨头（链式）",
+  "3b-other-home-chain": "3B 其他家宽硬骨头（链式）"
+};
+fetch("meta.json").then(r => r.json()).then(m => {
+  document.getElementById("updated").textContent =
+    "上次更新：" + (m.updated_cst || m.updated_utc || "—") +
+    " · 模式：" + (m.mode || "—") +
+    " · 内核验证：" + (m.verify_ran ? "已运行" : "未运行") +
+    " · 链式：" + (m.chain_enabled ? "已启用" : "未启用") +
+    " · 单轮耗时：" + (m.runtime_sec || "—") + " 秒";
+  const f = m.funnel || {};
+  const items = [["原始抓取", f.raw], ["去重后", f.deduped],
+                 ["TCP 预筛存活", f.tcp_alive],
+                 ["内核验证存活", f.verified_alive], ["发布合计", f.published_total]];
+  document.getElementById("funnel").innerHTML = items
+    .filter(([_, v]) => v !== null && v !== undefined)
+    .map(([k, v]) => "<div>" + k + "<b>" + v + "</b></div>").join("");
+  const counts = m.counts || {};
+  document.getElementById("cats").innerHTML = Object.keys(LABELS).map(slug =>
+    "<tr><td>" + LABELS[slug] + "</td><td>" + (counts[slug] ?? "—") + "</td>" +
+    "<td><a href='" + RAW + slug + ".yaml'>YAML</a> <code>" + RAW + slug + ".yaml</code></td>" +
+    "<td><a href='" + RAW + slug + ".txt'>TXT</a> <code>" + RAW + slug + ".txt</code></td></tr>"
+  ).join("");
+}).catch(e => {
+  document.getElementById("updated").textContent = "状态读取失败（首轮数据可能尚未生成）：" + e;
+});
+</script>
+</body>
+</html>
