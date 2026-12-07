@@ -1,39 +1,10 @@
 proxies:
-- cipher: aes-256-gcm
-  name: JP | [951ms] shadowsocks-2072887529
-  password: '123456'
-  port: 5555
-  server: 8.216.14.94
+- name: JP | shadowsocks-2072887527
   type: ss
-  udp: true
-- name: JP | 🇯🇵 Japan 14
-  type: ss
-  server: 8.209.221.90
+  server: 8.216.16.102
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
-  udp: true
-- cipher: aes-256-gcm
-  name: JP | shadowsocks-2072887540
-  password: '123456'
-  port: 5555
-  server: 8.209.222.150
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP | [780ms] shadowsocks-2072887512
-  password: '123456'
-  port: 5555
-  server: 8.216.3.83
-  type: ss
-  udp: true
-- name: JP | 🇯🇵 Japan 17
-  type: ss
-  server: 47.245.42.226
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
 - cipher: aes-256-gcm
   name: JP | shadowsocks-2072887495
   password: '123456'
@@ -41,18 +12,46 @@ proxies:
   server: 8.216.9.15
   type: ss
   udp: true
+- cipher: aes-256-gcm
+  name: JP | shadowsocks-2072887480
+  password: '123456'
+  port: 5555
+  server: 8.216.6.19
+  type: ss
+  udp: true
+- name: JP | 🇯🇵 Japan 16
+  type: ss
+  server: 8.211.174.191
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- cipher: aes-256-gcm
+  name: JP | shadowsocks-2072887482
+  password: '123456'
+  port: 5555
+  server: 8.209.221.90
+  type: ss
+  udp: true
+- name: JP | 🇯🇵 Japan 26
+  type: ss
+  server: 8.209.222.150
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
 - name: JP | shadowsocks-2072887489
   type: ss
   server: 47.245.54.15
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
-- name: JP | 🇯🇵 Japan 34
-  type: ss
-  server: 8.209.199.75
-  port: 5555
-  cipher: aes-256-gcm
+- cipher: aes-256-gcm
+  name: JP | shadowsocks-2072887497
   password: '123456'
+  port: 5555
+  server: 8.209.221.183
+  type: ss
   udp: true
 - client-fingerprint: safari
   flow: xtls-rprx-vision
@@ -104,14 +103,14 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - JP | [951ms] shadowsocks-2072887529
-  - JP | 🇯🇵 Japan 14
-  - JP | shadowsocks-2072887540
-  - JP | [780ms] shadowsocks-2072887512
-  - JP | 🇯🇵 Japan 17
+  - JP | shadowsocks-2072887527
   - JP | shadowsocks-2072887495
+  - JP | shadowsocks-2072887480
+  - JP | 🇯🇵 Japan 16
+  - JP | shadowsocks-2072887482
+  - JP | 🇯🇵 Japan 26
   - JP | shadowsocks-2072887489
-  - JP | 🇯🇵 Japan 34
+  - JP | shadowsocks-2072887497
 - name: 3A 美国家宽硬骨头(链式)
   type: select
   proxies:
