@@ -268,15 +268,43 @@ proxies:
   type: vless
   udp: true
   uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- type: ss
-  name: DE | [467ms] 🇩🇪_德国 (82)
-  server: 89.127.3.124
+- type: vless
+  server: 212.17.225.65
   port: 443
-  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
-  cipher: 2022-blake3-chacha20-poly1305
   udp: true
-  tls: false
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  tls: true
+  servername: ger10.starmy.store
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
+    short-id: 7a0120ca0e48b68d
+  flow: xtls-rprx-vision
+  name: DE | [606ms] 德国_570C92
+- type: vless
+  name: FI | [1029ms] 🇫🇮_芬兰 (5)
+  server: 164.5.225.105
+  port: 443
+  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: 03e488t.es10.nodegate.club
+  sni: 03e488t.es10.nodegate.club
   skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: F-QRCTOgAul242ISSobCpwO8G6JGN0qeIdJdv60HIRo
+    short-id: bd35558b17a4930b
+- name: TW | [1449ms] 🇹🇼 台湾|@ripaojiedian
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  port: 443
+  type: anytls
+  password: 0324fbc29561
+  client-fingerprint: chrome
+  udp: true
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
 - name: TW | [1549ms] 🇹🇼 台湾3|@ripaojiedian
   server: er8u54dh.df6h451rh.xin
   port: 443
@@ -348,6 +376,17 @@ proxies:
   reality-opts:
     public-key: F-QRCTOgAul242ISSobCpwO8G6JGN0qeIdJdv60HIRo
     short-id: bd35558b17a4930b
+- name: 'DE | 🇩🇪[www.v2nodes.com] vless-DE-1... #1'
+  type: vless
+  server: 179.254.166.7
+  port: 443
+  uuid: a5ab68e6-705d-4df6-af68-a6968d11f0bb
+  network: grpc
+  tls: true
+  servername: slotsecondary.cleanfoodshop.org
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
 - name: DE | FR VLESS-12 | free-nodes
   type: vless
   server: us-tube-01.kolhoz.fuck-rkn.xyz
@@ -374,6 +413,18 @@ proxies:
     short-id: 761e084bfa7e0c78
   grpc-opts:
     grpc-service-name: 9de69a52a650
+- name: FI | 未知 VLESS-32 | free-nodes
+  type: vless
+  server: 164.5.225.125
+  port: 443
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  network: tcp
+  tls: true
+  servername: 55661dt.nl9.hopnode.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
 - name: DE | FR VLESS-03 | free-nodes
   type: vless
   server: 104.224.47.81
@@ -468,15 +519,19 @@ proxy-groups:
   - RU | vless-2109129139
   - RU | vless-2124009651
   - FR | vless-2118695531
-  - DE | [467ms] 🇩🇪_德国 (82)
+  - DE | [606ms] 德国_570C92
+  - FI | [1029ms] 🇫🇮_芬兰 (5)
+  - TW | [1449ms] 🇹🇼 台湾|@ripaojiedian
   - TW | [1549ms] 🇹🇼 台湾3|@ripaojiedian
   - FR | [1607ms] 🇫🇷_法国 (6)
   - HK | [1705ms] 🇭🇰 香港2|@ripaojiedian
   - TW | [1864ms] 🇹🇼 台湾2|@ripaojiedian
   - DE | [2084ms] 🇩🇪_德国 (79)
   - FI | [2373ms] 🇫🇮_芬兰 (8)
+  - 'DE | 🇩🇪[www.v2nodes.com] vless-DE-1... #1'
   - DE | FR VLESS-12 | free-nodes
   - DE | 未知 VLESS-19 | free-nodes
+  - FI | 未知 VLESS-32 | free-nodes
   - DE | FR VLESS-03 | free-nodes
   - DE | NL荷兰(mibei77.com 米贝节点分享) (6)
   - TW | 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4

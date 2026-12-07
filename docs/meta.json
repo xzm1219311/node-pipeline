@@ -1,24 +1,24 @@
 {
- "updated_utc": "2026-12-07T16:04:40Z",
- "updated_cst": "2026-12-08 00:04 CST",
+ "updated_utc": "2026-12-07T16:09:54Z",
+ "updated_cst": "2026-12-08 00:09 CST",
  "mode": "verify",
- "chain_enabled": false,
+ "chain_enabled": true,
  "verify_ran": true,
  "funnel": {
   "raw": 5381,
   "deduped": 1727,
-  "tcp_alive": 1537,
-  "verified_alive": 745,
-  "published_total": 627
+  "tcp_alive": 1536,
+  "verified_alive": 728,
+  "published_total": 616
  },
  "counts": {
   "1a-us-home": 3,
-  "1b-other-home": 36,
-  "1c-dc": 123,
+  "1b-other-home": 40,
+  "1c-dc": 112,
   "1d-general": 300,
-  "2-fast": 126,
+  "2-fast": 118,
   "3a-us-home-chain": 3,
-  "3b-other-home-chain": 36
+  "3b-other-home-chain": 40
  },
  "txt_skipped_no_uri": 0,
  "sources": [
@@ -73,7 +73,7 @@
    "parsed": 751
   }
  ],
- "runtime_sec": 134,
+ "runtime_sec": 139,
  "notes": [
   "流水线运行在 GitHub Actions 海外 runner 上：存活与延迟均为海外视角实测。",
   "国内直连可达性无法从海外实测，未做验证，请勿把本订阅当作已验证国内直连。",
