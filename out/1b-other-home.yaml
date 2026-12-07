@@ -39,20 +39,6 @@ proxies:
   udp: true
   uuid: fdfd03d4-ba56-477d-b76d-ed7076a8f747
 - client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: TR | vless-2120349758
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: C2aHjTW2xg_kF8Pd-f_FT1ovRxvo4E92EQSgcAVDIVI
-    short-id: 48a9ae8dcf5b68f5
-  server: 206.1.96.101
-  servername: cd1416t.fi20.nodegate.club
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
-- client-fingerprint: firefox
   name: TR | vless-2121157944
   network: tcp
   port: 443
@@ -268,34 +254,15 @@ proxies:
   type: vless
   udp: true
   uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- type: vless
-  server: 212.17.225.65
+- type: ss
+  name: DE | [467ms] 🇩🇪_德国 (82)
+  server: 89.127.3.124
   port: 443
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
+  cipher: 2022-blake3-chacha20-poly1305
   udp: true
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  tls: true
-  servername: ger10.starmy.store
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
-    short-id: 7a0120ca0e48b68d
-  flow: xtls-rprx-vision
-  name: DE | [606ms] 德国_570C92
-- type: vless
-  name: FI | [1029ms] 🇫🇮_芬兰 (5)
-  server: 164.5.225.105
-  port: 443
-  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: 03e488t.es10.nodegate.club
-  sni: 03e488t.es10.nodegate.club
+  tls: false
   skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: F-QRCTOgAul242ISSobCpwO8G6JGN0qeIdJdv60HIRo
-    short-id: bd35558b17a4930b
 - name: TW | [1449ms] 🇹🇼 台湾|@ripaojiedian
   server: mfjh645drfj1dr6j5.df6h451rh.xin
   port: 443
@@ -361,21 +328,6 @@ proxies:
   reality-opts:
     public-key: 2xM5VDhb-h96TPPJ68J9oTt8PI6bBPGT7Alz0N60qlw
     short-id: c0129ed0f372d951
-- type: vless
-  name: FI | [2373ms] 🇫🇮_芬兰 (8)
-  server: 03e488t.es10.nodegate.club
-  port: 443
-  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: 03e488t.es10.nodegate.club
-  sni: 03e488t.es10.nodegate.club
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: F-QRCTOgAul242ISSobCpwO8G6JGN0qeIdJdv60HIRo
-    short-id: bd35558b17a4930b
 - name: 'DE | 🇩🇪[www.v2nodes.com] vless-DE-1... #1'
   type: vless
   server: 179.254.166.7
@@ -502,7 +454,6 @@ proxy-groups:
   - TR | vless-2090079992
   - KZ | vless-2116255591
   - TR | vless-2118455974
-  - TR | vless-2120349758
   - TR | vless-2121157944
   - JP | vless-2117070439
   - JP | vless-2116806706
@@ -519,15 +470,13 @@ proxy-groups:
   - RU | vless-2109129139
   - RU | vless-2124009651
   - FR | vless-2118695531
-  - DE | [606ms] 德国_570C92
-  - FI | [1029ms] 🇫🇮_芬兰 (5)
+  - DE | [467ms] 🇩🇪_德国 (82)
   - TW | [1449ms] 🇹🇼 台湾|@ripaojiedian
   - TW | [1549ms] 🇹🇼 台湾3|@ripaojiedian
   - FR | [1607ms] 🇫🇷_法国 (6)
   - HK | [1705ms] 🇭🇰 香港2|@ripaojiedian
   - TW | [1864ms] 🇹🇼 台湾2|@ripaojiedian
   - DE | [2084ms] 🇩🇪_德国 (79)
-  - FI | [2373ms] 🇫🇮_芬兰 (8)
   - 'DE | 🇩🇪[www.v2nodes.com] vless-DE-1... #1'
   - DE | FR VLESS-12 | free-nodes
   - DE | 未知 VLESS-19 | free-nodes
