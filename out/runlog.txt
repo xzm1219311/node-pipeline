@@ -1,24 +1,24 @@
-[16:11:28] source Au1rxx-isp: 92 parsed
-[16:11:28] source OgdenThomas-us-resi: 20 parsed
-[16:11:29] source oversizexl-FreeSubsCheck: 90 parsed
-[16:11:29] source 0xRadikal-top100: 100 parsed
-[16:11:30] source Au1rxx-full: 1768 parsed
-[16:11:30] source wzmwayne-aio: 777 parsed
-[16:11:31] source nodesradar: 500 parsed
-[16:11:31] source node-sub-zixf: 768 parsed
-[16:11:31] source Barabama-clash: 515 parsed
-[16:11:31] source Barabama-merged: 751 parsed
-[16:11:31] raw=5381 deduped=1727
-[16:11:40] tcp prefilter alive=1531
-[16:12:41] ip-api records: 1488/1490
-[16:12:42] mihomo up, testing 1727 proxies
-[16:13:44] mihomo verify done: 725/1727 alive
-[16:13:44] chain front pool: 8 nodes
-[16:13:44] category 1a-us-home: 3
-[16:13:44] category 1b-other-home: 37
-[16:13:44] category 1c-dc: 108
-[16:13:44] category 1d-general: 300
-[16:13:44] category 2-fast: 119
-[16:13:44] category 3a-us-home-chain: 3
-[16:13:44] category 3b-other-home-chain: 37
-[16:13:44] done in 135s
+[17:26:01] source Au1rxx-isp: 91 parsed
+[17:26:01] source OgdenThomas-us-resi: 20 parsed
+[17:26:01] source oversizexl-FreeSubsCheck: 90 parsed
+[17:26:01] source 0xRadikal-top100: 100 parsed
+[17:26:03] source Au1rxx-full: 1759 parsed
+[17:26:03] source wzmwayne-aio: 777 parsed
+[17:26:04] source nodesradar: 500 parsed
+[17:26:04] source node-sub-zixf: 768 parsed
+[17:26:04] source Barabama-clash: 515 parsed
+[17:26:05] source Barabama-merged: 751 parsed
+[17:26:05] raw=5371 deduped=1724
+[17:26:15] tcp prefilter alive=1524
+[17:27:15] ip-api records: 1483/1485
+[17:27:16] mihomo up, testing 1724 proxies
+[17:28:15] mihomo verify done: 723/1724 alive
+[17:28:15] chain front pool: 8 nodes
+[17:28:15] category 1a-us-home: 3
+[17:28:15] category 1b-other-home: 35
+[17:28:15] category 1c-dc: 119
+[17:28:15] category 1d-general: 300
+[17:28:15] category 2-fast: 125
+[17:28:15] category 3a-us-home-chain: 3
+[17:28:15] category 3b-other-home-chain: 35
+[17:28:15] done in 133s

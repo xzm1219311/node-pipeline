@@ -27,7 +27,7 @@ proxies:
   type: vless
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-- name: US | 🇭🇰 Hong Kong 25
+- name: US | 🇭🇰 Hong Kong 26
   type: vmess
   server: 154.37.223.56
   port: 52080
@@ -46,6 +46,6 @@ proxy-groups:
   proxies:
   - US | vless-2115983729
   - US | vless-2115983736
-  - US | 🇭🇰 Hong Kong 25
+  - US | 🇭🇰 Hong Kong 26
 rules:
 - MATCH,1A 美国家宽+原生

@@ -1,11 +1,4 @@
 proxies:
-- cipher: chacha20-ietf-poly1305
-  name: JP | shadowsocks-2111155188
-  password: 86d13a1c9e334f6b9e0373de70c51847
-  port: 1080
-  server: 172.237.13.73
-  type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: JP | shadowsocks-2072887540
   password: '123456'
@@ -13,19 +6,12 @@ proxies:
   server: 8.209.222.150
   type: ss
   udp: true
-- name: JP | 🇯🇵 Japan 14
-  type: ss
-  server: 8.211.174.191
-  port: 5555
-  cipher: aes-256-gcm
+- cipher: aes-256-gcm
+  name: JP | shadowsocks-2072887480
   password: '123456'
-  udp: true
-- name: JP | 🇯🇵 Japan 34
-  type: ss
-  server: 8.209.199.75
   port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  server: 8.216.6.19
+  type: ss
   udp: true
 - cipher: aes-256-gcm
   name: JP | shadowsocks-2072887497
@@ -35,13 +21,27 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP | [951ms] shadowsocks-2072887529
+  name: JP | [780ms] shadowsocks-2072887512
   password: '123456'
   port: 5555
-  server: 8.216.14.94
+  server: 8.216.3.83
   type: ss
   udp: true
-- name: JP | 🇯🇵 Japan 27
+- name: JP | 🇯🇵 Japan 14
+  type: ss
+  server: 8.209.221.90
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: JP | 🇯🇵 Japan 16
+  type: ss
+  server: 8.211.174.191
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: JP | 🇯🇵 Japan 38
   type: ss
   server: 47.245.32.129
   port: 5555
@@ -49,10 +49,10 @@ proxies:
   password: '123456'
   udp: true
 - cipher: aes-256-gcm
-  name: JP | shadowsocks-2072887499
+  name: JP | shadowsocks-2072887495
   password: '123456'
   port: 5555
-  server: 8.216.15.30
+  server: 8.216.9.15
   type: ss
   udp: true
 - client-fingerprint: firefox
@@ -113,7 +113,7 @@ proxies:
   dialer-proxy: FRONT
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: JP | vless-2117070439
+  name: JP | vless-2118637162
   network: tcp
   port: 443
   reality-opts:
@@ -141,9 +141,24 @@ proxies:
   udp: true
   uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
   dialer-proxy: FRONT
-- client-fingerprint: firefox
+- client-fingerprint: safari
   flow: xtls-rprx-vision
-  name: SG | vless-2117241062
+  name: SG | vless-2122177338
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: i1RINvRzTeUwhv7zCWd6Id3VoNPy1EwDu23HvoFFaBI
+    short-id: 05fcabc8f30a6969
+  server: 163.128.98.55
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 93e7a613-4c5a-432f-82c1-032535311a2a
+  dialer-proxy: FRONT
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: SG | vless-2118148537
   network: tcp
   port: 443
   reality-opts:
@@ -170,21 +185,6 @@ proxies:
   type: vless
   udp: true
   uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
-  dialer-proxy: FRONT
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: SG | vless-2122177338
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: i1RINvRzTeUwhv7zCWd6Id3VoNPy1EwDu23HvoFFaBI
-    short-id: 05fcabc8f30a6969
-  server: 163.128.98.55
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 93e7a613-4c5a-432f-82c1-032535311a2a
   dialer-proxy: FRONT
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
@@ -329,15 +329,19 @@ proxies:
   udp: true
   uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
   dialer-proxy: FRONT
-- type: ss
-  name: DE | [467ms] 🇩🇪_德国 (82)
-  server: 89.127.3.124
+- type: vless
+  server: 212.17.225.65
   port: 443
-  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
-  cipher: 2022-blake3-chacha20-poly1305
   udp: true
-  tls: false
-  skip-cert-verify: false
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  tls: true
+  servername: ger10.starmy.store
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
+    short-id: 7a0120ca0e48b68d
+  flow: xtls-rprx-vision
+  name: DE | [606ms] 德国_570C92
   dialer-proxy: FRONT
 - name: TW | [1449ms] 🇹🇼 台湾|@ripaojiedian
   server: mfjh645drfj1dr6j5.df6h451rh.xin
@@ -409,31 +413,6 @@ proxies:
   reality-opts:
     public-key: 2xM5VDhb-h96TPPJ68J9oTt8PI6bBPGT7Alz0N60qlw
     short-id: c0129ed0f372d951
-  dialer-proxy: FRONT
-- name: 'DE | 🇩🇪[www.v2nodes.com] vless-DE-1... #1'
-  type: vless
-  server: 179.254.166.7
-  port: 443
-  uuid: a5ab68e6-705d-4df6-af68-a6968d11f0bb
-  network: grpc
-  tls: true
-  servername: slotsecondary.cleanfoodshop.org
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  dialer-proxy: FRONT
-- name: DE | FR VLESS-12 | free-nodes
-  type: vless
-  server: us-tube-01.kolhoz.fuck-rkn.xyz
-  port: 443
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
-  network: tcp
-  tls: true
-  servername: crops-video.download
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   dialer-proxy: FRONT
 - name: DE | 未知 VLESS-19 | free-nodes
   type: vless
@@ -546,14 +525,14 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - JP | shadowsocks-2111155188
   - JP | shadowsocks-2072887540
-  - JP | 🇯🇵 Japan 14
-  - JP | 🇯🇵 Japan 34
+  - JP | shadowsocks-2072887480
   - JP | shadowsocks-2072887497
-  - JP | [951ms] shadowsocks-2072887529
-  - JP | 🇯🇵 Japan 27
-  - JP | shadowsocks-2072887499
+  - JP | [780ms] shadowsocks-2072887512
+  - JP | 🇯🇵 Japan 14
+  - JP | 🇯🇵 Japan 16
+  - JP | 🇯🇵 Japan 38
+  - JP | shadowsocks-2072887495
 - name: 3B 其他家宽硬骨头(链式)
   type: select
   proxies:
@@ -561,11 +540,11 @@ proxy-groups:
   - KZ | vless-2116255591
   - TR | vless-2118455974
   - TR | vless-2121157944
-  - JP | vless-2117070439
+  - JP | vless-2118637162
   - JP | vless-2116806706
-  - SG | vless-2117241062
-  - JP | vless-2124292625
   - SG | vless-2122177338
+  - SG | vless-2118148537
+  - JP | vless-2124292625
   - HK | vless-2119266623
   - KR | shadowsocks-2118235944
   - DE | vless-2120349749
@@ -576,15 +555,13 @@ proxy-groups:
   - RU | vless-2109129139
   - RU | vless-2124009651
   - FR | vless-2118695531
-  - DE | [467ms] 🇩🇪_德国 (82)
+  - DE | [606ms] 德国_570C92
   - TW | [1449ms] 🇹🇼 台湾|@ripaojiedian
   - TW | [1549ms] 🇹🇼 台湾3|@ripaojiedian
   - FR | [1607ms] 🇫🇷_法国 (6)
   - HK | [1705ms] 🇭🇰 香港2|@ripaojiedian
   - TW | [1864ms] 🇹🇼 台湾2|@ripaojiedian
   - DE | [2084ms] 🇩🇪_德国 (79)
-  - 'DE | 🇩🇪[www.v2nodes.com] vless-DE-1... #1'
-  - DE | FR VLESS-12 | free-nodes
   - DE | 未知 VLESS-19 | free-nodes
   - FI | 未知 VLESS-32 | free-nodes
   - DE | FR VLESS-03 | free-nodes
