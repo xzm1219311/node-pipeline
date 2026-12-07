@@ -1,14 +1,4 @@
 proxies:
-- name: US | vless-2083718630
-  network: ws
-  port: 2053
-  server: 130.12.47.179
-  servername: v1-24z.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
 - client-fingerprint: safari
   flow: xtls-rprx-vision
   name: US | vless-2115983729
@@ -37,48 +27,6 @@ proxies:
   type: vless
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: US | vless-2125252689
-  network: tcp
-  port: 40410
-  reality-opts:
-    public-key: wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw
-    short-id: d24288ca
-  server: 216.167.119.75
-  servername: explore.amd.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0ef50eb6-5115-4809-8092-ae42e254aa83
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: US | vless-2121393074
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
-    short-id: ''
-  server: 176.126.122.121
-  servername: www.worldoftanks.asia
-  tls: true
-  type: vless
-  udp: true
-  uuid: b1baf834-566b-4d93-86b8-d7e220ab4b42
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: US | [640ms] vless-2120691359
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
-    short-id: ''
-  server: hostelers-vocatives.freevideochats.org
-  servername: www.worldoftanks.asia
-  tls: true
-  type: vless
-  udp: true
-  uuid: b1baf834-566b-4d93-86b8-d7e220ab4b42
 - name: US | 🇭🇰 Hong Kong 25
   type: vmess
   server: 154.37.223.56
@@ -96,12 +44,8 @@ proxy-groups:
 - name: 3A 美国家宽硬骨头(链式)
   type: select
   proxies:
-  - US | vless-2083718630
   - US | vless-2115983729
   - US | vless-2115983736
-  - US | vless-2125252689
-  - US | vless-2121393074
-  - US | [640ms] vless-2120691359
   - US | 🇭🇰 Hong Kong 25
 rules:
 - MATCH,3A 美国家宽硬骨头(链式)

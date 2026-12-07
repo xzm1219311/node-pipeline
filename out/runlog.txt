@@ -1,22 +1,23 @@
-[15:58:33] source Au1rxx-isp: 92 parsed
-[15:58:33] source OgdenThomas-us-resi FAILED: HTTP Error 404: Not Found
-[15:58:33] source oversizexl-FreeSubsCheck: 90 parsed
-[15:58:33] source Ariston-gold FAILED: HTTP Error 404: Not Found
-[15:58:34] source 0xRadikal-top100: 100 parsed
-[15:58:35] source Au1rxx-full: 1768 parsed
-[15:58:35] source wzmwayne-aio: 777 parsed
-[15:58:35] source nodesradar: 500 parsed
-[15:58:36] source node-sub-zixf: 768 parsed
-[15:58:36] source Barabama-clash: 515 parsed
-[15:58:36] source Barabama-merged: 751 parsed
-[15:58:36] raw=5361 deduped=1721
-[15:58:48] tcp prefilter alive=1525
-[15:59:49] ip-api records: 1486/1488
-[15:59:49] category 1a-us-home: 7
-[15:59:49] category 1b-other-home: 96
-[15:59:49] category 1c-dc: 300
-[15:59:49] category 1d-general: 300
-[15:59:49] category 2-fast: 150
-[15:59:49] category 3a-us-home-chain: 7
-[15:59:49] category 3b-other-home-chain: 96
-[15:59:49] done in 75s
+[16:02:26] source Au1rxx-isp: 92 parsed
+[16:02:26] source OgdenThomas-us-resi: 20 parsed
+[16:02:26] source oversizexl-FreeSubsCheck: 90 parsed
+[16:02:27] source 0xRadikal-top100: 100 parsed
+[16:02:28] source Au1rxx-full: 1768 parsed
+[16:02:28] source wzmwayne-aio: 777 parsed
+[16:02:28] source nodesradar: 500 parsed
+[16:02:29] source node-sub-zixf: 768 parsed
+[16:02:29] source Barabama-clash: 515 parsed
+[16:02:29] source Barabama-merged: 751 parsed
+[16:02:29] raw=5381 deduped=1727
+[16:02:37] tcp prefilter alive=1537
+[16:03:38] ip-api records: 1491/1493
+[16:03:39] mihomo up, testing 1727 proxies
+[16:04:40] mihomo verify done: 745/1727 alive
+[16:04:40] category 1a-us-home: 3
+[16:04:40] category 1b-other-home: 36
+[16:04:40] category 1c-dc: 123
+[16:04:40] category 1d-general: 300
+[16:04:40] category 2-fast: 126
+[16:04:40] category 3a-us-home-chain: 3
+[16:04:40] category 3b-other-home-chain: 36
+[16:04:40] done in 134s

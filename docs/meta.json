@@ -1,24 +1,24 @@
 {
- "updated_utc": "2026-12-07T15:59:49Z",
- "updated_cst": "2026-12-07 23:59 CST",
- "mode": "prefilter",
+ "updated_utc": "2026-12-07T16:04:40Z",
+ "updated_cst": "2026-12-08 00:04 CST",
+ "mode": "verify",
  "chain_enabled": false,
- "verify_ran": false,
+ "verify_ran": true,
  "funnel": {
-  "raw": 5361,
-  "deduped": 1721,
-  "tcp_alive": 1525,
-  "verified_alive": null,
-  "published_total": 956
+  "raw": 5381,
+  "deduped": 1727,
+  "tcp_alive": 1537,
+  "verified_alive": 745,
+  "published_total": 627
  },
  "counts": {
-  "1a-us-home": 7,
-  "1b-other-home": 96,
-  "1c-dc": 300,
+  "1a-us-home": 3,
+  "1b-other-home": 36,
+  "1c-dc": 123,
   "1d-general": 300,
-  "2-fast": 150,
-  "3a-us-home-chain": 7,
-  "3b-other-home-chain": 96
+  "2-fast": 126,
+  "3a-us-home-chain": 3,
+  "3b-other-home-chain": 36
  },
  "txt_skipped_no_uri": 0,
  "sources": [
@@ -29,18 +29,13 @@
   },
   {
    "name": "OgdenThomas-us-resi",
-   "ok": false,
-   "parsed": 0
+   "ok": true,
+   "parsed": 20
   },
   {
    "name": "oversizexl-FreeSubsCheck",
    "ok": true,
    "parsed": 90
-  },
-  {
-   "name": "Ariston-gold",
-   "ok": false,
-   "parsed": 0
   },
   {
    "name": "0xRadikal-top100",
@@ -78,7 +73,7 @@
    "parsed": 751
   }
  ],
- "runtime_sec": 75,
+ "runtime_sec": 134,
  "notes": [
   "流水线运行在 GitHub Actions 海外 runner 上：存活与延迟均为海外视角实测。",
   "国内直连可达性无法从海外实测，未做验证，请勿把本订阅当作已验证国内直连。",
