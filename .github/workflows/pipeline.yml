@@ -16,7 +16,7 @@ jobs:
     permissions:
       contents: write
     env:
-      MODE: prefilter
+      MODE: verify
       ENABLE_CHAINS: '0'
       DEADLINE_MIN: '75'
     steps:

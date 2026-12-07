@@ -23,4 +23,6 @@
 
 ## 阶段记录
 
-- 阶段 1（骨架）：抓取+多格式解析（Clash YAML / base64 / URI 列表）+去重+TCP 预筛+分类+八类产物（7 分类×2 格式）+meta.json+状态页；workflow MODE=prefilter。运行结果待首轮 run 后补记。
+- 阶段 1（骨架）✅ 已跑通：run 47860585965（2026-12-07T15:58Z，success）。首轮数据：原始 5361 → 去重 1721 → TCP 存活 1525 → 发布 956；1A=7、1B=96、1C=300（触顶截断）、1D=300（触顶截断）、2=150、3A=7、3B=96；单轮 75 秒。meta.json 与 14 个产物文件均已提交，状态页已启用 Pages。
+  - 首轮发现并修正：OgdenThomas 分片路径已变更（residential-by-country/ 取消，改走 output/by-country/clash-US.yaml）；Edsel-Rahimi/Ariston 仓库已不存在（API 404），从数据源移除，其"发布方双引擎验活池"的角色由 oversizexl 与 0xRadikal 覆盖。
+- 阶段 2（内核验证）：workflow 切 MODE=verify，下载官方 mihomo 二进制做真实转发延迟测试；分类 2 按实测延迟排序，验证不通淘汰。结果待补记。
