@@ -1,30 +1,9 @@
 proxies:
 - cipher: aes-256-gcm
-  name: JP | shadowsocks-2072887540
+  name: JP | [951ms] shadowsocks-2072887529
   password: '123456'
   port: 5555
-  server: 8.209.222.150
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP | shadowsocks-2072887480
-  password: '123456'
-  port: 5555
-  server: 8.216.6.19
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP | shadowsocks-2072887497
-  password: '123456'
-  port: 5555
-  server: 8.209.221.183
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP | [780ms] shadowsocks-2072887512
-  password: '123456'
-  port: 5555
-  server: 8.216.3.83
+  server: 8.216.14.94
   type: ss
   udp: true
 - name: JP | 🇯🇵 Japan 14
@@ -34,16 +13,23 @@ proxies:
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: JP | 🇯🇵 Japan 16
-  type: ss
-  server: 8.211.174.191
-  port: 5555
-  cipher: aes-256-gcm
+- cipher: aes-256-gcm
+  name: JP | shadowsocks-2072887540
   password: '123456'
-  udp: true
-- name: JP | 🇯🇵 Japan 38
+  port: 5555
+  server: 8.209.222.150
   type: ss
-  server: 47.245.32.129
+  udp: true
+- cipher: aes-256-gcm
+  name: JP | [780ms] shadowsocks-2072887512
+  password: '123456'
+  port: 5555
+  server: 8.216.3.83
+  type: ss
+  udp: true
+- name: JP | 🇯🇵 Japan 17
+  type: ss
+  server: 47.245.42.226
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
@@ -54,6 +40,19 @@ proxies:
   port: 5555
   server: 8.216.9.15
   type: ss
+  udp: true
+- name: JP | shadowsocks-2072887489
+  type: ss
+  server: 47.245.54.15
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP | 🇯🇵 Japan 34
+  type: ss
+  server: 8.209.199.75
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
   udp: true
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
@@ -156,10 +155,10 @@ proxies:
   udp: true
   uuid: 93e7a613-4c5a-432f-82c1-032535311a2a
   dialer-proxy: FRONT
-- client-fingerprint: chrome
+- client-fingerprint: safari
   flow: xtls-rprx-vision
-  name: SG | vless-2118148537
-  network: tcp
+  name: SG | vless-2116347079
+  network: raw
   port: 443
   reality-opts:
     public-key: fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs
@@ -170,21 +169,6 @@ proxies:
   type: vless
   udp: true
   uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
-  dialer-proxy: FRONT
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: JP | vless-2124292625
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
-    short-id: 9b395e284c122848
-  server: 116.206.93.33
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
   dialer-proxy: FRONT
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
@@ -200,6 +184,21 @@ proxies:
   type: vless
   udp: true
   uuid: df0afe5d-4300-43fa-ae10-fece8bc90ee4
+  dialer-proxy: FRONT
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: JP | vless-2124292625
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: 9b395e284c122848
+  server: 116.206.93.33
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
   dialer-proxy: FRONT
 - cipher: aes-256-gcm
   name: KR | shadowsocks-2118235944
@@ -224,36 +223,6 @@ proxies:
   udp: true
   uuid: 61e05716-d2dd-47e0-914e-8d1eb6e7f952
   dialer-proxy: FRONT
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: JP | vless-2125093202
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: u0jGJTANvBFiG0kFLj5hjNVeE5x9DqbGrlkpCjwmWSQ
-    short-id: d0a877c75daf7359
-  server: 38.207.136.188
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 270c089e-f696-4fe1-8596-8b257d274027
-  dialer-proxy: FRONT
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: JP | vless-2123264141
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
-    short-id: e60808a5876b245d
-  server: 38.207.136.179
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
-  dialer-proxy: FRONT
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: RU | vless-2113194093
@@ -271,13 +240,13 @@ proxies:
   dialer-proxy: FRONT
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: RU | vless-2119742421
+  name: RU | vless-2109842166
   network: tcp
   port: 443
   reality-opts:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
     short-id: ''
-  server: 37.235.217.180
+  server: nl-ams-ovh-01.kolhoz.fuck-rkn.xyz
   servername: crops-video.download
   tls: true
   type: vless
@@ -316,18 +285,18 @@ proxies:
   dialer-proxy: FRONT
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: FR | vless-2118695531
+  name: RU | vless-2120992146
   network: tcp
   port: 443
   reality-opts:
-    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
-    short-id: ee91aef543760cea
-  server: fr3.starmy.store
-  servername: fr3.starmy.store
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ''
+  server: 37.235.217.192
+  servername: crops-video.download
   tls: true
   type: vless
   udp: true
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
   dialer-proxy: FRONT
 - type: vless
   server: 212.17.225.65
@@ -342,6 +311,22 @@ proxies:
     short-id: 7a0120ca0e48b68d
   flow: xtls-rprx-vision
   name: DE | [606ms] 德国_570C92
+  dialer-proxy: FRONT
+- type: vless
+  name: JP | [1052ms] 🇯🇵_日本 (17)
+  server: 38.207.136.188
+  port: 443
+  uuid: 270c089e-f696-4fe1-8596-8b257d274027
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.apple.com
+  sni: www.apple.com
+  skip-cert-verify: false
+  client-fingerprint: safari
+  reality-opts:
+    public-key: u0jGJTANvBFiG0kFLj5hjNVeE5x9DqbGrlkpCjwmWSQ
+    short-id: d0a877c75daf7359
   dialer-proxy: FRONT
 - name: TW | [1449ms] 🇹🇼 台湾|@ripaojiedian
   server: mfjh645drfj1dr6j5.df6h451rh.xin
@@ -374,6 +359,22 @@ proxies:
   sni: fr3.starmy.store
   skip-cert-verify: false
   client-fingerprint: firefox
+  reality-opts:
+    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
+    short-id: ee91aef543760cea
+  dialer-proxy: FRONT
+- type: vless
+  name: FR | [1607ms] 🇫🇷_法国 (16)
+  server: fr3.starmy.store
+  port: 443
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: fr3.starmy.store
+  sni: fr3.starmy.store
+  skip-cert-verify: false
+  client-fingerprint: chrome
   reality-opts:
     public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
     short-id: ee91aef543760cea
@@ -413,6 +414,18 @@ proxies:
   reality-opts:
     public-key: 2xM5VDhb-h96TPPJ68J9oTt8PI6bBPGT7Alz0N60qlw
     short-id: c0129ed0f372d951
+  dialer-proxy: FRONT
+- name: 'DE | 🇩🇪[www.v2nodes.com] vless-DE-1... #1'
+  type: vless
+  server: 179.254.166.7
+  port: 443
+  uuid: a5ab68e6-705d-4df6-af68-a6968d11f0bb
+  network: grpc
+  tls: true
+  servername: slotsecondary.cleanfoodshop.org
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
   dialer-proxy: FRONT
 - name: DE | 未知 VLESS-19 | free-nodes
   type: vless
@@ -506,33 +519,20 @@ proxies:
   reality-opts:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   dialer-proxy: FRONT
-- name: RU | 俄罗斯(yudou99.com 玉豆分享)
-  type: vless
-  server: nl-ams-ovh-01.kolhoz.fuck-rkn.xyz
-  port: 443
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
-  network: tcp
-  tls: true
-  servername: crops-video.download
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  dialer-proxy: FRONT
 proxy-groups:
 - name: FRONT
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - JP | shadowsocks-2072887540
-  - JP | shadowsocks-2072887480
-  - JP | shadowsocks-2072887497
-  - JP | [780ms] shadowsocks-2072887512
+  - JP | [951ms] shadowsocks-2072887529
   - JP | 🇯🇵 Japan 14
-  - JP | 🇯🇵 Japan 16
-  - JP | 🇯🇵 Japan 38
+  - JP | shadowsocks-2072887540
+  - JP | [780ms] shadowsocks-2072887512
+  - JP | 🇯🇵 Japan 17
   - JP | shadowsocks-2072887495
+  - JP | shadowsocks-2072887489
+  - JP | 🇯🇵 Japan 34
 - name: 3B 其他家宽硬骨头(链式)
   type: select
   proxies:
@@ -543,25 +543,26 @@ proxy-groups:
   - JP | vless-2118637162
   - JP | vless-2116806706
   - SG | vless-2122177338
-  - SG | vless-2118148537
-  - JP | vless-2124292625
+  - SG | vless-2116347079
   - HK | vless-2119266623
+  - JP | vless-2124292625
   - KR | shadowsocks-2118235944
   - DE | vless-2120349749
-  - JP | vless-2125093202
-  - JP | vless-2123264141
   - RU | vless-2113194093
-  - RU | vless-2119742421
+  - RU | vless-2109842166
   - RU | vless-2109129139
   - RU | vless-2124009651
-  - FR | vless-2118695531
+  - RU | vless-2120992146
   - DE | [606ms] 德国_570C92
+  - JP | [1052ms] 🇯🇵_日本 (17)
   - TW | [1449ms] 🇹🇼 台湾|@ripaojiedian
   - TW | [1549ms] 🇹🇼 台湾3|@ripaojiedian
   - FR | [1607ms] 🇫🇷_法国 (6)
+  - FR | [1607ms] 🇫🇷_法国 (16)
   - HK | [1705ms] 🇭🇰 香港2|@ripaojiedian
   - TW | [1864ms] 🇹🇼 台湾2|@ripaojiedian
   - DE | [2084ms] 🇩🇪_德国 (79)
+  - 'DE | 🇩🇪[www.v2nodes.com] vless-DE-1... #1'
   - DE | 未知 VLESS-19 | free-nodes
   - FI | 未知 VLESS-32 | free-nodes
   - DE | FR VLESS-03 | free-nodes
@@ -570,6 +571,5 @@ proxy-groups:
   - IR | 伊朗(mibei77.com 米贝节点分享)
   - GB | 美国(yudou99.com 玉豆分享)
   - DE | 德国(yudou99.com 玉豆分享)
-  - RU | 俄罗斯(yudou99.com 玉豆分享)
 rules:
 - MATCH,3B 其他家宽硬骨头(链式)
