@@ -25,20 +25,6 @@ proxies:
   udp: true
   uuid: 09cebed6-106d-49a9-8bbf-a27e0fcebd56
 - client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: TR | vless-2118455974
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: yeXTH-kmORnUK1fPkXOa1yI8VkFmGPHd0Zdrc051cTc
-    short-id: ed7319f5ae27a88a
-  server: 206.1.96.127
-  servername: efdbect.de2.nodegate.club
-  tls: true
-  type: vless
-  udp: true
-  uuid: fdfd03d4-ba56-477d-b76d-ed7076a8f747
-- client-fingerprint: firefox
   name: TR | vless-2121157944
   network: tcp
   port: 443
@@ -51,6 +37,20 @@ proxies:
   type: vless
   udp: true
   uuid: 618f55cd-951d-411e-aa0f-ef8adc64930b
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: JP | vless-2116347080
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short-id: 9de0781494911ff3
+  server: 103.137.215.121
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: JP | vless-2124292625
@@ -65,9 +65,9 @@ proxies:
   type: vless
   udp: true
   uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
-- client-fingerprint: chrome
+- client-fingerprint: safari
   flow: xtls-rprx-vision
-  name: JP | vless-2118637162
+  name: JP | vless-2115999813
   network: tcp
   port: 443
   reality-opts:
@@ -79,20 +79,6 @@ proxies:
   type: vless
   udp: true
   uuid: a725456f-d38d-40f7-933b-eb477a25731e
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: JP | vless-2118148541
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: 9de0781494911ff3
-  server: 103.137.215.121
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
 - client-fingerprint: safari
   flow: xtls-rprx-vision
   name: JP | vless-2122177320
@@ -121,20 +107,20 @@ proxies:
   type: vless
   udp: true
   uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
-- client-fingerprint: safari
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: SG | vless-2122177338
+  name: HK | vless-2119266623
   network: tcp
   port: 443
   reality-opts:
-    public-key: i1RINvRzTeUwhv7zCWd6Id3VoNPy1EwDu23HvoFFaBI
-    short-id: 05fcabc8f30a6969
-  server: 163.128.98.55
-  servername: www.apple.com
+    public-key: N-fcZsehZk3eIoo3bfjCdtYXsy1luM9Iz6LscVEr33U
+    short-id: ''
+  server: 82.29.36.252
+  servername: www.mtr.com.hk
   tls: true
   type: vless
   udp: true
-  uuid: 93e7a613-4c5a-432f-82c1-032535311a2a
+  uuid: df0afe5d-4300-43fa-ae10-fece8bc90ee4
 - cipher: aes-256-gcm
   name: KR | shadowsocks-2118235944
   password: NekoClaudeKorean2026!
@@ -142,20 +128,6 @@ proxies:
   server: 203.236.144.48
   type: ss
   udp: true
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: DE | vless-2120349749
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: IkfL34MRRnevuuUTIL21FaLNPO5YycYiMlSykwu6_FA
-    short-id: 4fc5cca298754087
-  server: 151.241.173.122
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 61e05716-d2dd-47e0-914e-8d1eb6e7f952
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: FR | vless-2117713843
@@ -170,20 +142,58 @@ proxies:
   type: vless
   udp: true
   uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: SG | vless-2125093199
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: i1RINvRzTeUwhv7zCWd6Id3VoNPy1EwDu23HvoFFaBI
+    short-id: 05fcabc8f30a6969
+  server: 163.128.98.55
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 93e7a613-4c5a-432f-82c1-032535311a2a
+- cipher: chacha20-ietf-poly1305
+  name: GB | shadowsocks-2113816810
+  password: 2RXtncRmxOCPnNJvr9E2Ko
+  port: 443
+  server: 89.125.151.127
+  type: ss
+  udp: true
 - type: vless
-  server: 212.17.225.65
+  server: 153.56.231.249
   port: 443
   udp: true
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
   tls: true
-  servername: ger10.starmy.store
+  servername: 3dbd67t.pl11.hopnode.icu
   client-fingerprint: firefox
   reality-opts:
-    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
-    short-id: 7a0120ca0e48b68d
+    public-key: wwVrEZWBjd1HI6jMSvDa2yjJY73ri56UaPFMRZMw6nc
+    short-id: 9f1abc4b96082001
   flow: xtls-rprx-vision
-  name: DE | [606ms] 德国_570C92
-- name: TW | [1449ms] 🇹🇼 台湾|@ripaojiedian
+  name: DE | [999ms] 波兰_45834F
+- name: TW | [1292ms] 🇹🇼 台湾3|@ripaojiedian
+  server: er8u54dh.df6h451rh.xin
+  port: 443
+  type: anytls
+  password: 2902c46c8493
+  udp: true
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
+- name: HK | [1392ms] 🇭🇰 香港2|@ripaojiedian
+  server: ibsdsf.df6h451rh.xin
+  port: 443
+  type: anytls
+  password: 2902c46c8493
+  client-fingerprint: chrome
+  udp: true
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- name: TW | [1400ms] 🇹🇼 台湾|@ripaojiedian
   server: mfjh645drfj1dr6j5.df6h451rh.xin
   port: 443
   type: anytls
@@ -192,16 +202,22 @@ proxies:
   udp: true
   sni: px.ads.linkedin.com
   skip-cert-verify: true
-- name: TW | [1549ms] 🇹🇼 台湾3|@ripaojiedian
-  server: er8u54dh.df6h451rh.xin
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: DE | [1446ms] vless-2120349749
+  network: tcp
   port: 443
-  type: anytls
-  password: 2902c46c8493
+  reality-opts:
+    public-key: IkfL34MRRnevuuUTIL21FaLNPO5YycYiMlSykwu6_FA
+    short-id: 4fc5cca298754087
+  server: 151.241.173.122
+  servername: www.apple.com
+  tls: true
+  type: vless
   udp: true
-  sni: px.ads.linkedin.com
-  skip-cert-verify: true
+  uuid: 61e05716-d2dd-47e0-914e-8d1eb6e7f952
 - type: vless
-  name: FR | [1607ms] 🇫🇷_法国 (16)
+  name: FR | [1621ms] 🇫🇷_法国 (16)
   server: fr3.starmy.store
   port: 443
   uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
@@ -215,16 +231,7 @@ proxies:
   reality-opts:
     public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
     short-id: ee91aef543760cea
-- name: HK | [1705ms] 🇭🇰 香港2|@ripaojiedian
-  server: ibsdsf.df6h451rh.xin
-  port: 443
-  type: anytls
-  password: 2902c46c8493
-  client-fingerprint: chrome
-  udp: true
-  sni: docs.microsoft.com
-  skip-cert-verify: true
-- name: TW | [1864ms] 🇹🇼 台湾2|@ripaojiedian
+- name: TW | [1756ms] 🇹🇼 台湾2|@ripaojiedian
   server: a54ge.df6h451rh.xin
   port: 443
   type: anytls
@@ -233,21 +240,6 @@ proxies:
   udp: true
   sni: docs.microsoft.com
   skip-cert-verify: true
-- type: vless
-  name: DE | [2084ms] 🇩🇪_德国 (79)
-  server: 151.241.173.79
-  port: 443
-  uuid: 9be4a83d-3717-418d-a845-e49147cf7d63
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: www.apple.com
-  sni: www.apple.com
-  skip-cert-verify: false
-  client-fingerprint: safari
-  reality-opts:
-    public-key: 2xM5VDhb-h96TPPJ68J9oTt8PI6bBPGT7Alz0N60qlw
-    short-id: c0129ed0f372d951
 - name: 'DE | 🇩🇪[www.v2nodes.com] vless-DE-1... #1'
   type: vless
   server: 179.254.166.7
@@ -259,20 +251,6 @@ proxies:
   client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-- name: DE | 未知 VLESS-19 | free-nodes
-  type: vless
-  server: 153.56.231.249
-  port: 443
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-  network: grpc
-  tls: true
-  servername: b1fca7g.pl11.hopnode.icu
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ
-    short-id: 761e084bfa7e0c78
-  grpc-opts:
-    grpc-service-name: 9de69a52a650
 - name: FI | 未知 VLESS-32 | free-nodes
   type: vless
   server: 164.5.225.125
@@ -313,42 +291,34 @@ proxies:
   uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
   network: tcp
   tls: true
-- name: GB | 美国(yudou99.com 玉豆分享)
-  type: ss
-  server: 89.125.151.127
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: 2RXtncRmxOCPnNJvr9E2Ko
 proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
   proxies:
   - TR | vless-2090079992
   - KZ | vless-2116255591
-  - TR | vless-2118455974
   - TR | vless-2121157944
+  - JP | vless-2116347080
   - JP | vless-2124292625
-  - JP | vless-2118637162
-  - JP | vless-2118148541
+  - JP | vless-2115999813
   - JP | vless-2122177320
   - SG | vless-2115999823
-  - SG | vless-2122177338
+  - HK | vless-2119266623
   - KR | shadowsocks-2118235944
-  - DE | vless-2120349749
   - FR | vless-2117713843
-  - DE | [606ms] 德国_570C92
-  - TW | [1449ms] 🇹🇼 台湾|@ripaojiedian
-  - TW | [1549ms] 🇹🇼 台湾3|@ripaojiedian
-  - FR | [1607ms] 🇫🇷_法国 (16)
-  - HK | [1705ms] 🇭🇰 香港2|@ripaojiedian
-  - TW | [1864ms] 🇹🇼 台湾2|@ripaojiedian
-  - DE | [2084ms] 🇩🇪_德国 (79)
+  - SG | vless-2125093199
+  - GB | shadowsocks-2113816810
+  - DE | [999ms] 波兰_45834F
+  - TW | [1292ms] 🇹🇼 台湾3|@ripaojiedian
+  - HK | [1392ms] 🇭🇰 香港2|@ripaojiedian
+  - TW | [1400ms] 🇹🇼 台湾|@ripaojiedian
+  - DE | [1446ms] vless-2120349749
+  - FR | [1621ms] 🇫🇷_法国 (16)
+  - TW | [1756ms] 🇹🇼 台湾2|@ripaojiedian
   - 'DE | 🇩🇪[www.v2nodes.com] vless-DE-1... #1'
-  - DE | 未知 VLESS-19 | free-nodes
   - FI | 未知 VLESS-32 | free-nodes
   - DE | NL荷兰(mibei77.com 米贝节点分享) (6)
   - TW | 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
   - IR | 伊朗(mibei77.com 米贝节点分享)
-  - GB | 美国(yudou99.com 玉豆分享)
 rules:
 - MATCH,1B 其他国家家宽+原生
