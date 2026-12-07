@@ -1,0 +1,2039 @@
+proxies:
+- name: US | vless-2123239194
+  network: ws
+  port: 8443
+  server: 104.16.253.6
+  servername: proxytunnel-4nv.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+- name: CA | vless-1968775444
+  network: ws
+  port: 2053
+  server: saas.sin.fan
+  servername: vp7.1145678.xyz
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+- name: US | vless-2123239258
+  network: ws
+  port: 443
+  server: 104.17.137.179
+  servername: proxytunnel-9yi.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+- name: US | vless-2123239250
+  network: ws
+  port: 8443
+  server: 104.17.176.216
+  servername: proxytunnel-exu.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+- name: CA | vless-2123239238
+  network: ws
+  port: 2096
+  server: 162.159.158.24
+  servername: proxytunnel-f0f.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+- name: US | vless-2117640725
+  network: ws
+  port: 8080
+  server: 104.19.229.21
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: US | vless-2123239230
+  network: ws
+  port: 2087
+  server: 104.26.6.255
+  servername: proxytunnel-aav.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+- name: US | vless-2123239262
+  network: ws
+  port: 2087
+  server: 172.64.151.3
+  servername: proxytunnel-8t5.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+- name: US | vless-2123239236
+  network: ws
+  port: 443
+  server: 172.66.215.5
+  servername: proxytunnel-4g8.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+- name: US | vless-2123239186
+  network: ws
+  port: 2096
+  server: 104.18.45.247
+  servername: proxytunnel-1th.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+- name: US | vless-2123239244
+  network: ws
+  port: 2087
+  server: 172.64.153.104
+  servername: proxytunnel-5ez.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+- name: US | vless-2123238297
+  network: ws
+  port: 2087
+  server: 104.16.218.241
+  servername: proxytunnel-5xs.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+- name: US | vless-2123239219
+  network: ws
+  port: 2096
+  server: 104.17.111.164
+  servername: proxytunnel-5h3.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+- name: US | vless-2123239266
+  network: ws
+  port: 2053
+  server: 172.64.229.240
+  servername: proxytunnel-dm7.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+- name: US | vless-2123239274
+  network: ws
+  port: 2096
+  server: 104.19.146.139
+  servername: proxytunnel-4nv.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+- name: US | [433ms] 🇫🇷FR_32|530KB/s|A001-260618 [d33327c0d36
+  client-fingerprint: chrome
+  network: ws
+  port: 2083
+  server: www.visa.com
+  sub_tag: A001-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  ws-opts:
+    headers:
+      Host: v4-77j.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/68.0.3440.106 Safari/537.36
+    path: /fp=chrome
+  xudp: true
+  packet-encoding: xudp
+  servername: v4-77j.pages.dev
+- type: trojan
+  name: US | [533ms] US美国(mibei77.com 米贝节点分享) (43)
+  server: www.wto.org
+  port: 8443
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  udp: true
+  tls: true
+  servername: jiangjc.pages.dev
+  sni: jiangjc.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+- name: US | [574ms] 🇫🇷FR_24|306KB/s|M003-260806 [12be217f0c2
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 172.67.67.89
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: v1n4.11676767.xyz
+      User-Agent: Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/69.0.3497.100 Safari/537.36
+    path: /pdf/out.html
+  xudp: true
+  packet-encoding: xudp
+  servername: v1n4.11676767.xyz
+- name: US | [1202ms] ❓Other_20|67KB/s|M003-260806 [4ec70eaf2
+  alpn:
+  - http/1.1
+  alterId: '0'
+  cipher: auto
+  network: ws
+  port: 443
+  server: 104.16.0.1
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    max-early-data: 2048
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+  servername: vmess.lbw666.dpdns.org
+- name: 'US | 🇯🇵[www.v2nodes.com] vless-JP-1... #1'
+  type: vless
+  server: 172.64.152.19
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxywsfp=unsafe
+    headers:
+      Host: jp3.yohototo.top
+- name: US | 🇱🇰[www.v2nodes.com] vless-LK-6...
+  type: vless
+  server: 104.18.37.228
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 'US | 🇸🇬[www.v2nodes.com] vless-SG-2... #1'
+  type: vless
+  server: 104.26.13.31
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  network: ws
+  servername: ip.sb
+  ws-opts:
+    path: /
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+- name: US | 🏳[www.v2nodes.com] trojan-
+  type: trojan
+  server: 104.18.35.86
+  port: 2096
+  password: '123456'
+  sni: 321dfbc6.uir-9i6.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 321dfbc6.uir-9i6.pages.dev
+  skip-cert-verify: true
+- name: 'US | 🇩🇪 德国 | DEU #5'
+  type: vless
+  server: 104.26.6.109
+  port: 2053
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  network: ws
+  tls: true
+  servername: pilot4f8f.pages.dev
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: pilot4f8f.pages.dev
+- name: US | @DeltaKroneckerGithub_3021_IPV4
+  type: vmess
+  server: 172.64.145.93
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: guanwang.awsno.com
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: US | 🇺🇸_US_美国_IPV4 (6)
+  type: vmess
+  server: 104.18.42.163
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: guanwang.awsno.com
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: US | 🇯🇵 日本 | JPN
+  type: vless
+  server: 104.17.68.64
+  port: 443
+  uuid: e73d0c47-947f-49a4-aef2-967aaa7b9e6f
+  network: ws
+  tls: true
+  servername: cf.paisp.online
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+    headers:
+      Host: cf.paisp.online
+- name: US | 🇫🇷FR法國丨yoyapai.com\r
+  type: trojan
+  server: 104.18.152.77
+  port: 443
+  password: humanity
+  sni: www.ignitelimit.com
+  skip-cert-verify: true
+- name: US | 🇺🇸US美國丨yoyapai.com\r
+  type: trojan
+  server: 104.16.174.22
+  port: 443
+  password: humanity
+  sni: www.ignitelimit.com
+  skip-cert-verify: true
+- name: US | 🇺🇸US美国丨yoyapai.com\r
+  type: trojan
+  server: 104.16.174.6
+  port: 443
+  password: humanity
+  sni: www.ignitelimit.com
+  skip-cert-verify: true
+- name: CA | 🏁RELAY-162.159.36.149-8247
+  type: vmess
+  server: 162.159.36.149
+  port: 2095
+  uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /hgcefomn
+    headers:
+      Host: ''
+- name: 'US | 🇸🇬[www.v2nodes.com] vless-SG-1... #2'
+  type: vless
+  server: www.gov.se
+  port: 8080
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+  network: ws
+  servername: www.gov.se
+  ws-opts:
+    path: /
+    headers:
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+- name: US | 🇯🇵[www.v2nodes.com] vless-JP-1...
+  type: vless
+  server: www.visa.com.hk
+  port: 443
+  uuid: fbef0181-7398-41da-9862-98344df04ad4
+  network: ws
+  tls: true
+  servername: jp-osa.862400.xyz
+  ws-opts:
+    path: /announcementfp=random
+    headers:
+      Host: jp-osa.862400.xyz
+- name: US | 🇩🇪DE_1|1.2MB/s
+  type: vless
+  server: doi.org
+  port: 2083
+  uuid: f536315a-16db-445b-ae94-a1f7617f1d6e
+  network: tcp
+  tls: true
+  servername: fnxteam1.hafezsportclub.ir
+  client-fingerprint: chrome
+- name: US | US24
+  type: vmess
+  server: 104.18.37.116
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: US | 🏁RELAY-104.27.0.1-1769
+  type: vmess
+  server: 104.27.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: CR | 🏁RELAY-190.93.245.170-0076
+  type: vmess
+  server: 190.93.245.170
+  port: 443
+  uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: opfr1.v2rayfree1.xyz
+  ws-opts:
+    path: /IYKLD53M
+    headers:
+      Host: opfr1.v2rayfree1.xyz
+- name: CR | 🏁RELAY-190.93.246.195-0075
+  type: vmess
+  server: 190.93.246.195
+  port: 443
+  uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: opfr1.v2rayfree1.xyz
+  ws-opts:
+    path: /IYKLD53M
+    headers:
+      Host: opfr1.v2rayfree1.xyz
+- name: CA | 🏁RELAY-198.41.203.5-0074
+  type: vmess
+  server: 198.41.203.5
+  port: 443
+  uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: opfr1.v2rayfree1.xyz
+  ws-opts:
+    path: /IYKLD53M
+    headers:
+      Host: opfr1.v2rayfree1.xyz
+- name: US | 🏁RELAY-141.101.115.134-0073
+  type: vmess
+  server: 141.101.115.134
+  port: 443
+  uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: opfr1.v2rayfree1.xyz
+  ws-opts:
+    path: /IYKLD53M
+    headers:
+      Host: opfr1.v2rayfree1.xyz
+- name: US | 🏁RELAY-141.101.114.134-0072
+  type: vmess
+  server: 141.101.114.134
+  port: 443
+  uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: opfr1.v2rayfree1.xyz
+  ws-opts:
+    path: /IYKLD53M
+    headers:
+      Host: opfr1.v2rayfree1.xyz
+- name: BZ | 🏁RELAY-203.30.188.120-0071
+  type: vmess
+  server: 203.30.188.120
+  port: 443
+  uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: opfr1.v2rayfree1.xyz
+  ws-opts:
+    path: /IYKLD53M
+    headers:
+      Host: opfr1.v2rayfree1.xyz
+- name: CY | 🏁RELAY-203.24.108.8-0067
+  type: vmess
+  server: 203.24.108.8
+  port: 443
+  uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: lg1.trump2023.us
+  ws-opts:
+    path: /ECTCJ0DF
+    headers:
+      Host: lg1.trump2023.us
+- name: BZ | 🏁RELAY-203.30.190.190-0066
+  type: vmess
+  server: 203.30.190.190
+  port: 443
+  uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: lg1.trump2023.us
+  ws-opts:
+    path: /ECTCJ0DF
+    headers:
+      Host: lg1.trump2023.us
+- name: BZ | 🏁RELAY-203.30.188.188-0059
+  type: vmess
+  server: 203.30.188.188
+  port: 443
+  uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: lg1.trump2023.us
+  ws-opts:
+    path: /ECTCJ0DF
+    headers:
+      Host: lg1.trump2023.us
+- name: US | 🏁RELAY-141.101.114.120-0057
+  type: vmess
+  server: 141.101.114.120
+  port: 443
+  uuid: 33aa57df-1c93-4318-9fce-e850437ee781
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: lg1.cfcdn3.xyz
+  ws-opts:
+    path: /dongtaiwang.com
+    headers:
+      Host: lg1.cfcdn3.xyz
+- name: US | vless-2108105472
+  type: vless
+  server: 104.18.32.47
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | vless-2115057386
+  type: vless
+  server: 104.16.148.244
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  client-fingerprint: unsafe
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | vless-2115619702
+  type: vless
+  server: 199.181.197.1
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | vless-2119266616
+  type: vless
+  server: 172.66.40.229
+  port: 8443
+  uuid: 4f44882f-4805-4a85-b158-88bd853cab17
+  network: ws
+  tls: true
+  servername: free.free-host.store
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: free.free-host.store
+- name: US | vless-2089216038
+  type: vless
+  server: 172.64.150.28
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | vless-2090015134
+  type: vless
+  server: 104.18.33.45
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | vless-2089233071
+  type: vless
+  server: 172.64.155.209
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- type: vless
+  name: CA | FR法國丨yoyapai.com (2)
+  server: 162.159.49.145
+  port: 443
+  uuid: 407ecce0-dc85-465f-89f5-e520e9378baf
+  udp: true
+  tls: true
+  servername: ld.223350.xyz
+  sni: ld.223350.xyz
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ld.223350.xyz
+- type: vless
+  name: US | 🇫🇮FI芬兰丨yoyapai.com
+  server: frfx.pafaktalaei.ir
+  port: 443
+  uuid: a5bb02b7-0a54-44dc-af05-dc2633d5abd4
+  udp: true
+  tls: true
+  servername: frfx.pafaktalaei.ir
+  sni: frfx.pafaktalaei.ir
+  skip-cert-verify: false
+  alpn:
+  - h2
+  client-fingerprint: ios
+  network: xhttp
+  xhttp-opts:
+    path: /connect-v1
+    host: frfx.pafaktalaei.ir
+    mode: auto
+- type: vless
+  name: US | 🇺🇸US美國丨yoyapai.com (4)
+  server: 104.24.9.6
+  port: 443
+  uuid: 407ecce0-dc85-465f-89f5-e520e9378baf
+  udp: true
+  tls: true
+  servername: ld.223350.xyz
+  sni: ld.223350.xyz
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ld.223350.xyz
+- type: vless
+  name: US | 🇻🇳VN越南丨yoyapai.com
+  server: 104.27.0.121
+  port: 443
+  uuid: 30e52776-55ac-3cb4-8d36-e2910f07e2c3
+  udp: true
+  tls: true
+  servername: b33ec4a1s226.fuhuovps.xyz
+  sni: b33ec4a1s226.fuhuovps.xyz
+  skip-cert-verify: false
+  alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: ios
+  network: xhttp
+  xhttp-opts:
+    path: e0d9cd6ea04ecda957b4ca0869e038af
+    host: b33ec4a1s226.fuhuovps.xyz
+    mode: auto
+- type: vless
+  name: US | US美国(mibei77.com 米贝节点分享) (14)
+  server: 172.67.67.89
+  port: 443
+  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+  udp: true
+  tls: true
+  servername: 1.proxy2.us.ci.
+  sni: 1.proxy2.us.ci.
+  skip-cert-verify: false
+  alpn:
+  - h3
+  - h2
+  - http/1.1
+  client-fingerprint: ios
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: 1.proxy2.us.ci.
+- type: vless
+  name: US | US美国(mibei77.com 米贝节点分享) (23)
+  server: guessable-turnpikes.cdn-content.com
+  port: 443
+  uuid: 33ba1733-297d-4418-aa6e-be9e70054662
+  udp: true
+  tls: true
+  servername: guessable-turnpikes.cdn-content.com
+  sni: guessable-turnpikes.cdn-content.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: guessable-turnpikes.cdn-content.com
+- type: vless
+  name: US | US美国(mibei77.com 米贝节点分享) (38)
+  server: 104.17.139.12
+  port: 8443
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  udp: true
+  tls: true
+  servername: senflarelink-node-m3bfbn.pages.dev
+  sni: senflarelink-node-m3bfbn.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: senflarelink-node-m3bfbn.pages.dev
+- type: vless
+  name: US | US美国(mibei77.com 米贝节点分享) (44)
+  server: 104.19.45.16
+  port: 2096
+  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
+  udp: true
+  tls: true
+  servername: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+  sni: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /novels/torrent/teacher/pasargadco
+    headers:
+      Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+- type: vless
+  name: US | FR法国(mibei77.com 米贝节点分享) (3)
+  server: 104.18.45.251
+  port: 2083
+  uuid: be0e2778-cf90-4b0f-8c62-455e7a4498e4
+  udp: true
+  tls: true
+  servername: duyl-vp.176192.xyz
+  sni: duyl-vp.176192.xyz
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /jump
+    headers:
+      Host: duyl-vp.176192.xyz
+- name: US | ❓Other_12|214KB/s|M003-260806 [05fcb9753d86]
+  client-fingerprint: chrome
+  network: ws
+  port: 2083
+  server: 172.67.67.89
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
+  ws-opts:
+    headers:
+      Host: wk1.f1w.de5.net
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/70.0.3538.77 Safari/537.36
+    path: /%2F
+  xudp: true
+  packet-encoding: xudp
+  servername: wk1.f1w.de5.net
+- name: US | 🇫🇷FR_23|234KB/s|M003-260806 [08c99a9f29af]
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  port: 2083
+  server: 172.66.157.141
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: d21d1bf2-206a-41c6-a40c-49bdd1f6f3be
+  ws-opts:
+    headers:
+      Host: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/64.0.3282.167 Safari/537.36
+    path: /c216a10ece89acba
+    early-data-header-name: Sec-WebSocket-Protocol
+    max-early-data: 2560
+  xudp: true
+  packet-encoding: xudp
+  servername: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
+- name: US | 🇫🇷FR_4|734KB/s|M003-260806 [820a1aacf69d]
+  network: ws
+  port: 8080
+  server: 104.18.109.147
+  sub_tag: M003-260806
+  type: vless
+  udp: true
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  ws-opts:
+    headers:
+      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/70.0.3538.102 Safari/537.36
+    path: /Telegram-XV2ry2
+    early-data-header-name: Sec-WebSocket-Protocol
+    max-early-data: 2048
+  xudp: true
+  packet-encoding: xudp
+- name: US | 🇫🇷FR_29|193KB/s|S004-260618 [971fa001fd81]
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  port: 2083
+  server: 104.27.127.133
+  sub_tag: S004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: d21d1bf2-206a-41c6-a40c-49bdd1f6f3be
+  ws-opts:
+    headers:
+      Host: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/67.0.3396.87 Safari/537.36
+    path: /c216a10ece89acba
+    early-data-header-name: Sec-WebSocket-Protocol
+    max-early-data: 2560
+  xudp: true
+  packet-encoding: xudp
+  servername: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
+- name: US | 🇫🇷FR_19|74KB/s|M003-260806 [b87f5b2fdcc3]
+  client-fingerprint: random
+  network: ws
+  port: 2087
+  server: 104.26.4.57
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
+  ws-opts:
+    headers:
+      Host: c7dabe95.proxy-978.pages.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-J500M Build/MMB29M) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: c7dabe95.proxy-978.pages.dev
+- name: HK | 🇫🇷FR_8|222KB/s|M003-260806 [cc162bc70155]
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 27.50.48.8
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
+  ws-opts:
+    headers:
+      Host: vless2-8vx.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/69.0.3497.100 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: vless2-8vx.pages.dev
+- name: US | 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
+  type: vmess
+  server: www.shopify.com
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: guanwang.awsno.com
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: US | US美国(mibei77.com 米贝节点分享)
+  type: vless
+  server: 104.19.138.197
+  port: 2087
+  uuid: b417f899-6059-480b-b2df-4fa1d191d54e
+  network: xhttp
+  tls: true
+  servername: dash.neexbyte.ir
+  client-fingerprint: chrome
+- name: US | 🇫🇷FR_7|321KB/s|M003-260806 [3fc828b825d7]
+  type: vless
+  server: 8.35.211.87
+  port: 443
+  uuid: 56e4896e-90a9-4fe0-8480-90d3d68b9928
+  network: ws
+  tls: true
+  servername: go.iranfree.de5.net
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: go.iranfree.de5.net
+- name: US | ❓Other_8|182KB/s|R002-260618 [6caefe130e6d]
+  type: trojan
+  server: 104.18.12.229
+  port: 8443
+  password: trojan
+  sni: longwanghen.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: US | ❓Other_5|78KB/s|M003-260806 [ee28d18b52c8]
+  type: vless
+  server: 104.18.35.86
+  port: 2083
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+  network: ws
+  tls: true
+  servername: vlsovip.1d.mom
+  client-fingerprint: unsafe
+  ws-opts:
+    path: /
+    headers:
+      Host: vlsovip.1d.mom
+- name: FR | 🇫🇷FR_17|542KB/s|Q001-260618 [513b5e4f91e5]
+  type: vless
+  server: 185.193.29.123
+  port: 443
+  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
+  network: ws
+  tls: true
+  servername: notls.lukongtou.eu.org
+  ws-opts:
+    path: /Telegram-WangCai2🇨🇳
+    headers:
+      Host: notls.lukongtou.eu.org
+- name: US | 🇫🇷FR_22|199KB/s|Q001-260618 [fe67102ea254]
+  type: vless
+  server: 8.35.211.73
+  port: 2087
+  uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
+  network: ws
+  tls: true
+  servername: d39333476.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /resource
+    headers:
+      Host: d39333476.pages.dev
+- name: 'US | US美国(mibei77.com 米贝节点分享) #2'
+  type: vless
+  server: 104.26.14.111
+  port: 443
+  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  network: ws
+  tls: true
+  servername: eeeccc.ttttlefjljl.xyz
+  ws-opts:
+    path: /images
+    headers:
+      Host: eeeccc.ttttlefjljl.xyz
+- name: 'US | US美国(mibei77.com 米贝节点分享) #3'
+  type: vless
+  server: 104.17.22.231
+  port: 443
+  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  network: ws
+  tls: true
+  servername: 33333.bpjp2027.top
+  ws-opts:
+    path: /images
+    headers:
+      Host: 33333.bpjp2027.top
+- name: 'US | US美国(mibei77.com 米贝节点分享) #4'
+  type: vless
+  server: 104.17.187.57
+  port: 443
+  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  network: ws
+  tls: true
+  servername: tw1.bbusxxxh.top
+  ws-opts:
+    path: /images
+    headers:
+      Host: tw1.bbusxxxh.top
+- name: US | 🇺🇸_US_美国
+  type: vmess
+  server: 104.19.47.36
+  port: 2086
+  uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: LU | 🇷🇺_RU_俄罗斯
+  type: vless
+  server: 95.85.95.85
+  port: 80
+  uuid: bf743166-f4a3-48ea-8269-d88a4b79570a
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 'US | 🇺🇸_US_美国 #2'
+  type: vmess
+  server: 104.19.45.47
+  port: 2086
+  uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: US | 🇺🇸_US_美国->🇨🇦_CA_加拿大
+  type: vmess
+  server: 104.19.45.15
+  port: 2086
+  uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 'US | 🇺🇸_US_美国 #3'
+  type: vmess
+  server: 172.64.233.35
+  port: 2086
+  uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: CA | 🇺🇸_US_美国
+  type: vmess
+  server: 162.159.140.19
+  port: 2086
+  uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 'US | 🇺🇸_US_美国 #4'
+  type: vmess
+  server: 104.26.5.90
+  port: 2086
+  uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 'US | 🇺🇸_US_美国 #5'
+  type: vmess
+  server: 172.64.233.37
+  port: 2086
+  uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 'US | 🇺🇸_US_美国 #6'
+  type: vmess
+  server: 104.19.47.32
+  port: 2086
+  uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 'US | 🇺🇸_US_美国 #7'
+  type: vmess
+  server: 104.26.7.152
+  port: 2052
+  uuid: d6b6d982-d52f-465a-b988-85670b23f64a
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 'US | 🇺🇸_US_美国 #8'
+  type: vmess
+  server: 104.19.59.89
+  port: 2086
+  uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: CR | 美国(yudou99.com 玉豆分享)
+  type: trojan
+  server: 190.93.246.83
+  port: 443
+  password: GanNiNiangJiBai-Gun
+  sni: ganniniang-hahaha.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ganniniang-hahaha.pages.dev
+  skip-cert-verify: true
+- name: US | 美国(yudou99.com 玉豆分享)
+  type: vless
+  server: 104.16.10.63
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: unsafe
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: ''
+- name: 'US | 美国(yudou99.com 玉豆分享) #2'
+  type: trojan
+  server: 3456f1.cloudflare.182682.xyz
+  port: 443
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: 44-ml-2.ccc4vortex.top
+  network: ws
+  ws-opts:
+    path: /images
+    headers:
+      Host: 44-ml-2.ccc4vortex.top
+- name: 'US | 美国(yudou99.com 玉豆分享) #3'
+  type: trojan
+  server: 104.19.34.37
+  port: 443
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: 44-ml-2.ccc4vortex.top
+  network: ws
+  ws-opts:
+    path: /images
+    headers:
+      Host: 44-ml-2.ccc4vortex.top
+- name: DE | 德国(yudou99.com 玉豆分享)
+  type: vless
+  server: miva.netvia.ir
+  port: 443
+  uuid: 4c687ae5-3a56-4269-950c-ea7306db566d
+  network: xhttp
+  tls: true
+  servername: nevra.netvia.ir
+  client-fingerprint: chrome
+- name: 'US | 美国(yudou99.com 玉豆分享) #4'
+  type: vless
+  server: 104.18.152.233
+  port: 443
+  uuid: 08b006dc-17e4-411d-9528-4369d72ad646
+  network: ws
+  tls: true
+  servername: support.zoom.us.ex33r.eu.cc
+  ws-opts:
+    path: /sg-melbi
+    headers:
+      Host: support.zoom.us.ex33r.eu.cc
+- name: 'US | 美国(yudou99.com 玉豆分享) #5'
+  type: vless
+  server: www.visa.com
+  port: 2053
+  uuid: 27b1488b-770e-41cf-806a-3d6ca6ab7189
+  network: ws
+  tls: true
+  servername: 126.twperfect.com
+  client-fingerprint: firefox
+  ws-opts:
+    path: /vless-argo?ed=2560
+    headers:
+      Host: 126.twperfect.com
+- name: US | vless-2113276034
+  network: ws
+  port: 8080
+  server: 104.20.5.134
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: US | vless-2121514005
+  network: ws
+  port: 443
+  server: 104.18.32.1
+  servername: vless.kingdudu.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 80594c83-d684-48e5-a5fc-ee08fcba622c
+- name: US | vless-2113600708
+  network: ws
+  port: 8080
+  server: 104.26.13.54
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: US | vless-2123239218
+  network: ws
+  port: 2053
+  server: 172.66.1.216
+  servername: proxytunnel-2sf.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+- name: US | vless-2117128082
+  network: ws
+  port: 8080
+  server: 172.67.66.177
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: US | vless-2123239270
+  network: ws
+  port: 2053
+  server: 104.20.30.190
+  servername: proxytunnel-dze.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+- name: US | vless-2123239177
+  network: ws
+  port: 2083
+  server: 104.19.42.140
+  servername: proxytunnel-5w4.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+- name: US | vless-2123239208
+  network: ws
+  port: 2053
+  server: 104.19.2.148
+  servername: proxytunnel-46z.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+- name: US | vless-2123239187
+  network: ws
+  port: 8443
+  server: 172.64.153.88
+  servername: proxytunnel-4f0.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+- name: US | vless-2123239217
+  network: ws
+  port: 443
+  server: 104.17.189.25
+  servername: proxytunnel-2ev.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+- name: US | vless-2123239242
+  network: ws
+  port: 2083
+  server: 172.64.159.191
+  servername: proxytunnel-bnp.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+- name: US | vless-2123239257
+  network: ws
+  port: 443
+  server: 104.19.57.92
+  servername: proxytunnel-e5i.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+- name: US | vless-2117640679
+  network: ws
+  port: 8080
+  server: 104.16.118.43
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: US | vless-2123239190
+  network: ws
+  port: 2087
+  server: 104.18.42.141
+  servername: proxytunnel-wpx.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+- name: US | vless-2123239189
+  network: ws
+  port: 443
+  server: 104.19.34.37
+  servername: proxytunnel-btp.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+- name: US | vless-2123238294
+  network: ws
+  port: 2096
+  server: 104.16.205.223
+  servername: proxytunnel-4w1.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+- name: US | vless-2123239176
+  network: ws
+  port: 443
+  server: 104.19.46.172
+  servername: proxytunnel-4j6.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+- name: US | vless-2123239252
+  network: ws
+  port: 2087
+  server: 104.17.103.82
+  servername: proxytunnel-8t5.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+- name: CR | [510ms] ❓Other_13|261KB/s|B007-260618 [379b8b228
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 190.93.247.129
+  sub_tag: B007-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ea2719c-23e1-4cde-b192-c8652d55d9e5
+  ws-opts:
+    headers:
+      Host: cfnode-11ivy8.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 5.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/46.0.2490.80 Safari/537.36
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+  servername: cfnode-11ivy8.pages.dev
+- type: vless
+  name: US | [544ms] US美国(mibei77.com 米贝节点分享) (35)
+  server: www.vmware.com
+  port: 2087
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  udp: true
+  tls: true
+  servername: v7-e4v.pages.dev
+  sni: v7-e4v.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: v7-e4v.pages.dev
+- name: 'US | 🏳[www.v2nodes.com] vless- #12'
+  type: vless
+  server: 104.18.109.147
+  port: 2052
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  network: ws
+  ws-opts:
+    path: /Telegram-XV2ry2?ed=2048
+    headers:
+      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+- name: CA | 🇸🇬[www.v2nodes.com] vless-SG-8...
+  type: vless
+  server: 162.159.152.4
+  port: 443
+  uuid: f2a73750-3087-48ff-a763-1348c15dce68
+  network: ws
+  servername: rAyAn-007.mAxImA.DpDnS.OrG
+  ws-opts:
+    path: /fp=chromesecurity=tls
+    headers:
+      Host: rAyAn-007.mAxImA.DpDnS.OrG
+- name: US | 🇫🇷FR法国丨yoyapai.com\r
+  type: trojan
+  server: 104.18.152.152
+  port: 443
+  password: humanity
+  sni: www.ignitelimit.com
+  skip-cert-verify: true
+- name: 'US | 🇫🇷FR法國丨yoyapai.com\r #2'
+  type: trojan
+  server: 104.18.152.50
+  port: 443
+  password: humanity
+  sni: www.ignitelimit.com
+  skip-cert-verify: true
+- name: US | ❓未知丨yoyapai.com\r
+  type: trojan
+  server: 104.18.152.108
+  port: 443
+  password: humanity
+  sni: www.ignitelimit.com
+  skip-cert-verify: true
+- name: US | 🇨🇦CA加拿大丨yoyapai.com\r
+  type: trojan
+  server: 104.18.152.208
+  port: 443
+  password: humanity
+  sni: www.ignitelimit.com
+  skip-cert-verify: true
+- name: CR | 🏁RELAY-190.93.244.2-0012
+  type: vmess
+  server: 190.93.244.2
+  port: 443
+  uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: lg1.trump2023.us
+  ws-opts:
+    path: /ECTCJ0DF
+    headers:
+      Host: lg1.trump2023.us
+- name: US | ⚡ b2n.ir/v2ray-configs | 613
+  type: trojan
+  server: 104.16.174.46
+  port: 443
+  password: humanity
+  sni: www.ignitelimit.com
+  network: ws
+  ws-opts:
+    path: /assignment
+    headers:
+      Host: ''
+- name: US | 🏁RELAY-141.101.114.150-1425
+  type: vmess
+  server: 141.101.114.150
+  port: 443
+  uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: clash6.ssr-free.xyz
+  ws-opts:
+    path: /dongtaiwang.com
+    headers:
+      Host: clash6.ssr-free.xyz
+- name: US | 🏁RELAY-172.64.150.170-1467
+  type: vmess
+  server: 172.64.150.170
+  port: 443
+  uuid: 65218fe8-d9c2-4e07-95bb-cb6e379a440b
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: 001frg.pages.dev
+  ws-opts:
+    path: /65218fe8-d9c2-4e07-95bb-cb6e379a440b-vm
+    headers:
+      Host: 001frg.pages.dev
+- name: CY | 🏁RELAY-154.92.9.197-8315
+  type: vmess
+  server: 154.92.9.197
+  port: 80
+  uuid: dd41b5cb-b72e-4a8c-c75a-3ecc928d6eb3
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /blue
+    headers:
+      Host: ''
+- name: US | 🏁RELAY-104.16.0.1-1766
+  type: vmess
+  server: 104.16.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: CA | 🏁RELAY-198.41.203.1-0091
+  type: vmess
+  server: 198.41.203.1
+  port: 443
+  uuid: 267a9f38-40d8-4ed6-ab58-cafc67e9c933
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: lg1.cfcdn2.xyz
+  ws-opts:
+    path: /VHONOFZ3
+    headers:
+      Host: lg1.cfcdn2.xyz
+- name: CR | 🏁RELAY-190.93.244.200-0077
+  type: vmess
+  server: 190.93.244.200
+  port: 443
+  uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: opfr1.v2rayfree1.xyz
+  ws-opts:
+    path: /IYKLD53M
+    headers:
+      Host: opfr1.v2rayfree1.xyz
+- name: US | vless-2111148363
+  type: vless
+  server: 104.17.21.111
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- type: vless
+  name: CA | FR法國丨yoyapai.com (3)
+  server: 162.159.43.131
+  port: 443
+  uuid: 407ecce0-dc85-465f-89f5-e520e9378baf
+  udp: true
+  tls: true
+  servername: ld.223350.xyz
+  sni: ld.223350.xyz
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ld.223350.xyz
+- type: vless
+  name: CA | 🇺🇸US美國丨yoyapai.com (2)
+  server: 108.162.194.135
+  port: 443
+  uuid: 659a9075-d5ab-4fd2-bf34-b37043fae832
+  udp: true
+  tls: true
+  servername: nbhhh.mrcool.kdns.fr
+  sni: nbhhh.mrcool.kdns.fr
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: nbhhh.mrcool.kdns.fr
+- type: vless
+  name: US | ❓免費節點丨yoyapai.com
+  server: 45.40.150.4
+  port: 80
+  uuid: 72c2b7cc-fcd9-494f-8a2e-21dcd062ff11
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /pyip=Telegram🇨🇳++
+    headers:
+      Host: holy-breeze-0bac.47-dec.workers.dev
+- type: vless
+  name: US | ❓未知丨yoyapai.com (37)
+  server: 108.162.198.178
+  port: 80
+  uuid: 47fcef29-ab4e-4aa6-932b-d95a18f28a4e
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 8nj2r.2k8t.f88.hh.vavava.kdns.fr
+- type: vmess
+  name: US | 🇹🇭TH泰国
+  server: www.true.th
+  port: 80
+  uuid: a150d554-e962-4632-829f-ee583ada3f95
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /htun
+    headers:
+      Host: d7pu5mzr9c4b0.cloudfront.net
+- type: vless
+  name: US | 🇹🇭TH泰國丨yoyapai.com (2)
+  server: www.true.th
+  port: 80
+  uuid: 63ae5b68-f6f8-432e-b440-d975053cfbc2
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /than
+    headers:
+      Host: d16l6nb4do0zu4.cloudfront.net
+- type: vless
+  name: US | 🇰🇷KR韩國丨yoyapai.com
+  server: 104.17.144.29
+  port: 8880
+  uuid: 81d55675-8570-4b40-9a77-3125339a0f86
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.KR.CMLiussss.net
+    headers:
+      Host: spring-sound-8d8e.36-9ff.workers.dev
+- type: vmess
+  name: US | 🇨🇦CA加拿大
+  server: hk2.998998.best
+  port: 443
+  uuid: 5504eaa8-1395-402f-8e0e-75ecd762e627
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: server15.9966338.xyz
+  sni: server15.9966338.xyz
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /asivewritten
+    headers:
+      Host: server15.9966338.xyz
+- type: vless
+  name: US | ❓未知丨yoyapai.com (51)
+  server: 104.17.136.102
+  port: 2087
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: rezanoori4295.pages.dev
+- type: vless
+  name: US | ❓未知丨yoyapai.com (54)
+  server: 172.67.74.177
+  port: 2083
+  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
+  udp: true
+  tls: true
+  servername: edge.yzkvm.top
+  sni: edge.yzkvm.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: edge.yzkvm.top
+- type: vless
+  name: CR | US美国(mibei77.com 米贝节点分享) (2)
+  server: help1.digikala-aparat-zula.com
+  port: 443
+  uuid: 20e565e1-3858-40bf-94e8-4ec9624fc985
+  udp: true
+  tls: true
+  servername: wallweb8.pages.dev
+  sni: wallweb8.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: wallweb8.pages.dev
+- type: vless
+  name: US | US美国(mibei77.com 米贝节点分享) (19)
+  server: 172.66.0.118
+  port: 8443
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  udp: true
+  tls: true
+  servername: senflarelink-node-m3bfbn.pages.dev
+  sni: senflarelink-node-m3bfbn.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: senflarelink-node-m3bfbn.pages.dev
+- type: vless
+  name: US | RU俄罗斯(mibei77.com 米贝节点分享) (13)
+  server: 172.64.190.13
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  sni: jp3.yohototo.top
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /tyxyws
+- type: vless
+  name: US | CA加拿大(mibei77.com 米贝节点分享)
+  server: 172.64.149.88
+  port: 443
+  uuid: d37a75db-76b6-4db8-b213-0d5b044d138d
+  udp: true
+  tls: true
+  servername: top-e4s.pages.dev
+  sni: top-e4s.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: top-e4s.pages.dev
+- name: US | 🇫🇷FR_14|649KB/s|B007-260618 [18a612463211]
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  network: ws
+  port: 443
+  server: 104.27.109.16
+  sub_tag: B007-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 67ab86b7-69fb-41bf-8967-290cbd08f0ac
+  ws-opts:
+    headers:
+      Host: jldmwa9cfrug7b03cr1vs.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.102 Safari/537.36
+    path: /vl/43gYvFJEPmUtPFSZ
+    early-data-header-name: Sec-WebSocket-Protocol
+    max-early-data: 2560
+  xudp: true
+  packet-encoding: xudp
+  servername: jLDmwA9CfRug7b03Cr1vs.paGes.DEV
+- name: US | 🇫🇷FR_26|90KB/s|B007-260618 [51c5d9d09f2f]
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 172.66.47.56
+  sub_tag: B007-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3dc83518-4002-485e-a066-d3bbcaaa2b2e
+  ws-opts:
+    headers:
+      Host: k9-85j.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/69.0.3497.100 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: k9-85j.pages.dev
+- name: US | 🇫🇷FR_2|339KB/s|M003-260806 [5197692559ec]
+  type: trojan
+  server: russia.com
+  port: 443
+  password: bpb-trojan
+  sni: kargar001.pages.dev
+  network: ws
+  ws-opts:
+    path: /tr?ed=2560
+    headers:
+      Host: ''
+- name: US | 🇫🇷FR_8|215KB/s [5a306a8f6a00]
+  type: vless
+  server: 8.35.211.43
+  port: 2053
+  uuid: 56e4896e-90a9-4fe0-8480-90d3d68b9928
+  network: ws
+  tls: true
+  servername: go.iranfree.de5.net
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: go.iranfree.de5.net
+- name: US | 🇫🇷FR_6|246KB/s|M003-260806 [c0dff4b96d75]
+  type: vless
+  server: 172.67.75.172
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+proxy-groups:
+- name: 2 高速稳定
+  type: select
+  proxies:
+  - US | vless-2123239194
+  - CA | vless-1968775444
+  - US | vless-2123239258
+  - US | vless-2123239250
+  - CA | vless-2123239238
+  - US | vless-2117640725
+  - US | vless-2123239230
+  - US | vless-2123239262
+  - US | vless-2123239236
+  - US | vless-2123239186
+  - US | vless-2123239244
+  - US | vless-2123238297
+  - US | vless-2123239219
+  - US | vless-2123239266
+  - US | vless-2123239274
+  - US | [433ms] 🇫🇷FR_32|530KB/s|A001-260618 [d33327c0d36
+  - US | [533ms] US美国(mibei77.com 米贝节点分享) (43)
+  - US | [574ms] 🇫🇷FR_24|306KB/s|M003-260806 [12be217f0c2
+  - US | [1202ms] ❓Other_20|67KB/s|M003-260806 [4ec70eaf2
+  - 'US | 🇯🇵[www.v2nodes.com] vless-JP-1... #1'
+  - US | 🇱🇰[www.v2nodes.com] vless-LK-6...
+  - 'US | 🇸🇬[www.v2nodes.com] vless-SG-2... #1'
+  - US | 🏳[www.v2nodes.com] trojan-
+  - 'US | 🇩🇪 德国 | DEU #5'
+  - US | @DeltaKroneckerGithub_3021_IPV4
+  - US | 🇺🇸_US_美国_IPV4 (6)
+  - US | 🇯🇵 日本 | JPN
+  - US | 🇫🇷FR法國丨yoyapai.com\r
+  - US | 🇺🇸US美國丨yoyapai.com\r
+  - US | 🇺🇸US美国丨yoyapai.com\r
+  - CA | 🏁RELAY-162.159.36.149-8247
+  - 'US | 🇸🇬[www.v2nodes.com] vless-SG-1... #2'
+  - US | 🇯🇵[www.v2nodes.com] vless-JP-1...
+  - US | 🇩🇪DE_1|1.2MB/s
+  - US | US24
+  - US | 🏁RELAY-104.27.0.1-1769
+  - CR | 🏁RELAY-190.93.245.170-0076
+  - CR | 🏁RELAY-190.93.246.195-0075
+  - CA | 🏁RELAY-198.41.203.5-0074
+  - US | 🏁RELAY-141.101.115.134-0073
+  - US | 🏁RELAY-141.101.114.134-0072
+  - BZ | 🏁RELAY-203.30.188.120-0071
+  - CY | 🏁RELAY-203.24.108.8-0067
+  - BZ | 🏁RELAY-203.30.190.190-0066
+  - BZ | 🏁RELAY-203.30.188.188-0059
+  - US | 🏁RELAY-141.101.114.120-0057
+  - US | vless-2108105472
+  - US | vless-2115057386
+  - US | vless-2115619702
+  - US | vless-2119266616
+  - US | vless-2089216038
+  - US | vless-2090015134
+  - US | vless-2089233071
+  - CA | FR法國丨yoyapai.com (2)
+  - US | 🇫🇮FI芬兰丨yoyapai.com
+  - US | 🇺🇸US美國丨yoyapai.com (4)
+  - US | 🇻🇳VN越南丨yoyapai.com
+  - US | US美国(mibei77.com 米贝节点分享) (14)
+  - US | US美国(mibei77.com 米贝节点分享) (23)
+  - US | US美国(mibei77.com 米贝节点分享) (38)
+  - US | US美国(mibei77.com 米贝节点分享) (44)
+  - US | FR法国(mibei77.com 米贝节点分享) (3)
+  - US | ❓Other_12|214KB/s|M003-260806 [05fcb9753d86]
+  - US | 🇫🇷FR_23|234KB/s|M003-260806 [08c99a9f29af]
+  - US | 🇫🇷FR_4|734KB/s|M003-260806 [820a1aacf69d]
+  - US | 🇫🇷FR_29|193KB/s|S004-260618 [971fa001fd81]
+  - US | 🇫🇷FR_19|74KB/s|M003-260806 [b87f5b2fdcc3]
+  - HK | 🇫🇷FR_8|222KB/s|M003-260806 [cc162bc70155]
+  - US | 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
+  - US | US美国(mibei77.com 米贝节点分享)
+  - US | 🇫🇷FR_7|321KB/s|M003-260806 [3fc828b825d7]
+  - US | ❓Other_8|182KB/s|R002-260618 [6caefe130e6d]
+  - US | ❓Other_5|78KB/s|M003-260806 [ee28d18b52c8]
+  - FR | 🇫🇷FR_17|542KB/s|Q001-260618 [513b5e4f91e5]
+  - US | 🇫🇷FR_22|199KB/s|Q001-260618 [fe67102ea254]
+  - 'US | US美国(mibei77.com 米贝节点分享) #2'
+  - 'US | US美国(mibei77.com 米贝节点分享) #3'
+  - 'US | US美国(mibei77.com 米贝节点分享) #4'
+  - US | 🇺🇸_US_美国
+  - LU | 🇷🇺_RU_俄罗斯
+  - 'US | 🇺🇸_US_美国 #2'
+  - US | 🇺🇸_US_美国->🇨🇦_CA_加拿大
+  - 'US | 🇺🇸_US_美国 #3'
+  - CA | 🇺🇸_US_美国
+  - 'US | 🇺🇸_US_美国 #4'
+  - 'US | 🇺🇸_US_美国 #5'
+  - 'US | 🇺🇸_US_美国 #6'
+  - 'US | 🇺🇸_US_美国 #7'
+  - 'US | 🇺🇸_US_美国 #8'
+  - CR | 美国(yudou99.com 玉豆分享)
+  - US | 美国(yudou99.com 玉豆分享)
+  - 'US | 美国(yudou99.com 玉豆分享) #2'
+  - 'US | 美国(yudou99.com 玉豆分享) #3'
+  - DE | 德国(yudou99.com 玉豆分享)
+  - 'US | 美国(yudou99.com 玉豆分享) #4'
+  - 'US | 美国(yudou99.com 玉豆分享) #5'
+  - US | vless-2113276034
+  - US | vless-2121514005
+  - US | vless-2113600708
+  - US | vless-2123239218
+  - US | vless-2117128082
+  - US | vless-2123239270
+  - US | vless-2123239177
+  - US | vless-2123239208
+  - US | vless-2123239187
+  - US | vless-2123239217
+  - US | vless-2123239242
+  - US | vless-2123239257
+  - US | vless-2117640679
+  - US | vless-2123239190
+  - US | vless-2123239189
+  - US | vless-2123238294
+  - US | vless-2123239176
+  - US | vless-2123239252
+  - CR | [510ms] ❓Other_13|261KB/s|B007-260618 [379b8b228
+  - US | [544ms] US美国(mibei77.com 米贝节点分享) (35)
+  - 'US | 🏳[www.v2nodes.com] vless- #12'
+  - CA | 🇸🇬[www.v2nodes.com] vless-SG-8...
+  - US | 🇫🇷FR法国丨yoyapai.com\r
+  - 'US | 🇫🇷FR法國丨yoyapai.com\r #2'
+  - US | ❓未知丨yoyapai.com\r
+  - US | 🇨🇦CA加拿大丨yoyapai.com\r
+  - CR | 🏁RELAY-190.93.244.2-0012
+  - US | ⚡ b2n.ir/v2ray-configs | 613
+  - US | 🏁RELAY-141.101.114.150-1425
+  - US | 🏁RELAY-172.64.150.170-1467
+  - CY | 🏁RELAY-154.92.9.197-8315
+  - US | 🏁RELAY-104.16.0.1-1766
+  - CA | 🏁RELAY-198.41.203.1-0091
+  - CR | 🏁RELAY-190.93.244.200-0077
+  - US | vless-2111148363
+  - CA | FR法國丨yoyapai.com (3)
+  - CA | 🇺🇸US美國丨yoyapai.com (2)
+  - US | ❓免費節點丨yoyapai.com
+  - US | ❓未知丨yoyapai.com (37)
+  - US | 🇹🇭TH泰国
+  - US | 🇹🇭TH泰國丨yoyapai.com (2)
+  - US | 🇰🇷KR韩國丨yoyapai.com
+  - US | 🇨🇦CA加拿大
+  - US | ❓未知丨yoyapai.com (51)
+  - US | ❓未知丨yoyapai.com (54)
+  - CR | US美国(mibei77.com 米贝节点分享) (2)
+  - US | US美国(mibei77.com 米贝节点分享) (19)
+  - US | RU俄罗斯(mibei77.com 米贝节点分享) (13)
+  - US | CA加拿大(mibei77.com 米贝节点分享)
+  - US | 🇫🇷FR_14|649KB/s|B007-260618 [18a612463211]
+  - US | 🇫🇷FR_26|90KB/s|B007-260618 [51c5d9d09f2f]
+  - US | 🇫🇷FR_2|339KB/s|M003-260806 [5197692559ec]
+  - US | 🇫🇷FR_8|215KB/s [5a306a8f6a00]
+  - US | 🇫🇷FR_6|246KB/s|M003-260806 [c0dff4b96d75]
+rules:
+- MATCH,2 高速稳定

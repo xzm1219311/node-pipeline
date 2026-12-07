@@ -1,0 +1,22 @@
+[15:58:33] source Au1rxx-isp: 92 parsed
+[15:58:33] source OgdenThomas-us-resi FAILED: HTTP Error 404: Not Found
+[15:58:33] source oversizexl-FreeSubsCheck: 90 parsed
+[15:58:33] source Ariston-gold FAILED: HTTP Error 404: Not Found
+[15:58:34] source 0xRadikal-top100: 100 parsed
+[15:58:35] source Au1rxx-full: 1768 parsed
+[15:58:35] source wzmwayne-aio: 777 parsed
+[15:58:35] source nodesradar: 500 parsed
+[15:58:36] source node-sub-zixf: 768 parsed
+[15:58:36] source Barabama-clash: 515 parsed
+[15:58:36] source Barabama-merged: 751 parsed
+[15:58:36] raw=5361 deduped=1721
+[15:58:48] tcp prefilter alive=1525
+[15:59:49] ip-api records: 1486/1488
+[15:59:49] category 1a-us-home: 7
+[15:59:49] category 1b-other-home: 96
+[15:59:49] category 1c-dc: 300
+[15:59:49] category 1d-general: 300
+[15:59:49] category 2-fast: 150
+[15:59:49] category 3a-us-home-chain: 7
+[15:59:49] category 3b-other-home-chain: 96
+[15:59:49] done in 75s

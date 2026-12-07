@@ -1,0 +1,88 @@
+{
+ "updated_utc": "2026-12-07T15:59:49Z",
+ "updated_cst": "2026-12-07 23:59 CST",
+ "mode": "prefilter",
+ "chain_enabled": false,
+ "verify_ran": false,
+ "funnel": {
+  "raw": 5361,
+  "deduped": 1721,
+  "tcp_alive": 1525,
+  "verified_alive": null,
+  "published_total": 956
+ },
+ "counts": {
+  "1a-us-home": 7,
+  "1b-other-home": 96,
+  "1c-dc": 300,
+  "1d-general": 300,
+  "2-fast": 150,
+  "3a-us-home-chain": 7,
+  "3b-other-home-chain": 96
+ },
+ "txt_skipped_no_uri": 0,
+ "sources": [
+  {
+   "name": "Au1rxx-isp",
+   "ok": true,
+   "parsed": 92
+  },
+  {
+   "name": "OgdenThomas-us-resi",
+   "ok": false,
+   "parsed": 0
+  },
+  {
+   "name": "oversizexl-FreeSubsCheck",
+   "ok": true,
+   "parsed": 90
+  },
+  {
+   "name": "Ariston-gold",
+   "ok": false,
+   "parsed": 0
+  },
+  {
+   "name": "0xRadikal-top100",
+   "ok": true,
+   "parsed": 100
+  },
+  {
+   "name": "Au1rxx-full",
+   "ok": true,
+   "parsed": 1768
+  },
+  {
+   "name": "wzmwayne-aio",
+   "ok": true,
+   "parsed": 777
+  },
+  {
+   "name": "nodesradar",
+   "ok": true,
+   "parsed": 500
+  },
+  {
+   "name": "node-sub-zixf",
+   "ok": true,
+   "parsed": 768
+  },
+  {
+   "name": "Barabama-clash",
+   "ok": true,
+   "parsed": 515
+  },
+  {
+   "name": "Barabama-merged",
+   "ok": true,
+   "parsed": 751
+  }
+ ],
+ "runtime_sec": 75,
+ "notes": [
+  "流水线运行在 GitHub Actions 海外 runner 上：存活与延迟均为海外视角实测。",
+  "国内直连可达性无法从海外实测，未做验证，请勿把本订阅当作已验证国内直连。",
+  "家宽/原生判定 = ip-api 浅筛（hosting/proxy/ISP）+ ASN/机构关键词复核，宁缺毋滥；机房不会标成家宽。",
+  "延迟为 runner 到节点再到测试页的真实转发延迟（verify 模式）；prefilter 模式下为 TCP 连接耗时。"
+ ]
+}

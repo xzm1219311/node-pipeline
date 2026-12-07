@@ -1,0 +1,107 @@
+proxies:
+- name: US | vless-2083718630
+  network: ws
+  port: 2053
+  server: 130.12.47.179
+  servername: v1-24z.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: US | vless-2115983729
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
+    short-id: 93923204863bd5bd
+  server: 154.40.137.87
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: US | vless-2115983736
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
+    short-id: 472c65f5eb2cec18
+  server: 38.125.120.177
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: US | vless-2125252689
+  network: tcp
+  port: 40410
+  reality-opts:
+    public-key: wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw
+    short-id: d24288ca
+  server: 216.167.119.75
+  servername: explore.amd.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0ef50eb6-5115-4809-8092-ae42e254aa83
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: US | vless-2121393074
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+    short-id: ''
+  server: 176.126.122.121
+  servername: www.worldoftanks.asia
+  tls: true
+  type: vless
+  udp: true
+  uuid: b1baf834-566b-4d93-86b8-d7e220ab4b42
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: US | [640ms] vless-2120691359
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+    short-id: ''
+  server: hostelers-vocatives.freevideochats.org
+  servername: www.worldoftanks.asia
+  tls: true
+  type: vless
+  udp: true
+  uuid: b1baf834-566b-4d93-86b8-d7e220ab4b42
+- name: US | 🇭🇰 Hong Kong 25
+  type: vmess
+  server: 154.37.223.56
+  port: 52080
+  uuid: f1ac5c82-00a4-400b-bb20-530c91b7c5bb
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /QQqun-737805443
+proxy-groups:
+- name: 3A 美国家宽硬骨头(链式)
+  type: select
+  proxies:
+  - US | vless-2083718630
+  - US | vless-2115983729
+  - US | vless-2115983736
+  - US | vless-2125252689
+  - US | vless-2121393074
+  - US | [640ms] vless-2120691359
+  - US | 🇭🇰 Hong Kong 25
+rules:
+- MATCH,3A 美国家宽硬骨头(链式)
