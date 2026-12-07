@@ -17,7 +17,7 @@ jobs:
       contents: write
     env:
       MODE: verify
-      ENABLE_CHAINS: '0'
+      ENABLE_CHAINS: '1'
       DEADLINE_MIN: '75'
     steps:
       - uses: actions/checkout@v4

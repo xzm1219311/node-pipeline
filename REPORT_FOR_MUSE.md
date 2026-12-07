@@ -25,4 +25,5 @@
 
 - 阶段 1（骨架）✅ 已跑通：run 47860585965（2026-12-07T15:58Z，success）。首轮数据：原始 5361 → 去重 1721 → TCP 存活 1525 → 发布 956；1A=7、1B=96、1C=300（触顶截断）、1D=300（触顶截断）、2=150、3A=7、3B=96；单轮 75 秒。meta.json 与 14 个产物文件均已提交，状态页已启用 Pages。
   - 首轮发现并修正：OgdenThomas 分片路径已变更（residential-by-country/ 取消，改走 output/by-country/clash-US.yaml）；Edsel-Rahimi/Ariston 仓库已不存在（API 404），从数据源移除，其"发布方双引擎验活池"的角色由 oversizexl 与 0xRadikal 覆盖。
-- 阶段 2（内核验证）：workflow 切 MODE=verify，下载官方 mihomo 二进制做真实转发延迟测试；分类 2 按实测延迟排序，验证不通淘汰。结果待补记。
+- 阶段 2（内核验证）✅ 已跑通：run 47861375315（2026-12-07T16:02Z，success，含 mihomo 下载步骤）。数据：原始 5381 → 去重 1727 → TCP 存活 1537 → **内核真实转发存活 745**（mihomo delay 接口实测 1727 个候选，61 秒测完；TCP 通但不转发的节点被淘汰，这正是旧项目缺的那道关）→ 发布 627；1A=3、1B=36、1C=123、1D=300（触顶）、2=126（延迟 ≤1000ms 按实测升序）、3A=3、3B=36；单轮 134 秒。OgdenThomas 新路径生效（20 条）。
+- 阶段 3（链式+收尾）：ENABLE_CHAINS=1，3A/3B 的 YAML 内置 FRONT 前置组（优先 SG/HK/JP/KR/TW 的高速节点），家宽节点 dialer-proxy 经 FRONT 出网。要求最终配置连续稳定运行两轮以上。结果待补记。
