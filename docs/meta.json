@@ -1,31 +1,31 @@
 {
- "updated_utc": "2026-12-08T05:30:22Z",
- "updated_cst": "2026-12-08 13:30 CST",
+ "updated_utc": "2026-12-08T07:49:40Z",
+ "updated_cst": "2026-12-08 15:49 CST",
  "mode": "verify",
  "chain_enabled": true,
  "verify_ran": true,
  "funnel": {
-  "raw": 5299,
-  "deduped": 1662,
-  "tcp_alive": 1517,
-  "verified_alive": 829,
-  "published_total": 687
+  "raw": 5327,
+  "deduped": 1663,
+  "tcp_alive": 1509,
+  "verified_alive": 781,
+  "published_total": 623
  },
  "counts": {
   "1a-us-home": 4,
-  "1b-other-home": 28,
-  "1c-dc": 173,
+  "1b-other-home": 26,
+  "1c-dc": 135,
   "1d-general": 300,
-  "2-fast": 150,
+  "2-fast": 128,
   "3a-us-home-chain": 4,
-  "3b-other-home-chain": 28
+  "3b-other-home-chain": 26
  },
  "txt_skipped_no_uri": 0,
  "sources": [
   {
    "name": "Au1rxx-isp",
    "ok": true,
-   "parsed": 92
+   "parsed": 89
   },
   {
    "name": "OgdenThomas-us-resi",
@@ -45,7 +45,7 @@
   {
    "name": "Au1rxx-full",
    "ok": true,
-   "parsed": 1687
+   "parsed": 1718
   },
   {
    "name": "wzmwayne-aio",
@@ -73,7 +73,7 @@
    "parsed": 751
   }
  ],
- "runtime_sec": 124,
+ "runtime_sec": 126,
  "notes": [
   "流水线运行在 GitHub Actions 海外 runner 上：存活与延迟均为海外视角实测。",
   "国内直连可达性无法从海外实测，未做验证，请勿把本订阅当作已验证国内直连。",
