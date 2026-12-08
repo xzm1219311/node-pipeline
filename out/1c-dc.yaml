@@ -1,23 +1,17 @@
 proxies:
-- name: US | 🇫🇷FR_12|680KB/s|M003-260806 [2094ba8c0f4a]
-  client-fingerprint: chrome
-  network: ws
-  port: 443
-  server: 172.64.145.94
-  sub_tag: M003-260806
-  tls: true
+- name: US | 🇫🇷FR_19|249KB/s|M003-260806 [46afb9507916]
   type: vless
-  udp: true
-  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  server: fast-route-4aa49d-gw.staging-api-05a87c.workers.dev
+  port: 443
+  uuid: ac532d5e-2b9c-45a2-85df-37b3b74cffde
+  network: ws
+  tls: true
+  servername: fast-route-4aa49d-gw.staging-api-05a87c.workers.dev
+  client-fingerprint: chrome
   ws-opts:
+    path: /9dffa10cc2d3b317?ed=2560
     headers:
-      Host: powered-by-surena.configfarsi695fd01a94fe7.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/65.0.3325.181 Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: powered-by-surena.configfarsi695fd01a94fe7.workers.dev
+      Host: fast-route-4aa49d-gw.staging-api-05a87c.workers.dev
 - name: CA | ❓Other_2|241KB/s|B007-260618 [b3b8a55cb47a]
   type: vless
   server: saas.sin.fan
@@ -31,6 +25,31 @@ proxies:
     path: /p
     headers:
       Host: vp8.1145678.xyz
+- name: US | 美国(yudou99.com 玉豆分享)
+  type: vless
+  server: www.visa.com
+  port: 2053
+  uuid: 27b1488b-770e-41cf-806a-3d6ca6ab7189
+  network: ws
+  tls: true
+  servername: 126.twperfect.com
+  client-fingerprint: firefox
+  ws-opts:
+    path: /vless-argo?ed=2560
+    headers:
+      Host: 126.twperfect.com
+- name: US | US 🇺🇸 | @Raydikalx | 818A45
+  type: vless
+  server: 104.20.0.89
+  port: 2053
+  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
+  network: ws
+  tls: true
+  servername: farsnewsir.pages.dev
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
+    headers:
+      Host: farsnewsir.pages.dev
 - type: vless
   name: US | US美国(mibei77.com 米贝节点分享) (35)
   server: www.vmware.com
@@ -46,19 +65,6 @@ proxies:
     path: /
     headers:
       Host: v7-e4v.pages.dev
-- name: US | 🇫🇷FR_19|249KB/s|M003-260806 [46afb9507916]
-  type: vless
-  server: fast-route-4aa49d-gw.staging-api-05a87c.workers.dev
-  port: 443
-  uuid: ac532d5e-2b9c-45a2-85df-37b3b74cffde
-  network: ws
-  tls: true
-  servername: fast-route-4aa49d-gw.staging-api-05a87c.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /9dffa10cc2d3b317?ed=2560
-    headers:
-      Host: fast-route-4aa49d-gw.staging-api-05a87c.workers.dev
 - name: US | 🇫🇮FI_3|219KB/s|M003-260806 [85db9baa6852]
   network: ws
   port: 80
@@ -75,6 +81,42 @@ proxies:
     path: /PRqCczzbfWhvkKK6
   xudp: true
   packet-encoding: xudp
+- name: US | [940ms] 美国-002
+  type: vmess
+  network: http
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+  server: 172.245.106.236
+  port: 23567
+  skip-cert-verify: true
+  tls: false
+  udp: true
+  alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+- name: US | [872ms] 美国-001
+  type: vmess
+  network: http
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  server: 172.245.106.236
+  port: 52080
+  skip-cert-verify: true
+  tls: false
+  udp: true
+  alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
 - name: CA | 🇫🇷FR_6|631KB/s|M003-260806 [1fd8175c7e9f]
   type: vless
   server: saas.sin.fan
@@ -88,28 +130,6 @@ proxies:
     path: /images
     headers:
       Host: vp7.1145678.xyz
-- name: US | hysteria2-2093033507
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 3.16.50.88
-  skip-cert-verify: true
-  sni: 3.16.50.88
-  type: hysteria2
-- name: CA | [281ms] hysteria2-2108660855
-  password: Hy2@66.154.102.29#Secure
-  port: 8444
-  server: 66.154.102.29
-  skip-cert-verify: true
-  sni: www.microsoft.com
-  type: hysteria2
-- name: US | 🇺🇸US_11|210KB/s|M003-260806 [87814e5cd8e0]
-  type: vmess
-  server: 43.173.67.42
-  port: 47116
-  uuid: fc3347e2-007d-4cad-fe28-3d80672c3ccc
-  alterId: 0
-  cipher: auto
-  network: tcp
 - name: US | vless-2096109656
   network: tcp
   port: 35546
@@ -124,6 +144,128 @@ proxies:
   server: 66.163.117.245
   type: ss
   udp: true
+- type: ss
+  name: NL | [614ms] 🇳🇱_荷兰 (25)
+  server: 108.181.124.226
+  port: 443
+  password: 6daLqV3AjUb3
+  cipher: chacha20-ietf-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: NL | 🇳🇱 Netherlands 04
+  type: ss
+  server: 108.181.122.170
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: CJmTCCx7Ltud
+  udp: true
+- type: ss
+  name: DE | [718ms] 🇩🇪_德国 (33)
+  server: 8.211.50.195
+  port: 443
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: 2022-blake3-chacha20-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: DE | [885ms] 🇩🇪_德国 (7)
+  server: 8.211.48.219
+  port: 443
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: 2022-blake3-chacha20-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: FR | 🇩🇪 德国 | DEU
+  type: ss
+  server: 15.188.78.80
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+- name: US | vless-2107697530
+  network: tcp
+  port: 8444
+  server: 198.46.152.61
+  servername: www.microsoft.com
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: 20c84c6b-a290-4509-a61f-df91a053f6d6
+- cipher: 2022-blake3-chacha20-poly1305
+  name: IE | shadowsocks-2119510504
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  port: 443
+  server: 34.242.236.69
+  type: ss
+  udp: true
+- name: ES | 🇪🇸 Spain 02
+  type: ss
+  server: 108.181.121.178
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: WSyL4XTwNsdv
+  udp: true
+- cipher: aes-256-cfb
+  name: US | shadowsocks-2095296574
+  password: amazonskr05
+  port: 443
+  server: 43.110.53.59
+  type: ss
+  udp: true
+- type: ss
+  name: DE | [1607ms] 🇩🇪_德国 (29)
+  server: 8.211.56.132
+  port: 443
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: 2022-blake3-chacha20-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: US | 🇺🇸 美国 (United States) 22
+  server: 192.255.149.219
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9346a2f7-193d-4a9f-a64a-2386f530068e
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk
+    short-id: 96c3071ad2ae0e73
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: FR | vless-1827835706
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ''
+  server: edge.bookmai.com
+  servername: mother-earth.fyi
+  tls: true
+  type: vless
+  udp: true
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+- cipher: 2022-blake3-chacha20-poly1305
+  name: IE | shadowsocks-2120706079
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  port: 443
+  server: 54.216.85.209
+  type: ss
+  udp: true
+- name: DE | [1314ms] 🇩🇪 德国|@ripaojiedian
+  server: de004.fjolskylduoryggisverndar.com
+  port: 443
+  type: anytls
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  udp: true
+  sni: de004.fjolskylduoryggisverndar.com
+  skip-cert-verify: true
 - name: US | 🇺🇸 美国 (United States) 38 R45
   server: xray-fqer2v7f-workspace-v5kuc1.cloady.io
   port: 443
@@ -139,122 +281,22 @@ proxies:
     path: /ffeb22b7540ede98
     headers:
       Host: xray-fqer2v7f-workspace-v5kuc1.cloady.io
-- type: ss
-  name: NL | [614ms] 🇳🇱_荷兰 (25)
-  server: 108.181.124.226
-  port: 443
-  password: 6daLqV3AjUb3
-  cipher: chacha20-ietf-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: DE | [718ms] 🇩🇪_德国 (33)
-  server: 8.211.50.195
-  port: 443
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  cipher: 2022-blake3-chacha20-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: DE | [675ms] 🇩🇪_德国 (62)
-  server: 47.254.148.169
-  port: 443
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  cipher: 2022-blake3-chacha20-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: DE | 🇩🇪DE_7|204KB/s|B007-260618 [83b89fe6b4b3]
-  type: ss
-  server: 8.209.119.127
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- cipher: 2022-blake3-chacha20-poly1305
-  name: IE | shadowsocks-2120706079
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  port: 443
-  server: 54.216.85.209
-  type: ss
-  udp: true
-- name: US | 🇺🇸 美国 (United States) 22
-  server: 192.255.149.219
-  port: 443
-  udp: true
+- name: DE | 德国(yudou99.com 玉豆分享)
   type: vless
-  uuid: 9346a2f7-193d-4a9f-a64a-2386f530068e
-  flow: xtls-rprx-vision
+  server: miva.netvia.ir
+  port: 443
+  uuid: 4c687ae5-3a56-4269-950c-ea7306db566d
+  network: xhttp
   tls: true
-  reality-opts:
-    public-key: 18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk
-    short-id: 96c3071ad2ae0e73
-  servername: www.cloudflare.com
+  servername: nevra.netvia.ir
   client-fingerprint: chrome
-- name: US | vless-2107697530
+- name: TR | vless-2100779985
   network: tcp
-  port: 8444
-  server: 198.46.152.61
-  servername: www.microsoft.com
-  skip-cert-verify: true
-  tls: true
+  port: 44309
+  server: 188.132.174.237
   type: vless
   udp: true
-  uuid: 20c84c6b-a290-4509-a61f-df91a053f6d6
-- name: US | [451ms] hysteria2-2120910716
-  password: aeMYG6D9j9a9WwKELztMbmoo
-  port: 443
-  server: 107.174.40.74
-  skip-cert-verify: true
-  sni: www.microsoft.com
-  type: hysteria2
-- name: ES | 🇪🇸 Spain 02
-  type: ss
-  server: 108.181.121.178
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: WSyL4XTwNsdv
-  udp: true
-- type: ss
-  name: DE | [885ms] 🇩🇪_德国 (7)
-  server: 8.211.48.219
-  port: 443
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  cipher: 2022-blake3-chacha20-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: DE | [1007ms] 🇩🇪_德国 (6)
-  server: 8.220.83.202
-  port: 443
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  cipher: 2022-blake3-chacha20-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- cipher: 2022-blake3-chacha20-poly1305
-  name: DE | shadowsocks-2110768040
-  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
-  port: 443
-  server: 107.151.141.97
-  type: ss
-  udp: true
-- name: AE | hysteria2-2072446230
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.190
-  skip-cert-verify: true
-  sni: mother-earth.fyi
-  type: hysteria2
-- name: AE | hysteria2-2095471214
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.146
-  skip-cert-verify: true
-  sni: ''
-  type: hysteria2
+  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
 - name: TR | vless-2095129284
   network: tcp
   port: 55164
@@ -262,74 +304,20 @@ proxies:
   type: vless
   udp: true
   uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: FR | vless-1827835706
-  network: tcp
+- name: CA | CA 🇨🇦 | @Raydikalx | 7FF677
+  type: vmess
+  server: 158.51.123.34
   port: 443
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: ''
-  server: edge.bookmai.com
-  servername: mother-earth.fyi
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  alterId: 0
+  cipher: auto
+  network: ws
   tls: true
-  type: vless
-  udp: true
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-- name: AE | 🇩🇪 Germany 07
-  type: hysteria2
-  server: uk-tube-01.stre4m.net
-  port: 13337
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: mother-earth.fyi
-  skip-cert-verify: true
-- name: AE | [1210ms] hysteria2-2072455202
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.57
-  skip-cert-verify: false
-  sni: mother-earth.fyi
-  type: hysteria2
-- type: ss
-  name: DE | [717ms] 🇩🇪_德国 (15)
-  server: 107.151.141.229
-  port: 443
-  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
-  cipher: 2022-blake3-chacha20-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: DE | [1314ms] 🇩🇪 德国|@ripaojiedian
-  server: de004.fjolskylduoryggisverndar.com
-  port: 443
-  type: anytls
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  udp: true
-  sni: de004.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-- type: ss
-  name: DE | [1021ms] DE德国(mibei77.com 米贝节点分享) (4)
-  server: 47.254.149.216
-  port: 443
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  cipher: 2022-blake3-chacha20-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: DE | hysteria2-2114223949
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  port: 443
-  server: dc1.evilnet.lat
-  skip-cert-verify: true
-  sni: dc1.evilnet.lat
-  type: hysteria2
-- cipher: aes-256-cfb
-  name: US | [822ms] shadowsocks-2095296574
-  password: amazonskr05
-  port: 443
-  server: 43.110.53.59
-  type: ss
-  udp: true
+  servername: avgobeat.org
+  ws-opts:
+    path: /linkvws
+    headers:
+      Host: avgobeat.org
 - name: GB | [1034ms] 🇬🇧 英国|@ripaojiedian
   server: gb002.fjolskylduoryggisverndar.com
   port: 443
@@ -338,6 +326,15 @@ proxies:
   udp: true
   sni: gb002.fjolskylduoryggisverndar.com
   skip-cert-verify: true
+- type: ss
+  name: DE | [3027ms] DE德国(mibei77.com 米贝节点分享) (19)
+  server: 47.254.183.65
+  port: 443
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: 2022-blake3-chacha20-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: false
 - name: GB | 🇬🇧GB_2|3.5MB/s
   type: vmess
   server: uk01a.anyco.vip
@@ -352,130 +349,21 @@ proxies:
     path: /ccLS/fsldse_192.m3u8
     headers:
       Host: www.bing.com
-- name: JP | 🇯🇵 Japan 01
-  type: ss
-  server: 8.209.199.75
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: TR | vless-2100779985
-  network: tcp
-  port: 44309
-  server: 188.132.174.237
-  type: vless
-  udp: true
-  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
-- cipher: aes-256-gcm
-  name: JP | shadowsocks-2072887495
-  password: '123456'
-  port: 5555
-  server: 8.216.9.15
-  type: ss
-  udp: true
-- name: SE | [499ms] hysteria2-1903638912
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  port: 443
-  server: 50.7.38.243
-  skip-cert-verify: false
-  sni: promo.betust.net
-  type: hysteria2
-- name: JP | 🇯🇵 Japan 04
-  type: ss
-  server: 47.245.42.226
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- cipher: aes-256-gcm
-  name: JP | shadowsocks-2072887480
-  password: '123456'
-  port: 5555
-  server: 8.216.6.19
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP | shadowsocks-2072887490
-  password: '123456'
-  port: 5555
-  server: 8.211.174.191
-  type: ss
-  udp: true
-- name: JP | shadowsocks-2072887548
-  type: ss
-  server: 47.74.18.249
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: JP | 🇯🇵 Japan 08
-  type: ss
-  server: 47.245.54.15
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- cipher: aes-256-gcm
-  name: JP | shadowsocks-2072887512
-  password: '123456'
-  port: 5555
-  server: 8.216.3.83
-  type: ss
-  udp: true
 - type: vless
-  name: PL | [935ms] 🇵🇱_波兰
-  server: 144.31.4.91
+  name: SE | [1147ms] 🇸🇪_瑞典 (9)
+  server: 94.185.83.38
   port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  uuid: c1e03378-a52a-0002-898a-1edd57c26ed5
   flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: pl2.nfnpx.online
-  sni: pl2.nfnpx.online
+  servername: brointelengence.com
+  sni: brointelengence.com
   skip-cert-verify: false
   client-fingerprint: chrome
   reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: c47eebaddf019503
-- cipher: aes-256-gcm
-  name: JP | shadowsocks-2072887540
-  password: '123456'
-  port: 5555
-  server: 8.209.222.150
-  type: ss
-  udp: true
-- name: DE | vless-2092695304
-  type: vless
-  server: 177.3.216.57
-  port: 443
-  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
-  network: tcp
-  tls: true
-  servername: tradingview.com
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
-    short-id: 8f3c6e2a1b5d4f09
-- name: JP | 🇯🇵 Japan 25
-  type: ss
-  server: 47.245.32.129
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: JP | shadowsocks-2072887560
-  type: ss
-  server: 8.216.17.86
-  port: 6666
-  cipher: aes-256-gcm
-  password: '123456'
-- cipher: aes-256-gcm
-  name: JP | [758ms] shadowsocks-2072887482
-  password: '123456'
-  port: 5555
-  server: 8.209.221.90
-  type: ss
-  udp: true
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
 - type: vless
   name: AE | [730ms] 🇦🇪_阿拉伯联合酋长国
   server: 144.31.130.140
@@ -491,26 +379,13 @@ proxies:
   reality-opts:
     public-key: nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo
     short-id: eda3fdbedf69a6a3
-- name: JP | 🇯🇵 Japan 24
-  type: ss
-  server: 8.216.15.30
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+- name: US | 🇺🇸 美国 (United States) 41
+  server: lists.damnsanket.link
+  port: 48048
   udp: true
-- name: JP | shadowsocks-2072887527
   type: ss
-  server: 8.216.16.102
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: SE | hysteria2-1924749515
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  port: 443
-  server: promo.betust.net
-  skip-cert-verify: true
-  sni: ''
-  type: hysteria2
+  cipher: chacha20-ietf-poly1305
+  password: wtrTx2LG4p1e237J4TyDWm8ubRE7j6mxPjjtr4CvMNqG23kMfzoiNSdgqfaTTkDe95whzu2wR11egEjwWn5Qg3AAYMrKTCsj
 - type: vless
   name: NO | [623ms] 🇳🇴_挪威
   server: 185.181.61.35
@@ -526,28 +401,381 @@ proxies:
   reality-opts:
     public-key: 0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ
     short-id: 80658c8c412c90a1
-- name: DE | 德国(yudou99.com 玉豆分享)
+- name: SE | vless-2109431583
   type: vless
-  server: miva.netvia.ir
+  server: 150.241.75.79
   port: 443
-  uuid: 4c687ae5-3a56-4269-950c-ea7306db566d
-  network: xhttp
-  tls: true
-  servername: nevra.netvia.ir
-  client-fingerprint: chrome
-- name: PL | 未知 VLESS-44 | free-nodes
-  type: vless
-  server: media-pl2.starmy.store
-  port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  uuid: 24073efa-b561-4a0f-bc4c-7ef4e73f641c
   network: tcp
   tls: true
-  servername: pl2.nfnpx.online
+  servername: latvia-1.shared-download.vip
   flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ
+    short-id: 6ba85179e30d4fc2
+- name: SE | 🇺🇸 美国 (United States) 33
+  server: latvia-1.shared-download.vip
+  port: 443
+  udp: true
+  type: vless
+  uuid: 24073efa-b561-4a0f-bc4c-7ef4e73f641c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ
+    short-id: 6ba85179e30d4fc2
+  servername: latvia-1.shared-download.vip
+  client-fingerprint: chrome
+- name: US | 🇺🇸_US_美国_IPV4 (7)
+  type: vmess
+  server: 104.18.42.163
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: guanwang.awsno.com
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: US | 🇩🇪 Germany 04
+  type: vless
+  server: 104.18.0.181
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  udp: true
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: NL | 🇺🇸 美国 (United States) 32
+  server: 148.135.208.211
+  port: 24471
+  udp: true
+  type: vless
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: _Dw5-iVhzv4hG9nVX530fvVuGUbYnZD1U9s17CJoqio
+    short-id: a8a92bcc6870ff9d
+  servername: golubka-kzn.ru
+  client-fingerprint: chrome
+- type: ss
+  name: DE | [1007ms] 🇩🇪_德国 (6)
+  server: 8.220.83.202
+  port: 443
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: 2022-blake3-chacha20-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: EE | 🇪🇪EE_1|105KB/s|K001-260618 [968fa0ee8b0d]
+  password: None
+  port: 9443
+  server: 95.153.31.66
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- type: vless
+  name: SE | [2116ms] 🇸🇪_瑞典 (11)
+  server: 6d0d3ct.se5.h1clayd.shop
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  udp: true
+  tls: true
+  servername: 6d0d3ct.se5.h1clayd.shop
+  sni: 6d0d3ct.se5.h1clayd.shop
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+- type: vless
+  server: c3c488t.de27.hopnode.icu
+  port: 443
+  udp: true
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  servername: c3c488t.de27.hopnode.icu
   client-fingerprint: firefox
   reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: c47eebaddf019503
+    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
+    short-id: 755b0495328ac861
+  name: EE | [2280ms] 德国_E86B19
+- type: vless
+  name: US | [1715ms] 🇺🇸_美国 (7)
+  server: 35.212.159.236
+  port: 59098
+  uuid: d64cd1db-0720-4139-b366-ad6803ae53e3
+  udp: true
+  tls: true
+  servername: www.tesla.com
+  sni: www.tesla.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4
+    short-id: c7f3a060
+- type: vless
+  name: EE | 塞舌尔(mibei77.com 米贝节点分享) (2)
+  server: c2a3fcg.de27.hopnode.icu
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  servername: c2a3fcg.de27.hopnode.icu
+  sni: c2a3fcg.de27.hopnode.icu
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+    short-id: 54a479e84023e8c0
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7b9452553f64
+- name: US | 🏁RELAY-172.67.161.144-1798
+  type: vmess
+  server: 172.67.161.144
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: US | 🇯🇵 Japan 33
+  type: vless
+  server: 104.18.153.10
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: US | vless-2097044269
+  type: vless
+  server: 104.18.32.47
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  client-fingerprint: unsafe
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | vless-2089216038
+  type: vless
+  server: 172.64.150.28
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | vless-2117640541
+  type: vless
+  server: 104.20.6.134
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  client-fingerprint: unsafe
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | vless-2108104587
+  type: vless
+  server: 8.6.112.4
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  client-fingerprint: unsafe
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | vless-2099379126
+  type: vless
+  server: 104.16.148.244
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | vless-2117640569
+  type: vless
+  server: 172.67.68.157
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  client-fingerprint: unsafe
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | vless-2108104588
+  type: vless
+  server: 188.114.99.0
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  client-fingerprint: unsafe
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | vless-2101560951
+  type: vless
+  server: 172.64.146.66
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  servername: free.nadun.store
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | vless-2113276034
+  type: vless
+  server: 104.20.5.134
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | vless-2117640703
+  type: vless
+  server: 104.18.21.69
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  client-fingerprint: unsafe
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: IT | 🇺🇸 美国 (United States) 34
+  server: 13.143.185.101
+  port: 443
+  udp: true
+  type: vless
+  uuid: 36c7a91d-d589-4c26-ac59-a4999d700eb2
+  flow: xtls-rprx-vision
+  tls: true
+  servername: img.recipedaily.site
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: US | vless-2123044397
+  type: vless
+  server: 172.67.66.177
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  client-fingerprint: unsafe
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | 🇺🇸 美国 (United States) 37
+  server: 199.181.197.1
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: guanwang.awsno.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: US | vless-2089232085
+  type: vless
+  server: 104.18.41.190
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | 🇯🇵 Japan 35
+  type: vless
+  server: 104.19.33.25
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: US | vless-2113276028
+  type: vless
+  server: 104.26.13.54
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | 🇸🇬SG_4|185KB/s|A004-260618 [d205b61fe5de]
+  network: ws
+  port: 8080
+  server: 104.18.33.45
+  sub_tag: A004-260618
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  ws-opts:
+    headers:
+      Host: free.nadun.store
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.110 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+- name: US | @DeltaKroneckerGithub_3021_IPV4
+  type: vmess
+  server: 172.64.145.93
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: guanwang.awsno.com
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
 - name: US | 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
   type: vmess
   server: www.shopify.com
@@ -578,59 +806,6 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
-- name: SE | vless-2109431583
-  type: vless
-  server: 150.241.75.79
-  port: 443
-  uuid: 24073efa-b561-4a0f-bc4c-7ef4e73f641c
-  network: tcp
-  tls: true
-  servername: latvia-1.shared-download.vip
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ
-    short-id: 6ba85179e30d4fc2
-- name: SE | 🇺🇸 美国 (United States) 33
-  server: latvia-1.shared-download.vip
-  port: 443
-  udp: true
-  type: vless
-  uuid: 24073efa-b561-4a0f-bc4c-7ef4e73f641c
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ
-    short-id: 6ba85179e30d4fc2
-  servername: latvia-1.shared-download.vip
-  client-fingerprint: chrome
-- name: US | 🇺🇸 美国 (United States) 41
-  server: lists.damnsanket.link
-  port: 48048
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: wtrTx2LG4p1e237J4TyDWm8ubRE7j6mxPjjtr4CvMNqG23kMfzoiNSdgqfaTTkDe95whzu2wR11egEjwWn5Qg3AAYMrKTCsj
-- name: NL | 🇺🇸 美国 (United States) 32
-  server: 148.135.208.211
-  port: 24471
-  udp: true
-  type: vless
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: _Dw5-iVhzv4hG9nVX530fvVuGUbYnZD1U9s17CJoqio
-    short-id: a8a92bcc6870ff9d
-  servername: golubka-kzn.ru
-  client-fingerprint: chrome
-- cipher: aes-256-cfb
-  name: KR | shadowsocks-2113105126
-  password: amazonskr05
-  port: 443
-  server: 13.124.183.182
-  type: ss
-  udp: true
 - type: vmess
   name: US | 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
   server: 188.114.99.137
@@ -647,257 +822,53 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
-- cipher: aes-256-cfb
-  name: KR | shadowsocks-2113105133
-  password: amazonskr05
+- name: US | 🇩🇪 德国 | DEU
+  type: vless
+  server: 109.224.231.4
   port: 443
-  server: 3.36.122.11
-  type: ss
-  udp: true
-- cipher: aes-256-cfb
-  name: MY | shadowsocks-2113105131
-  password: amazonskr05
-  port: 443
-  server: 47.250.217.116
-  type: ss
-  udp: true
-- cipher: rc4-md5
-  name: SG | shadowsocks-1870576255
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 128.1.186.73
-  type: ss
-  udp: true
-- cipher: aes-256-cfb
-  name: MY | shadowsocks-2120168866
-  password: amazonskr05
-  port: 443
-  server: 47.250.209.214
-  type: ss
-  udp: true
-- cipher: aes-256-cfb
-  name: MY | shadowsocks-2120168867
-  password: amazonskr05
-  port: 443
-  server: 47.250.51.167
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: SG | shadowsocks-2124087681
-  password: 3042ff85fdcd417596b4924248632819
-  port: 1080
-  server: sg-telegram-khp25-viber-09773510813.premiumx.giize.com
-  type: ss
-  udp: true
-- name: EE | 🇪🇪EE_1|105KB/s|K001-260618 [968fa0ee8b0d]
-  password: None
-  port: 9443
-  server: 95.153.31.66
-  skip-cert-verify: true
-  sub_tag: K001-260618
+  uuid: 69e67b28-2e41-4ded-b66e-5a1bba9d4cfd
+  network: ws
   tls: true
-  type: http
-  username: ''
-  udp: true
-- type: vless
-  server: c3c488t.de27.hopnode.icu
+  servername: wallweb-dd2e-69e6-ilg7rc.cranl.net
+  client-fingerprint: chrome
+  ws-opts:
+    path: /vless
+    headers:
+      Host: wallweb-dd2e-69e6-ilg7rc.cranl.net
+- name: US | 🇺🇸US_19|91KB/s|M003-260806 [48e336a84faa]
+  type: vmess
+  server: 104.21.80.180
   port: 443
-  udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  network: ws
   tls: true
-  servername: c3c488t.de27.hopnode.icu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
-    short-id: 755b0495328ac861
-  name: EE | [2280ms] 德国_E86B19
-- name: TW | hysteria2-1853331609
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 160.187.100.109
-  skip-cert-verify: true
-  sni: ''
-  type: hysteria2
-- type: vless
-  name: EE | 塞舌尔(mibei77.com 米贝节点分享) (2)
-  server: c2a3fcg.de27.hopnode.icu
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  tls: true
-  servername: c2a3fcg.de27.hopnode.icu
-  sni: c2a3fcg.de27.hopnode.icu
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
-    short-id: 54a479e84023e8c0
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 7b9452553f64
-- name: TW | hysteria2-1827145810
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 103.115.109.49
-  skip-cert-verify: true
-  sni: t.me
-  type: hysteria2
-- name: TW | hysteria2-1828372442
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: vpn-tw-002.fastervpn.world
-  skip-cert-verify: true
-  sni: vpn-tw-002.fastervpn.world
-  type: hysteria2
-- name: AU | 🇦🇺 Australia 01
-  type: hysteria2
-  server: 159.13.55.48
-  port: 20000
-  password: b42d90fa667942aebc734d60
-  sni: hy2-au2.whuiy.xyz
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: b42d90fa667942aebc734d60
-  ports: 20000,20000-30000
-- type: ss
-  name: DE | [1607ms] 🇩🇪_德国 (29)
-  server: 8.211.56.132
-  port: 443
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  cipher: 2022-blake3-chacha20-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: PL | 芬兰(mibei77.com 米贝节点分享)
-  type: vless
-  server: db66aft.ch1.h1clayd.click
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  network: tcp
-  tls: true
-  servername: db66aft.ch1.h1clayd.click
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
-    short-id: 8e80a263986b5eac
-- name: HK | 🇭🇰 Hong Kong 21
-  type: hysteria2
-  server: 24.233.8.109
-  port: 443
-  password: 8294f130408299df8cab08c80bf6f819
-  sni: www.bing.com
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: c8827ab99e316c5bd414e21afa915ddf
-- name: HK | hysteria2-2089595085
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.54
-  skip-cert-verify: true
-  sni: vpn-hk-004.fastervpn.world
-  type: hysteria2
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: SG | vless-2123473107
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
-    short-id: e148f71a25c7f167
-  server: 66.90.116.78
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
-- name: SG | [1338ms] hysteria2-2103550757
-  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-  port: 443
-  server: 66.90.116.144
-  skip-cert-verify: false
-  sni: app.streamru30.net
-  type: hysteria2
-- cipher: 2022-blake3-chacha20-poly1305
-  name: IE | shadowsocks-2119510504
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  port: 443
-  server: 34.242.236.69
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 'US | 美国(yudou99.com 玉豆分享) #2'
+  type: vmess
+  server: 104.21.0.1
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  network: ws
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- cipher: 2022-blake3-aes-128-gcm
+  name: US | shadowsocks-2087325405
+  password: 1/XJ4FuKp5cmPrP+LDvGUQ==:eTX0Gm4urgfkyrATLduUHg==
+  port: 44326
+  server: 68.164.50.198
   type: ss
   udp: true
-- name: US | vless-2099379126
-  type: vless
-  server: 104.16.148.244
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: US | vless-2117640703
-  type: vless
-  server: 104.18.21.69
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  client-fingerprint: unsafe
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: US | vless-2089232085
-  type: vless
-  server: 104.18.41.190
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: US | vless-2117640569
-  type: vless
-  server: 172.67.68.157
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  client-fingerprint: unsafe
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: US | vless-2123044397
-  type: vless
-  server: 172.67.66.177
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  client-fingerprint: unsafe
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: US | vless-2101560951
-  type: vless
-  server: 172.64.146.66
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  servername: free.nadun.store
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: US | vless-2113276028
-  type: vless
-  server: 104.26.13.54
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
 - name: RU | 🇺🇸 美国 (United States) 07
   server: portal-usa.peregrine-sub.net
   port: 25037
@@ -911,227 +882,6 @@ proxies:
     short-id: c25cd373738c2b47
   servername: portal-usa.peregrine-sub.net
   client-fingerprint: chrome
-- name: DE | 🇩🇪DE_16|560KB/s|S004-260618 [1836fbeeae10]
-  type: ss
-  server: 47.245.174.186
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: HK | vless-2126812808
-  network: tcp
-  port: 10443
-  reality-opts:
-    public-key: sS-uQdh2y2uuNFUN-yM1BGbQBR_hpnerdRZ6tWULFG4
-    short-id: c5b1b4a76bba
-  server: 68.64.181.146
-  servername: www.mtr.com.hk
-  tls: true
-  type: vless
-  udp: true
-  uuid: df0afe5d-4300-43fa-ae10-fece8bc90ee4
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: SG | vless-2110732808
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: WIKmOcu_tNikVLZV7JEId9MpXr3bu94s38C_1pUbZz8
-    short-id: c76239986946076a
-  server: 144.172.85.49
-  servername: www.detik.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3efb8794-e226-4e87-a3df-0eddf5f5b17d
-- type: vless
-  name: RU | 塞浦路斯(mibei77.com 米贝节点分享) (3)
-  server: 45.15.179.54
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  servername: bdc5a0t.lt4.h1clayd.click
-  sni: bdc5a0t.lt4.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-- name: US | vless-2117640541
-  type: vless
-  server: 104.20.6.134
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  client-fingerprint: unsafe
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: US | 🇯🇵 Japan 35
-  type: vless
-  server: 104.19.33.25
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: US | vless-2097044269
-  type: vless
-  server: 104.18.32.47
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  client-fingerprint: unsafe
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: US | vless-2108104588
-  type: vless
-  server: 188.114.99.0
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  client-fingerprint: unsafe
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- type: vless
-  name: AT | 塞浦路斯(mibei77.com 米贝节点分享)
-  server: bdc5a0t.lt3.h1clayd.click
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  servername: bdc5a0t.lt3.h1clayd.click
-  sni: bdc5a0t.lt3.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-- name: US | 🇸🇬SG_4|185KB/s|A004-260618 [d205b61fe5de]
-  network: ws
-  port: 8080
-  server: 104.18.33.45
-  sub_tag: A004-260618
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  ws-opts:
-    headers:
-      Host: free.nadun.store
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.110 Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-- name: US | 🇺🇸 美国 (United States) 09
-  server: xinxuanx.duckdns.org
-  port: 58
-  udp: true
-  type: vless
-  uuid: 9045d71f-4157-4cbd-a129-f7992926f4b6
-- name: US | 🇺🇸_US_美国_IPV4 (7)
-  type: vmess
-  server: 104.18.42.163
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  servername: guanwang.awsno.com
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: US | @DeltaKroneckerGithub_3021_IPV4
-  type: vmess
-  server: 172.64.145.93
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  servername: guanwang.awsno.com
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: RU | 🇵🇱 波兰 | POL
-  type: vless
-  server: 45.92.143.22
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  network: tcp
-  tls: true
-  servername: 95e489t.pl17.hopnode.icu
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-    short-id: 1463e3da6fb051f8
-- type: vless
-  name: IN | [2949ms] 🇮🇳_印度 (2)
-  server: wallweb-fae2.shipzo.tech
-  port: 443
-  uuid: 6b08d5f8-26dc-4188-9367-08383530a4a2
-  udp: true
-  tls: true
-  servername: wallweb-fae2.shipzo.tech
-  sni: wallweb-fae2.shipzo.tech
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vless
-- type: vless
-  name: IN | [2520ms] 🇮🇳_印度 (3)
-  server: wallweb-f078.shipzo.tech
-  port: 443
-  uuid: 781d1198-acd2-4aa9-a823-6452b469a330
-  udp: true
-  tls: true
-  servername: wallweb-f078.shipzo.tech
-  sni: wallweb-f078.shipzo.tech
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vless
-- type: vless
-  name: US | [1715ms] 🇺🇸_美国 (7)
-  server: 35.212.159.236
-  port: 59098
-  uuid: d64cd1db-0720-4139-b366-ad6803ae53e3
-  udp: true
-  tls: true
-  servername: www.tesla.com
-  sni: www.tesla.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4
-    short-id: c7f3a060
-- type: ss
-  name: DE | [1758ms] 🇩🇪_德国 (23)
-  server: 8.211.38.164
-  port: 443
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  cipher: 2022-blake3-chacha20-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
 - name: US | DE德国(mibei77.com 米贝节点分享)
   type: vless
   server: 104.18.42.98
@@ -1145,244 +895,35 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: US | 🇩🇪 Germany 04
-  type: vless
-  server: 104.18.0.181
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  udp: true
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-- type: vless
-  name: SE | [2116ms] 🇸🇪_瑞典 (11)
-  server: 6d0d3ct.se5.h1clayd.shop
-  port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  udp: true
-  tls: true
-  servername: 6d0d3ct.se5.h1clayd.shop
-  sni: 6d0d3ct.se5.h1clayd.shop
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
 - type: ss
-  name: DE | [3027ms] DE德国(mibei77.com 米贝节点分享) (19)
-  server: 47.254.183.65
+  name: DE | [1758ms] 🇩🇪_德国 (23)
+  server: 8.211.38.164
   port: 443
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   cipher: 2022-blake3-chacha20-poly1305
   udp: true
   tls: false
   skip-cert-verify: false
-- name: GB | [2087ms] 🇬🇧 英国2|@ripaojiedian
-  server: gb011.fjolskylduoryggisverndar.com
+- type: ss
+  name: DE | [675ms] 🇩🇪_德国 (62)
+  server: 47.254.148.169
   port: 443
-  type: anytls
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: 2022-blake3-chacha20-poly1305
   udp: true
-  sni: gb011.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-- name: NL | 未知 VLESS-37 | free-nodes
-  type: vless
-  server: 13.141.51.162
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  network: tcp
-  tls: true
-  servername: 55661dt.nl9.hopnode.icu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
-- name: US | [940ms] 美国-002
-  type: vmess
-  network: http
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-  server: 172.245.106.236
-  port: 23567
-  skip-cert-verify: true
   tls: false
-  udp: true
-  alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-- name: US | 🇺🇸 美国 (United States) 37
-  server: 199.181.197.1
-  port: 443
-  udp: true
-  type: vmess
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: guanwang.awsno.com
   skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: US | [872ms] 美国-001
-  type: vmess
-  network: http
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-  server: 172.245.106.236
-  port: 52080
-  skip-cert-verify: true
-  tls: false
-  udp: true
-  alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-- type: vless
-  name: US | US美国(mibei77.com 米贝节点分享) (29)
-  server: 172.67.156.147
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  servername: jp3.yohototo.top
-  sni: jp3.yohototo.top
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- type: vless
-  name: PL | NL荷兰(mibei77.com 米贝节点分享) (6)
-  server: 55661dt.nl9.hopnode.icu
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  tls: true
-  servername: 55661dt.nl9.hopnode.icu
-  sni: 55661dt.nl9.hopnode.icu
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
-- name: US | 🏁RELAY-172.64.155.209-1793
-  type: vmess
-  server: 172.64.155.209
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: US | 🏁RELAY-104.16.0.1-1787
-  type: vmess
-  server: 104.16.0.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: US | 🏁RELAY-172.64.80.1-1794
-  type: vmess
-  server: 172.64.80.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: NL | 🇳🇱 Netherlands 04
-  type: ss
-  server: 108.181.122.170
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: CJmTCCx7Ltud
-  udp: true
-- name: US | 🇯🇵 Japan 33
+- name: US | vless-2116103995
   type: vless
-  server: 104.18.153.10
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  servername: jp3.yohototo.top
+  server: 188.114.99.137
+  port: 80
+  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
   network: ws
+  servername: sg2.encryzon.com
   ws-opts:
-    path: /tyxyws
+    path: /
     headers:
-      Host: jp3.yohototo.top
-- name: IT | 🇺🇸 美国 (United States) 34
-  server: 13.143.185.101
-  port: 443
-  udp: true
-  type: vless
-  uuid: 36c7a91d-d589-4c26-ac59-a4999d700eb2
-  flow: xtls-rprx-vision
-  tls: true
-  servername: img.recipedaily.site
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: RU | [2217ms] vless-2118696367
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
-    short-id: 495b02e4ce9bacd3
-  server: da1c91t.es2.hopnode.icu
-  servername: da1c91t.es2.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-- type: vless
-  name: SE | [1147ms] 🇸🇪_瑞典 (9)
-  server: 94.185.83.38
-  port: 443
-  uuid: c1e03378-a52a-0002-898a-1edd57c26ed5
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: brointelengence.com
-  sni: brointelengence.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
+      Host: sg2.encryzon.com
 - name: US | ❓Other_20|67KB/s|M003-260806 [4ec70eaf2873]
   alpn:
   - http/1.1
@@ -1406,9 +947,9 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: vmess.lbw666.dpdns.org
-- name: US | 🏁RELAY-172.67.161.144-1798
+- name: US | 🏁RELAY-104.16.0.1-1787
   type: vmess
-  server: 172.67.161.144
+  server: 104.16.0.1
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -1424,140 +965,87 @@ proxy-groups:
 - name: 1C 干净机房
   type: select
   proxies:
-  - US | 🇫🇷FR_12|680KB/s|M003-260806 [2094ba8c0f4a]
-  - CA | ❓Other_2|241KB/s|B007-260618 [b3b8a55cb47a]
-  - US | US美国(mibei77.com 米贝节点分享) (35)
   - US | 🇫🇷FR_19|249KB/s|M003-260806 [46afb9507916]
+  - CA | ❓Other_2|241KB/s|B007-260618 [b3b8a55cb47a]
+  - US | 美国(yudou99.com 玉豆分享)
+  - US | US 🇺🇸 | @Raydikalx | 818A45
+  - US | US美国(mibei77.com 米贝节点分享) (35)
   - US | 🇫🇮FI_3|219KB/s|M003-260806 [85db9baa6852]
+  - US | [940ms] 美国-002
+  - US | [872ms] 美国-001
   - CA | 🇫🇷FR_6|631KB/s|M003-260806 [1fd8175c7e9f]
-  - US | hysteria2-2093033507
-  - CA | [281ms] hysteria2-2108660855
-  - US | 🇺🇸US_11|210KB/s|M003-260806 [87814e5cd8e0]
   - US | vless-2096109656
   - GB | shadowsocks-2073981816
-  - US | 🇺🇸 美国 (United States) 38 R45
   - NL | [614ms] 🇳🇱_荷兰 (25)
+  - NL | 🇳🇱 Netherlands 04
   - DE | [718ms] 🇩🇪_德国 (33)
-  - DE | [675ms] 🇩🇪_德国 (62)
-  - DE | 🇩🇪DE_7|204KB/s|B007-260618 [83b89fe6b4b3]
-  - IE | shadowsocks-2120706079
-  - US | 🇺🇸 美国 (United States) 22
-  - US | vless-2107697530
-  - US | [451ms] hysteria2-2120910716
-  - ES | 🇪🇸 Spain 02
   - DE | [885ms] 🇩🇪_德国 (7)
-  - DE | [1007ms] 🇩🇪_德国 (6)
-  - DE | shadowsocks-2110768040
-  - AE | hysteria2-2072446230
-  - AE | hysteria2-2095471214
-  - TR | vless-2095129284
+  - FR | 🇩🇪 德国 | DEU
+  - US | vless-2107697530
+  - IE | shadowsocks-2119510504
+  - ES | 🇪🇸 Spain 02
+  - US | shadowsocks-2095296574
+  - DE | [1607ms] 🇩🇪_德国 (29)
+  - US | 🇺🇸 美国 (United States) 22
   - FR | vless-1827835706
-  - AE | 🇩🇪 Germany 07
-  - AE | [1210ms] hysteria2-2072455202
-  - DE | [717ms] 🇩🇪_德国 (15)
+  - IE | shadowsocks-2120706079
   - DE | [1314ms] 🇩🇪 德国|@ripaojiedian
-  - DE | [1021ms] DE德国(mibei77.com 米贝节点分享) (4)
-  - DE | hysteria2-2114223949
-  - US | [822ms] shadowsocks-2095296574
-  - GB | [1034ms] 🇬🇧 英国|@ripaojiedian
-  - GB | 🇬🇧GB_2|3.5MB/s
-  - JP | 🇯🇵 Japan 01
-  - TR | vless-2100779985
-  - JP | shadowsocks-2072887495
-  - SE | [499ms] hysteria2-1903638912
-  - JP | 🇯🇵 Japan 04
-  - JP | shadowsocks-2072887480
-  - JP | shadowsocks-2072887490
-  - JP | shadowsocks-2072887548
-  - JP | 🇯🇵 Japan 08
-  - JP | shadowsocks-2072887512
-  - PL | [935ms] 🇵🇱_波兰
-  - JP | shadowsocks-2072887540
-  - DE | vless-2092695304
-  - JP | 🇯🇵 Japan 25
-  - JP | shadowsocks-2072887560
-  - JP | [758ms] shadowsocks-2072887482
-  - AE | [730ms] 🇦🇪_阿拉伯联合酋长国
-  - JP | 🇯🇵 Japan 24
-  - JP | shadowsocks-2072887527
-  - SE | hysteria2-1924749515
-  - NO | [623ms] 🇳🇴_挪威
+  - US | 🇺🇸 美国 (United States) 38 R45
   - DE | 德国(yudou99.com 玉豆分享)
-  - PL | 未知 VLESS-44 | free-nodes
-  - US | 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
-  - US | 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
+  - TR | vless-2100779985
+  - TR | vless-2095129284
+  - CA | CA 🇨🇦 | @Raydikalx | 7FF677
+  - GB | [1034ms] 🇬🇧 英国|@ripaojiedian
+  - DE | [3027ms] DE德国(mibei77.com 米贝节点分享) (19)
+  - GB | 🇬🇧GB_2|3.5MB/s
+  - SE | [1147ms] 🇸🇪_瑞典 (9)
+  - AE | [730ms] 🇦🇪_阿拉伯联合酋长国
+  - US | 🇺🇸 美国 (United States) 41
+  - NO | [623ms] 🇳🇴_挪威
   - SE | vless-2109431583
   - SE | 🇺🇸 美国 (United States) 33
-  - US | 🇺🇸 美国 (United States) 41
-  - NL | 🇺🇸 美国 (United States) 32
-  - KR | shadowsocks-2113105126
-  - US | 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
-  - KR | shadowsocks-2113105133
-  - MY | shadowsocks-2113105131
-  - SG | shadowsocks-1870576255
-  - MY | shadowsocks-2120168866
-  - MY | shadowsocks-2120168867
-  - SG | shadowsocks-2124087681
-  - EE | 🇪🇪EE_1|105KB/s|K001-260618 [968fa0ee8b0d]
-  - EE | [2280ms] 德国_E86B19
-  - TW | hysteria2-1853331609
-  - EE | 塞舌尔(mibei77.com 米贝节点分享) (2)
-  - TW | hysteria2-1827145810
-  - TW | hysteria2-1828372442
-  - AU | 🇦🇺 Australia 01
-  - DE | [1607ms] 🇩🇪_德国 (29)
-  - PL | 芬兰(mibei77.com 米贝节点分享)
-  - HK | 🇭🇰 Hong Kong 21
-  - HK | hysteria2-2089595085
-  - SG | vless-2123473107
-  - SG | [1338ms] hysteria2-2103550757
-  - IE | shadowsocks-2119510504
-  - US | vless-2099379126
-  - US | vless-2117640703
-  - US | vless-2089232085
-  - US | vless-2117640569
-  - US | vless-2123044397
-  - US | vless-2101560951
-  - US | vless-2113276028
-  - RU | 🇺🇸 美国 (United States) 07
-  - DE | 🇩🇪DE_16|560KB/s|S004-260618 [1836fbeeae10]
-  - HK | vless-2126812808
-  - SG | vless-2110732808
-  - RU | 塞浦路斯(mibei77.com 米贝节点分享) (3)
-  - US | vless-2117640541
-  - US | 🇯🇵 Japan 35
-  - US | vless-2097044269
-  - US | vless-2108104588
-  - AT | 塞浦路斯(mibei77.com 米贝节点分享)
-  - US | 🇸🇬SG_4|185KB/s|A004-260618 [d205b61fe5de]
-  - US | 🇺🇸 美国 (United States) 09
   - US | 🇺🇸_US_美国_IPV4 (7)
-  - US | @DeltaKroneckerGithub_3021_IPV4
-  - RU | 🇵🇱 波兰 | POL
-  - IN | [2949ms] 🇮🇳_印度 (2)
-  - IN | [2520ms] 🇮🇳_印度 (3)
-  - US | [1715ms] 🇺🇸_美国 (7)
-  - DE | [1758ms] 🇩🇪_德国 (23)
-  - US | DE德国(mibei77.com 米贝节点分享)
   - US | 🇩🇪 Germany 04
+  - NL | 🇺🇸 美国 (United States) 32
+  - DE | [1007ms] 🇩🇪_德国 (6)
+  - EE | 🇪🇪EE_1|105KB/s|K001-260618 [968fa0ee8b0d]
   - SE | [2116ms] 🇸🇪_瑞典 (11)
-  - DE | [3027ms] DE德国(mibei77.com 米贝节点分享) (19)
-  - GB | [2087ms] 🇬🇧 英国2|@ripaojiedian
-  - NL | 未知 VLESS-37 | free-nodes
-  - US | [940ms] 美国-002
-  - US | 🇺🇸 美国 (United States) 37
-  - US | [872ms] 美国-001
-  - US | US美国(mibei77.com 米贝节点分享) (29)
-  - PL | NL荷兰(mibei77.com 米贝节点分享) (6)
-  - US | 🏁RELAY-172.64.155.209-1793
-  - US | 🏁RELAY-104.16.0.1-1787
-  - US | 🏁RELAY-172.64.80.1-1794
-  - NL | 🇳🇱 Netherlands 04
-  - US | 🇯🇵 Japan 33
-  - IT | 🇺🇸 美国 (United States) 34
-  - RU | [2217ms] vless-2118696367
-  - SE | [1147ms] 🇸🇪_瑞典 (9)
-  - US | ❓Other_20|67KB/s|M003-260806 [4ec70eaf2873]
+  - EE | [2280ms] 德国_E86B19
+  - US | [1715ms] 🇺🇸_美国 (7)
+  - EE | 塞舌尔(mibei77.com 米贝节点分享) (2)
   - US | 🏁RELAY-172.67.161.144-1798
+  - US | 🇯🇵 Japan 33
+  - US | vless-2097044269
+  - US | vless-2089216038
+  - US | vless-2117640541
+  - US | vless-2108104587
+  - US | vless-2099379126
+  - US | vless-2117640569
+  - US | vless-2108104588
+  - US | vless-2101560951
+  - US | vless-2113276034
+  - US | vless-2117640703
+  - IT | 🇺🇸 美国 (United States) 34
+  - US | vless-2123044397
+  - US | 🇺🇸 美国 (United States) 37
+  - US | vless-2089232085
+  - US | 🇯🇵 Japan 35
+  - US | vless-2113276028
+  - US | 🇸🇬SG_4|185KB/s|A004-260618 [d205b61fe5de]
+  - US | @DeltaKroneckerGithub_3021_IPV4
+  - US | 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
+  - US | 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
+  - US | 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+  - US | 🇩🇪 德国 | DEU
+  - US | 🇺🇸US_19|91KB/s|M003-260806 [48e336a84faa]
+  - 'US | 美国(yudou99.com 玉豆分享) #2'
+  - US | shadowsocks-2087325405
+  - RU | 🇺🇸 美国 (United States) 07
+  - US | DE德国(mibei77.com 米贝节点分享)
+  - DE | [1758ms] 🇩🇪_德国 (23)
+  - DE | [675ms] 🇩🇪_德国 (62)
+  - US | vless-2116103995
+  - US | ❓Other_20|67KB/s|M003-260806 [4ec70eaf2873]
+  - US | 🏁RELAY-104.16.0.1-1787
 rules:
 - MATCH,1C 干净机房

@@ -1,59 +1,118 @@
 proxies:
-- name: JP | 🇯🇵 Japan 01
-  type: ss
-  server: 8.209.199.75
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: JP | vless-2116347074
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE
+    short-id: 24a3286fe092a0c5
+  server: 23.175.24.78
+  servername: www.apple.com
+  tls: true
+  type: vless
   udp: true
-- cipher: aes-256-gcm
-  name: JP | shadowsocks-2072887495
-  password: '123456'
-  port: 5555
-  server: 8.216.9.15
-  type: ss
+  uuid: a725456f-d38d-40f7-933b-eb477a25731e
+- name: US | 🇫🇷FR_19|249KB/s|M003-260806 [46afb9507916]
+  type: vless
+  server: fast-route-4aa49d-gw.staging-api-05a87c.workers.dev
+  port: 443
+  uuid: ac532d5e-2b9c-45a2-85df-37b3b74cffde
+  network: ws
+  tls: true
+  servername: fast-route-4aa49d-gw.staging-api-05a87c.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /9dffa10cc2d3b317?ed=2560
+    headers:
+      Host: fast-route-4aa49d-gw.staging-api-05a87c.workers.dev
+- name: CA | ❓Other_2|241KB/s|B007-260618 [b3b8a55cb47a]
+  type: vless
+  server: saas.sin.fan
+  port: 2096
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  network: ws
+  tls: true
+  servername: vp8.1145678.xyz
+  client-fingerprint: chrome
+  ws-opts:
+    path: /p
+    headers:
+      Host: vp8.1145678.xyz
+- name: US | 美国(yudou99.com 玉豆分享)
+  type: vless
+  server: www.visa.com
+  port: 2053
+  uuid: 27b1488b-770e-41cf-806a-3d6ca6ab7189
+  network: ws
+  tls: true
+  servername: 126.twperfect.com
+  client-fingerprint: firefox
+  ws-opts:
+    path: /vless-argo?ed=2560
+    headers:
+      Host: 126.twperfect.com
+- name: US | US 🇺🇸 | @Raydikalx | 818A45
+  type: vless
+  server: 104.20.0.89
+  port: 2053
+  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
+  network: ws
+  tls: true
+  servername: farsnewsir.pages.dev
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
+    headers:
+      Host: farsnewsir.pages.dev
+- type: vless
+  name: US | US美国(mibei77.com 米贝节点分享) (35)
+  server: www.vmware.com
+  port: 2087
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
   udp: true
-- name: JP | 🇯🇵 Japan 04
-  type: ss
-  server: 47.245.42.226
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  tls: true
+  servername: v7-e4v.pages.dev
+  sni: v7-e4v.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: v7-e4v.pages.dev
+- name: US | 🇫🇮FI_3|219KB/s|M003-260806 [85db9baa6852]
+  network: ws
+  port: 80
+  server: www.hcaptcha.com
+  sub_tag: M003-260806
+  type: vless
   udp: true
-- cipher: aes-256-gcm
-  name: JP | shadowsocks-2072887480
-  password: '123456'
-  port: 5555
-  server: 8.216.6.19
-  type: ss
+  uuid: d2a90ced-5cca-485a-8d25-f3ae38049151
+  ws-opts:
+    headers:
+      Host: worker3.xoxid22463.workers.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; WAS-LX3 Build/HUAWEIWAS-LX3)
+        AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    path: /PRqCczzbfWhvkKK6
+  xudp: true
+  packet-encoding: xudp
+- name: US | [940ms] 美国-002
+  type: vmess
+  network: http
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+  server: 172.245.106.236
+  port: 23567
+  skip-cert-verify: true
+  tls: false
   udp: true
-- cipher: aes-256-gcm
-  name: JP | shadowsocks-2072887490
-  password: '123456'
-  port: 5555
-  server: 8.211.174.191
-  type: ss
-  udp: true
-- name: JP | shadowsocks-2072887548
-  type: ss
-  server: 47.74.18.249
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: JP | 🇯🇵 Japan 08
-  type: ss
-  server: 47.245.54.15
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- cipher: aes-256-gcm
-  name: JP | shadowsocks-2072887512
-  password: '123456'
-  port: 5555
-  server: 8.216.3.83
-  type: ss
-  udp: true
+  alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
 - client-fingerprint: safari
   flow: xtls-rprx-vision
   name: US | vless-2115983729
@@ -84,48 +143,24 @@ proxies:
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
   dialer-proxy: FRONT
-- name: US | hysteria2-2117887832
-  password: rwVO2tnpoCt2wi77kOxpQdMa/nr/3/qy
-  port: 443
-  server: 64.83.0.161
-  skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria2
-  dialer-proxy: FRONT
-- name: US | 🇭🇰 Hong Kong 26
-  type: vmess
-  server: 154.37.223.56
-  port: 52080
-  uuid: f1ac5c82-00a4-400b-bb20-530c91b7c5bb
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /QQqun-737805443
-  dialer-proxy: FRONT
 proxy-groups:
 - name: FRONT
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - JP | 🇯🇵 Japan 01
-  - JP | shadowsocks-2072887495
-  - JP | 🇯🇵 Japan 04
-  - JP | shadowsocks-2072887480
-  - JP | shadowsocks-2072887490
-  - JP | shadowsocks-2072887548
-  - JP | 🇯🇵 Japan 08
-  - JP | shadowsocks-2072887512
+  - JP | vless-2116347074
+  - US | 🇫🇷FR_19|249KB/s|M003-260806 [46afb9507916]
+  - CA | ❓Other_2|241KB/s|B007-260618 [b3b8a55cb47a]
+  - US | 美国(yudou99.com 玉豆分享)
+  - US | US 🇺🇸 | @Raydikalx | 818A45
+  - US | US美国(mibei77.com 米贝节点分享) (35)
+  - US | 🇫🇮FI_3|219KB/s|M003-260806 [85db9baa6852]
+  - US | [940ms] 美国-002
 - name: 3A 美国家宽硬骨头(链式)
   type: select
   proxies:
   - US | vless-2115983729
   - US | vless-2115983736
-  - US | hysteria2-2117887832
-  - US | 🇭🇰 Hong Kong 26
 rules:
 - MATCH,3A 美国家宽硬骨头(链式)
