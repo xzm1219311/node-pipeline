@@ -27,11 +27,54 @@ proxies:
   type: vless
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
+- name: US | 🇺🇸 美国 (United States) 05
+  server: 216.167.119.75
+  port: 40410
+  udp: true
+  type: vless
+  uuid: 0ef50eb6-5115-4809-8092-ae42e254aa83
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw
+    short-id: d24288ca
+  servername: explore.amd.com
+  client-fingerprint: chrome
+- name: US | 🇺🇸 美国 (United States) 17
+  server: portal-usa.peregrine-sub.net
+  port: 25037
+  udp: true
+  type: vless
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: m7JF6O88EoPkM45KPMKxVz5mTzH94Mpv-bDH8bcFIxw
+    short-id: c25cd373738c2b47
+  servername: portal-usa.peregrine-sub.net
+  client-fingerprint: chrome
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: US | vless-2128645818
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
+    short-id: 34d522eb873ccc55
+  server: 82.148.230.250
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
 proxy-groups:
 - name: 1A 美国家宽+原生
   type: select
   proxies:
   - US | vless-2115983729
   - US | vless-2115983736
+  - US | 🇺🇸 美国 (United States) 05
+  - US | 🇺🇸 美国 (United States) 17
+  - US | vless-2128645818
 rules:
 - MATCH,1A 美国家宽+原生

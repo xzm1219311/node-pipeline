@@ -13,17 +13,6 @@ proxies:
   type: vless
   udp: true
   uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-- flow: xtls-rprx-vision
-  name: RU | vless-2128501363
-  network: tcp
-  port: 443
-  server: 83.141.70.194
-  servername: 0igt8445.nexprox.tech
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 81307067-a97f-426b-a777-568bbd9204eb
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: TR | vless-2129519021
@@ -43,7 +32,6 @@ proxy-groups:
   type: select
   proxies:
   - TR | vless-2090079992
-  - RU | vless-2128501363
   - TR | vless-2129519021
 rules:
 - MATCH,1B 其他国家家宽+原生

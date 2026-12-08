@@ -1,20 +1,5 @@
 proxies:
-- name: CA | 🇩🇪 Germany 05
-  type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
-  udp: true
-  tls: true
-  servername: farsnewsir.pages.dev
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: farsnewsir.pages.dev
-- name: US | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
+- name: US | US 🇺🇸 | @Raydikalx | F135D5
   type: vless
   server: 104.20.0.89
   port: 2053
@@ -22,87 +7,11 @@ proxies:
   network: ws
   tls: true
   servername: farsnewsir.pages.dev
-  client-fingerprint: ios
+  client-fingerprint: chrome
   ws-opts:
-    path: /
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2048
     headers:
       Host: farsnewsir.pages.dev
-- name: US | 美国(yudou99.com 玉豆分享)
-  type: vless
-  server: www.visa.com
-  port: 2053
-  uuid: 27b1488b-770e-41cf-806a-3d6ca6ab7189
-  network: ws
-  tls: true
-  servername: 126.twperfect.com
-  client-fingerprint: firefox
-  ws-opts:
-    path: /vless-argo?ed=2560
-    headers:
-      Host: 126.twperfect.com
-- name: US | [773ms] 美国-001
-  type: vmess
-  network: http
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-  server: 172.245.106.236
-  port: 52080
-  skip-cert-verify: true
-  tls: false
-  udp: true
-  alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-- name: CA | [OpenRay] 🌐XX-696
-  type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: c2f1f999-365f-42a7-87e7-726cbd0753ae
-  network: ws
-  tls: true
-  servername: auth-api-8be4aa-gw.prod-relay-110934.workers.dev
-  client-fingerprint: unsafe
-  ws-opts:
-    path: /294dd38929bdec5b?ed=2560
-    headers:
-      Host: auth-api-8be4aa-gw.prod-relay-110934.workers.dev
-- name: US | US 🇺🇸 | @Raydikalx | F3EB13
-  type: vmess
-  server: 169.197.141.159
-  port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  servername: avgobeat.org
-  ws-opts:
-    path: /linkvws
-    headers:
-      Host: ''
-- name: US | [764ms] 美国-002
-  type: vmess
-  network: http
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-  server: 172.245.106.236
-  port: 23567
-  skip-cert-verify: true
-  tls: false
-  udp: true
-  alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
 - client-fingerprint: safari
   flow: xtls-rprx-vision
   name: US | vless-2115983736
@@ -117,6 +26,86 @@ proxies:
   type: vless
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
+- name: CA | CA 🇨🇦 | @Raydikalx | 5FDB94
+  type: vless
+  server: 188.114.98.0
+  port: 443
+  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
+  network: ws
+  tls: true
+  servername: farsnewsir.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    headers:
+      Host: farsnewsir.pages.dev
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: US | vless-2115983729
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
+    short-id: 93923204863bd5bd
+  server: 154.40.137.87
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
+- name: US | [OpenRay] 🌐XX-1384
+  type: vless
+  server: mild-wolf.nyc.boxd.sh
+  port: 443
+  uuid: c8cd6460-ca0d-4d73-875b-abf6e7cf436e
+  network: ws
+  tls: true
+  servername: mild-wolf.nyc.boxd.sh
+  client-fingerprint: chrome
+  ws-opts:
+    path: /api
+    headers:
+      Host: mild-wolf.nyc.boxd.sh
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: US | vless-2128645818
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
+    short-id: 34d522eb873ccc55
+  server: 82.148.230.250
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
+- name: US | US 🇺🇸 | @Raydikalx | ACDFA1
+  type: vless
+  server: 104.19.56.65
+  port: 443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  network: ws
+  tls: true
+  servername: senflarelink-node-wvu0gh.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-wvu0gh.pages.dev
+- name: US | 🇺🇸 美国 (United States) 04
+  server: 192.255.149.219
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9346a2f7-193d-4a9f-a64a-2386f530068e
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk
+    short-id: 96c3071ad2ae0e73
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: TR | vless-2090079992
@@ -131,18 +120,6 @@ proxies:
   type: vless
   udp: true
   uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-  dialer-proxy: FRONT
-- flow: xtls-rprx-vision
-  name: RU | vless-2128501363
-  network: tcp
-  port: 443
-  server: 83.141.70.194
-  servername: 0igt8445.nexprox.tech
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 81307067-a97f-426b-a777-568bbd9204eb
   dialer-proxy: FRONT
 - client-fingerprint: random
   flow: xtls-rprx-vision
@@ -165,19 +142,18 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - CA | 🇩🇪 Germany 05
-  - US | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  - US | 美国(yudou99.com 玉豆分享)
-  - US | [773ms] 美国-001
-  - CA | [OpenRay] 🌐XX-696
-  - US | US 🇺🇸 | @Raydikalx | F3EB13
-  - US | [764ms] 美国-002
+  - US | US 🇺🇸 | @Raydikalx | F135D5
   - US | vless-2115983736
+  - CA | CA 🇨🇦 | @Raydikalx | 5FDB94
+  - US | vless-2115983729
+  - US | [OpenRay] 🌐XX-1384
+  - US | vless-2128645818
+  - US | US 🇺🇸 | @Raydikalx | ACDFA1
+  - US | 🇺🇸 美国 (United States) 04
 - name: 3B 其他家宽硬骨头(链式)
   type: select
   proxies:
   - TR | vless-2090079992
-  - RU | vless-2128501363
   - TR | vless-2129519021
 rules:
 - MATCH,3B 其他家宽硬骨头(链式)
