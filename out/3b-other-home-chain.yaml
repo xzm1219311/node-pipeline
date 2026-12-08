@@ -1,44 +1,32 @@
 proxies:
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: JP | vless-2116347074
-  network: raw
-  port: 443
-  reality-opts: &id001
-    public-key: eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE
-    short-id: 24a3286fe092a0c5
-  server: 23.175.24.78
-  servername: www.apple.com
-  tls: true
+- name: CA | 🇩🇪 Germany 05
   type: vless
+  server: 188.114.98.0
+  port: 443
+  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
   udp: true
-  uuid: a725456f-d38d-40f7-933b-eb477a25731e
-- name: US | 🇫🇷FR_19|249KB/s|M003-260806 [46afb9507916]
+  tls: true
+  servername: farsnewsir.pages.dev
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: farsnewsir.pages.dev
+- name: US | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
   type: vless
-  server: fast-route-4aa49d-gw.staging-api-05a87c.workers.dev
-  port: 443
-  uuid: ac532d5e-2b9c-45a2-85df-37b3b74cffde
+  server: 104.20.0.89
+  port: 2053
+  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
   network: ws
   tls: true
-  servername: fast-route-4aa49d-gw.staging-api-05a87c.workers.dev
-  client-fingerprint: chrome
+  servername: farsnewsir.pages.dev
+  client-fingerprint: ios
   ws-opts:
-    path: /9dffa10cc2d3b317?ed=2560
+    path: /
     headers:
-      Host: fast-route-4aa49d-gw.staging-api-05a87c.workers.dev
-- name: CA | ❓Other_2|241KB/s|B007-260618 [b3b8a55cb47a]
-  type: vless
-  server: saas.sin.fan
-  port: 2096
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  network: ws
-  tls: true
-  servername: vp8.1145678.xyz
-  client-fingerprint: chrome
-  ws-opts:
-    path: /p
-    headers:
-      Host: vp8.1145678.xyz
+      Host: farsnewsir.pages.dev
 - name: US | 美国(yudou99.com 玉豆分享)
   type: vless
   server: www.visa.com
@@ -52,50 +40,52 @@ proxies:
     path: /vless-argo?ed=2560
     headers:
       Host: 126.twperfect.com
-- name: US | US 🇺🇸 | @Raydikalx | 818A45
+- name: US | [773ms] 美国-001
+  type: vmess
+  network: http
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  server: 172.245.106.236
+  port: 52080
+  skip-cert-verify: true
+  tls: false
+  udp: true
+  alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+- name: CA | [OpenRay] 🌐XX-696
   type: vless
-  server: 104.20.0.89
-  port: 2053
-  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
+  server: 188.114.98.0
+  port: 443
+  uuid: c2f1f999-365f-42a7-87e7-726cbd0753ae
   network: ws
   tls: true
-  servername: farsnewsir.pages.dev
+  servername: auth-api-8be4aa-gw.prod-relay-110934.workers.dev
+  client-fingerprint: unsafe
   ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
+    path: /294dd38929bdec5b?ed=2560
     headers:
-      Host: farsnewsir.pages.dev
-- type: vless
-  name: US | US美国(mibei77.com 米贝节点分享) (35)
-  server: www.vmware.com
-  port: 2087
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  udp: true
+      Host: auth-api-8be4aa-gw.prod-relay-110934.workers.dev
+- name: US | US 🇺🇸 | @Raydikalx | F3EB13
+  type: vmess
+  server: 169.197.141.159
+  port: 443
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  alterId: 0
+  cipher: auto
+  network: ws
   tls: true
-  servername: v7-e4v.pages.dev
-  sni: v7-e4v.pages.dev
-  skip-cert-verify: false
-  network: ws
+  servername: avgobeat.org
   ws-opts:
-    path: /
+    path: /linkvws
     headers:
-      Host: v7-e4v.pages.dev
-- name: US | 🇫🇮FI_3|219KB/s|M003-260806 [85db9baa6852]
-  network: ws
-  port: 80
-  server: www.hcaptcha.com
-  sub_tag: M003-260806
-  type: vless
-  udp: true
-  uuid: d2a90ced-5cca-485a-8d25-f3ae38049151
-  ws-opts:
-    headers:
-      Host: worker3.xoxid22463.workers.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; WAS-LX3 Build/HUAWEIWAS-LX3)
-        AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /PRqCczzbfWhvkKK6
-  xudp: true
-  packet-encoding: xudp
-- name: US | [940ms] 美国-002
+      Host: ''
+- name: US | [764ms] 美国-002
   type: vmess
   network: http
   uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
@@ -113,6 +103,20 @@ proxies:
     method: GET
     path:
     - /x
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: US | vless-2115983736
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
+    short-id: 472c65f5eb2cec18
+  server: 38.125.120.177
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: TR | vless-2090079992
@@ -128,125 +132,32 @@ proxies:
   udp: true
   uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
   dialer-proxy: FRONT
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: 'JP | vless-2116347074 #2'
-  network: raw
-  port: 443
-  reality-opts: *id001
-  server: 23.175.24.78
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: a725456f-d38d-40f7-933b-eb477a25731e
-  dialer-proxy: FRONT
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: FR | vless-2118695531
+- flow: xtls-rprx-vision
+  name: RU | vless-2128501363
   network: tcp
   port: 443
-  reality-opts:
-    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
-    short-id: ee91aef543760cea
-  server: fr3.starmy.store
-  servername: fr3.starmy.store
+  server: 83.141.70.194
+  servername: 0igt8445.nexprox.tech
+  skip-cert-verify: false
   tls: true
   type: vless
   udp: true
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  uuid: 81307067-a97f-426b-a777-568bbd9204eb
   dialer-proxy: FRONT
-- type: vless
-  server: 153.56.231.249
-  port: 443
-  udp: true
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-  tls: true
-  servername: 3dbd67t.pl11.hopnode.icu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: wwVrEZWBjd1HI6jMSvDa2yjJY73ri56UaPFMRZMw6nc
-    short-id: 9f1abc4b96082001
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: DE | [999ms] 波兰_45834F
-  dialer-proxy: FRONT
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: DE | [1446ms] vless-2120349749
+  name: TR | vless-2129519021
   network: tcp
-  port: 443
+  port: 25037
   reality-opts:
-    public-key: IkfL34MRRnevuuUTIL21FaLNPO5YycYiMlSykwu6_FA
-    short-id: 4fc5cca298754087
-  server: 151.241.173.122
-  servername: www.apple.com
+    public-key: m7JF6O88EoPkM45KPMKxVz5mTzH94Mpv-bDH8bcFIxw
+    short-id: c25cd373738c2b47
+  server: 206.1.101.220
+  servername: portal-usa.peregrine-sub.net
   tls: true
   type: vless
   udp: true
-  uuid: 61e05716-d2dd-47e0-914e-8d1eb6e7f952
-  dialer-proxy: FRONT
-- type: vless
-  name: FR | [1455ms] 🇫🇷_法国 (15)
-  server: 194.122.84.180
-  port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: fr3.starmy.store
-  sni: fr3.starmy.store
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
-    short-id: ee91aef543760cea
-  dialer-proxy: FRONT
-- name: 'DE | 🇩🇪[www.v2nodes.com] vless-DE-1... #2'
-  type: vless
-  server: 179.254.166.7
-  port: 443
-  uuid: a5ab68e6-705d-4df6-af68-a6968d11f0bb
-  network: grpc
-  tls: true
-  servername: slotsecondary.cleanfoodshop.org
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  dialer-proxy: FRONT
-- name: GB | 🇬🇧 英国 | GBR
-  type: ss
-  server: 89.125.151.127
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: 2RXtncRmxOCPnNJvr9E2Ko
-  dialer-proxy: FRONT
-- type: vless
-  name: LT | 塞浦路斯(mibei77.com 米贝节点分享)
-  server: bdc5a0t.lt3.h1clayd.click
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  servername: bdc5a0t.lt3.h1clayd.click
-  sni: bdc5a0t.lt3.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  dialer-proxy: FRONT
-- name: CH | 日本(yudou99.com 玉豆分享)
-  type: vless
-  server: 194.147.173.117
-  port: 443
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-  network: ws
-  tls: true
-  servername: uk1.connectsuite.org
-  ws-opts:
-    path: /cdn-cgi/ws
-    headers:
-      Host: uk1.connectsuite.org
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
   dialer-proxy: FRONT
 proxy-groups:
 - name: FRONT
@@ -254,26 +165,19 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - JP | vless-2116347074
-  - US | 🇫🇷FR_19|249KB/s|M003-260806 [46afb9507916]
-  - CA | ❓Other_2|241KB/s|B007-260618 [b3b8a55cb47a]
+  - CA | 🇩🇪 Germany 05
+  - US | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
   - US | 美国(yudou99.com 玉豆分享)
-  - US | US 🇺🇸 | @Raydikalx | 818A45
-  - US | US美国(mibei77.com 米贝节点分享) (35)
-  - US | 🇫🇮FI_3|219KB/s|M003-260806 [85db9baa6852]
-  - US | [940ms] 美国-002
+  - US | [773ms] 美国-001
+  - CA | [OpenRay] 🌐XX-696
+  - US | US 🇺🇸 | @Raydikalx | F3EB13
+  - US | [764ms] 美国-002
+  - US | vless-2115983736
 - name: 3B 其他家宽硬骨头(链式)
   type: select
   proxies:
   - TR | vless-2090079992
-  - 'JP | vless-2116347074 #2'
-  - FR | vless-2118695531
-  - DE | [999ms] 波兰_45834F
-  - DE | [1446ms] vless-2120349749
-  - FR | [1455ms] 🇫🇷_法国 (15)
-  - 'DE | 🇩🇪[www.v2nodes.com] vless-DE-1... #2'
-  - GB | 🇬🇧 英国 | GBR
-  - LT | 塞浦路斯(mibei77.com 米贝节点分享)
-  - CH | 日本(yudou99.com 玉豆分享)
+  - RU | vless-2128501363
+  - TR | vless-2129519021
 rules:
 - MATCH,3B 其他家宽硬骨头(链式)

@@ -1,31 +1,31 @@
 {
- "updated_utc": "2026-12-08T08:43:43Z",
- "updated_cst": "2026-12-08 16:43 CST",
+ "updated_utc": "2026-12-08T14:45:01Z",
+ "updated_cst": "2026-12-08 22:45 CST",
  "mode": "verify",
  "chain_enabled": true,
  "verify_ran": true,
  "funnel": {
-  "raw": 5322,
-  "deduped": 1660,
-  "tcp_alive": 1503,
-  "verified_alive": 559,
-  "published_total": 485
+  "raw": 11777,
+  "deduped": 4000,
+  "tcp_alive": 3252,
+  "verified_alive": 262,
+  "published_total": 320
  },
  "counts": {
   "1a-us-home": 2,
-  "1b-other-home": 10,
-  "1c-dc": 82,
-  "1d-general": 300,
-  "2-fast": 79,
+  "1b-other-home": 3,
+  "1c-dc": 118,
+  "1d-general": 139,
+  "2-fast": 53,
   "3a-us-home-chain": 2,
-  "3b-other-home-chain": 10
+  "3b-other-home-chain": 3
  },
  "txt_skipped_no_uri": 0,
  "sources": [
   {
    "name": "Au1rxx-isp",
    "ok": true,
-   "parsed": 89
+   "parsed": 90
   },
   {
    "name": "OgdenThomas-us-resi",
@@ -45,12 +45,12 @@
   {
    "name": "Au1rxx-full",
    "ok": true,
-   "parsed": 1713
+   "parsed": 1734
   },
   {
    "name": "wzmwayne-aio",
    "ok": true,
-   "parsed": 781
+   "parsed": 748
   },
   {
    "name": "nodesradar",
@@ -71,11 +71,31 @@
    "name": "Barabama-merged",
    "ok": true,
    "parsed": 751
+  },
+  {
+   "name": "igareck-vless-black",
+   "ok": true,
+   "parsed": 260
+  },
+  {
+   "name": "igareck-ss-black",
+   "ok": true,
+   "parsed": 85
+  },
+  {
+   "name": "goida-mirror-1",
+   "ok": true,
+   "parsed": 5481
+  },
+  {
+   "name": "goida-mirror-7",
+   "ok": true,
+   "parsed": 640
   }
  ],
- "runtime_sec": 103,
+ "runtime_sec": 182,
  "notes": [
-  "流水线运行在 GitHub Actions 海外 runner 上：存活与延迟均为海外视角实测。",
+  "流水线运行在海外主机（Enzonic 免费服务器，美国节点）上：存活与延迟均为海外视角实测。",
   "国内直连可达性无法从海外实测，未做验证，请勿把本订阅当作已验证国内直连。",
   "家宽/原生判定 = ip-api 浅筛（hosting/proxy/ISP）+ ASN/机构关键词复核，宁缺毋滥；机房不会标成家宽。",
   "延迟为 runner 到节点再到测试页的真实转发延迟（verify 模式）；prefilter 模式下为 TCP 连接耗时。"
