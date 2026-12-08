@@ -5,9 +5,10 @@ Modes (env):
   MODE=prefilter  stage 1: TCP connect prefilter only (UDP protocols deferred)
   MODE=verify     stage 2+: mihomo real-forwarding delay test
   ENABLE_CHAINS=1 stage 3: category 3 gets dialer-proxy front group
-Runs only inside GitHub Actions. The runner is overseas: latency and
-liveness are measured from the runner, China-direct reachability is
-NOT verified (stated honestly in meta.json and the status page).
+Runs on a long-lived overseas host (Enzonic free server, US node);
+latency and liveness are measured from that host. China-direct
+reachability is NOT verified (stated honestly in meta.json and the
+status page).
 """
 import asyncio
 import base64
@@ -890,7 +891,7 @@ def main():
         "sources": src_stats,
         "runtime_sec": int(time.time() - t_start),
         "notes": [
-            "流水线运行在 GitHub Actions 海外 runner 上：存活与延迟均为海外视角实测。",
+            "流水线运行在海外主机（Enzonic 免费服务器，美国节点）上：存活与延迟均为海外视角实测。",
             "国内直连可达性无法从海外实测，未做验证，请勿把本订阅当作已验证国内直连。",
             "家宽/原生判定 = ip-api 浅筛（hosting/proxy/ISP）+ ASN/机构关键词复核，宁缺毋滥；机房不会标成家宽。",
             "延迟为 runner 到节点再到测试页的真实转发延迟（verify 模式）；prefilter 模式下为 TCP 连接耗时。",

@@ -1,8 +1,9 @@
 name: node-pipeline
 
+# Schedule removed 2026-12-08: the pipeline now runs on the Enzonic free
+# host (6-hour loop) so GitHub Actions no longer does scheduled third-party
+# fetching. Manual dispatch stays as an emergency fallback only.
 on:
-  schedule:
-    - cron: '23 */6 * * *'
   workflow_dispatch:
 
 concurrency:
