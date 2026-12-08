@@ -13,17 +13,20 @@ proxies:
   type: vless
   udp: true
   uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-- flow: xtls-rprx-vision
-  name: KZ | vless-2116255591
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: TR | vless-2118455974
   network: tcp
   port: 443
-  server: 95.57.50.234
-  servername: kz-cdn.cdcult.ru
-  skip-cert-verify: false
+  reality-opts:
+    public-key: yeXTH-kmORnUK1fPkXOa1yI8VkFmGPHd0Zdrc051cTc
+    short-id: ed7319f5ae27a88a
+  server: 206.1.96.127
+  servername: efdbect.de2.nodegate.club
   tls: true
   type: vless
   udp: true
-  uuid: 09cebed6-106d-49a9-8bbf-a27e0fcebd56
+  uuid: fdfd03d4-ba56-477d-b76d-ed7076a8f747
 - client-fingerprint: firefox
   name: TR | vless-2121157944
   network: tcp
@@ -107,10 +110,17 @@ proxies:
   type: vless
   udp: true
   uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
-- client-fingerprint: chrome
+- cipher: aes-256-gcm
+  name: KR | shadowsocks-2118235944
+  password: NekoClaudeKorean2026!
+  port: 8388
+  server: 203.236.144.48
+  type: ss
+  udp: true
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: HK | vless-2119266623
-  network: tcp
+  name: HK | vless-2122736920
+  network: raw
   port: 443
   reality-opts:
     public-key: N-fcZsehZk3eIoo3bfjCdtYXsy1luM9Iz6LscVEr33U
@@ -121,13 +131,20 @@ proxies:
   type: vless
   udp: true
   uuid: df0afe5d-4300-43fa-ae10-fece8bc90ee4
-- cipher: aes-256-gcm
-  name: KR | shadowsocks-2118235944
-  password: NekoClaudeKorean2026!
-  port: 8388
-  server: 203.236.144.48
-  type: ss
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: JP | vless-2118148536
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
+    short-id: e60808a5876b245d
+  server: 38.207.136.179
+  servername: www.apple.com
+  tls: true
+  type: vless
   udp: true
+  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: FR | vless-2117713843
@@ -156,13 +173,6 @@ proxies:
   type: vless
   udp: true
   uuid: 93e7a613-4c5a-432f-82c1-032535311a2a
-- cipher: chacha20-ietf-poly1305
-  name: GB | shadowsocks-2113816810
-  password: 2RXtncRmxOCPnNJvr9E2Ko
-  port: 443
-  server: 89.125.151.127
-  type: ss
-  udp: true
 - type: vless
   server: 153.56.231.249
   port: 443
@@ -183,15 +193,6 @@ proxies:
   password: 2902c46c8493
   udp: true
   sni: px.ads.linkedin.com
-  skip-cert-verify: true
-- name: HK | [1392ms] 🇭🇰 香港2|@ripaojiedian
-  server: ibsdsf.df6h451rh.xin
-  port: 443
-  type: anytls
-  password: 2902c46c8493
-  client-fingerprint: chrome
-  udp: true
-  sni: docs.microsoft.com
   skip-cert-verify: true
 - name: TW | [1400ms] 🇹🇼 台湾|@ripaojiedian
   server: mfjh645drfj1dr6j5.df6h451rh.xin
@@ -263,20 +264,6 @@ proxies:
   reality-opts:
     public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
     short-id: e1fe01eaac657173
-- type: vless
-  name: DE | NL荷兰(mibei77.com 米贝节点分享) (6)
-  server: 55661dt.nl9.hopnode.icu
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  tls: true
-  servername: 55661dt.nl9.hopnode.icu
-  sni: 55661dt.nl9.hopnode.icu
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
 - name: TW | 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
   type: anytls
   server: sdf65h46wr.df6h451rh.xin
@@ -284,6 +271,19 @@ proxies:
   password: 0324fbc29561
   sni: images.ctfassets.net
   skip-cert-verify: true
+- name: AT | 🇦🇹AT_1|297KB/s|B004-260618 [2c78c59c069d]
+  type: vless
+  server: 62.83.11.210
+  port: 443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  network: ws
+  tls: true
+  servername: v1n4.11676767.xyz
+  client-fingerprint: chrome
+  ws-opts:
+    path: /pdf/out.html
+    headers:
+      Host: v1n4.11676767.xyz
 - name: IR | 伊朗(mibei77.com 米贝节点分享)
   type: vless
   server: v5p.sabermusic.ir
@@ -291,34 +291,67 @@ proxies:
   uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
   network: tcp
   tls: true
+- name: DE | 俄罗斯(yudou99.com 玉豆分享)
+  type: vless
+  server: 195.133.65.232
+  port: 443
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  network: ws
+  tls: true
+  servername: vp58.cc.cd
+  ws-opts:
+    path: /Telegram🇨🇳+@VPNine1
+    headers:
+      Host: vp58.cc.cd
+- name: GB | 美国(yudou99.com 玉豆分享)
+  type: ss
+  server: 89.125.151.127
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 2RXtncRmxOCPnNJvr9E2Ko
+- name: DO | 美国(yudou99.com 玉豆分享)
+  type: vless
+  server: 181.36.229.212
+  port: 443
+  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+  network: ws
+  tls: true
+  servername: 1.proxy2.us.ci.
+  client-fingerprint: ios
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: 1.proxy2.us.ci.
 proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
   proxies:
   - TR | vless-2090079992
-  - KZ | vless-2116255591
+  - TR | vless-2118455974
   - TR | vless-2121157944
   - JP | vless-2116347080
   - JP | vless-2124292625
   - JP | vless-2115999813
   - JP | vless-2122177320
   - SG | vless-2115999823
-  - HK | vless-2119266623
   - KR | shadowsocks-2118235944
+  - HK | vless-2122736920
+  - JP | vless-2118148536
   - FR | vless-2117713843
   - SG | vless-2125093199
-  - GB | shadowsocks-2113816810
   - DE | [999ms] 波兰_45834F
   - TW | [1292ms] 🇹🇼 台湾3|@ripaojiedian
-  - HK | [1392ms] 🇭🇰 香港2|@ripaojiedian
   - TW | [1400ms] 🇹🇼 台湾|@ripaojiedian
   - DE | [1446ms] vless-2120349749
   - FR | [1621ms] 🇫🇷_法国 (16)
   - TW | [1756ms] 🇹🇼 台湾2|@ripaojiedian
   - 'DE | 🇩🇪[www.v2nodes.com] vless-DE-1... #1'
   - FI | 未知 VLESS-32 | free-nodes
-  - DE | NL荷兰(mibei77.com 米贝节点分享) (6)
   - TW | 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
+  - AT | 🇦🇹AT_1|297KB/s|B004-260618 [2c78c59c069d]
   - IR | 伊朗(mibei77.com 米贝节点分享)
+  - DE | 俄罗斯(yudou99.com 玉豆分享)
+  - GB | 美国(yudou99.com 玉豆分享)
+  - DO | 美国(yudou99.com 玉豆分享)
 rules:
 - MATCH,1B 其他国家家宽+原生
