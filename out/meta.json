@@ -1,36 +1,36 @@
 {
- "updated_utc": "2026-12-08T01:47:57Z",
- "updated_cst": "2026-12-08 09:47 CST",
+ "updated_utc": "2026-12-08T03:27:40Z",
+ "updated_cst": "2026-12-08 11:27 CST",
  "mode": "verify",
  "chain_enabled": true,
  "verify_ran": true,
  "funnel": {
-  "raw": 5320,
-  "deduped": 1668,
-  "tcp_alive": 1482,
-  "verified_alive": 875,
-  "published_total": 721
+  "raw": 5322,
+  "deduped": 1660,
+  "tcp_alive": 1509,
+  "verified_alive": 876,
+  "published_total": 720
  },
  "counts": {
-  "1a-us-home": 3,
-  "1b-other-home": 27,
-  "1c-dc": 211,
+  "1a-us-home": 4,
+  "1b-other-home": 28,
+  "1c-dc": 206,
   "1d-general": 300,
   "2-fast": 150,
-  "3a-us-home-chain": 3,
-  "3b-other-home-chain": 27
+  "3a-us-home-chain": 4,
+  "3b-other-home-chain": 28
  },
  "txt_skipped_no_uri": 0,
  "sources": [
   {
    "name": "Au1rxx-isp",
    "ok": true,
-   "parsed": 79
+   "parsed": 89
   },
   {
    "name": "OgdenThomas-us-resi",
    "ok": true,
-   "parsed": 20
+   "parsed": 42
   },
   {
    "name": "oversizexl-FreeSubsCheck",
@@ -45,7 +45,7 @@
   {
    "name": "Au1rxx-full",
    "ok": true,
-   "parsed": 1716
+   "parsed": 1713
   },
   {
    "name": "wzmwayne-aio",
@@ -60,7 +60,7 @@
   {
    "name": "node-sub-zixf",
    "ok": true,
-   "parsed": 768
+   "parsed": 741
   },
   {
    "name": "Barabama-clash",
@@ -73,7 +73,7 @@
    "parsed": 751
   }
  ],
- "runtime_sec": 119,
+ "runtime_sec": 117,
  "notes": [
   "流水线运行在 GitHub Actions 海外 runner 上：存活与延迟均为海外视角实测。",
   "国内直连可达性无法从海外实测，未做验证，请勿把本订阅当作已验证国内直连。",

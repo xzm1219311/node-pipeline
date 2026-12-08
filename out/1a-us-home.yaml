@@ -27,6 +27,13 @@ proxies:
   type: vless
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
+- name: US | hysteria2-2117887832
+  password: rwVO2tnpoCt2wi77kOxpQdMa/nr/3/qy
+  port: 443
+  server: 64.83.0.161
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria2
 - name: US | 🇭🇰 Hong Kong 29
   type: vmess
   server: 154.37.223.56
@@ -46,6 +53,7 @@ proxy-groups:
   proxies:
   - US | vless-2115983729
   - US | vless-2115983736
+  - US | hysteria2-2117887832
   - US | 🇭🇰 Hong Kong 29
 rules:
 - MATCH,1A 美国家宽+原生

@@ -18,6 +18,34 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: vless2-8vx.pages.dev
+- name: JP | 🇯🇵 Japan 08
+  type: ss
+  server: 8.216.15.30
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- cipher: aes-256-gcm
+  name: JP | shadowsocks-2072887560
+  password: '123456'
+  port: 6666
+  server: 8.216.17.86
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP | [758ms] shadowsocks-2072887482
+  password: '123456'
+  port: 5555
+  server: 8.209.221.90
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP | shadowsocks-2072887540
+  password: '123456'
+  port: 5555
+  server: 8.209.222.150
+  type: ss
+  udp: true
 - name: JP | 🇯🇵 Japan 01
   type: ss
   server: 47.245.54.15
@@ -32,39 +60,12 @@ proxies:
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: JP | shadowsocks-2072887495
-  type: ss
-  server: 8.216.9.15
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: JP | 🇯🇵 Japan 21
-  type: ss
-  server: 8.216.14.94
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
 - cipher: aes-256-gcm
   name: JP | shadowsocks-2072887548
   password: '123456'
   port: 5555
   server: 47.74.18.249
   type: ss
-  udp: true
-- name: JP | 🇯🇵 Japan 24
-  type: ss
-  server: 8.209.199.75
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: JP | 🇯🇵 Japan 02
-  type: ss
-  server: 8.211.174.191
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
   udp: true
 - client-fingerprint: safari
   flow: xtls-rprx-vision
@@ -96,6 +97,14 @@ proxies:
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
   dialer-proxy: FRONT
+- name: US | hysteria2-2117887832
+  password: rwVO2tnpoCt2wi77kOxpQdMa/nr/3/qy
+  port: 443
+  server: 64.83.0.161
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria2
+  dialer-proxy: FRONT
 - name: US | 🇭🇰 Hong Kong 29
   type: vmess
   server: 154.37.223.56
@@ -117,18 +126,19 @@ proxy-groups:
   interval: 300
   proxies:
   - HK | 🇫🇷FR_8|222KB/s|M003-260806 [cc162bc70155]
+  - JP | 🇯🇵 Japan 08
+  - JP | shadowsocks-2072887560
+  - JP | [758ms] shadowsocks-2072887482
+  - JP | shadowsocks-2072887540
   - JP | 🇯🇵 Japan 01
   - JP | 🇯🇵 Japan 14
-  - JP | shadowsocks-2072887495
-  - JP | 🇯🇵 Japan 21
   - JP | shadowsocks-2072887548
-  - JP | 🇯🇵 Japan 24
-  - JP | 🇯🇵 Japan 02
 - name: 3A 美国家宽硬骨头(链式)
   type: select
   proxies:
   - US | vless-2115983729
   - US | vless-2115983736
+  - US | hysteria2-2117887832
   - US | 🇭🇰 Hong Kong 29
 rules:
 - MATCH,3A 美国家宽硬骨头(链式)
