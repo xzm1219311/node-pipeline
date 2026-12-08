@@ -1,1 +1,74 @@
-{"sources":[{"name":"Au1rxx-isp","priority":1,"url":"https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/network/isp/clash-0001.yaml"},{"name":"OgdenThomas-us-resi","priority":1,"url":"https://raw.githubusercontent.com/OgdenThomas/freesub/main/output/by-country/clash-US.yaml"},{"name":"oversizexl-FreeSubsCheck","priority":2,"url":"https://raw.githubusercontent.com/oversizexl/FreeSubsCheck/main/mihomo.yaml"},{"name":"0xRadikal-top100","priority":2,"url":"https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/top100.txt"},{"name":"Au1rxx-full","priority":3,"url":"https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml"},{"name":"wzmwayne-aio","priority":3,"url":"https://raw.githubusercontent.com/wzmwayne/proxy-node/main/output/aio/clash.yaml"},{"name":"nodesradar","priority":3,"url":"https://radarhub.top/clash.yaml"},{"name":"node-sub-zixf","priority":3,"url":"https://raw.githubusercontent.com/chenzhihan1751-cyber/node-sub-zixf/main/sub/base64.txt"},{"name":"Barabama-clash","priority":3,"url":"https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/clashmeta.yaml"},{"name":"Barabama-merged","priority":3,"url":"https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.txt"}]}
+{
+ "sources": [
+  {
+   "name": "Au1rxx-isp",
+   "priority": 1,
+   "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/network/isp/clash-0001.yaml"
+  },
+  {
+   "name": "OgdenThomas-us-resi",
+   "priority": 1,
+   "url": "https://raw.githubusercontent.com/OgdenThomas/freesub/main/output/by-country/clash-US.yaml"
+  },
+  {
+   "name": "oversizexl-FreeSubsCheck",
+   "priority": 2,
+   "url": "https://raw.githubusercontent.com/oversizexl/FreeSubsCheck/main/mihomo.yaml"
+  },
+  {
+   "name": "0xRadikal-top100",
+   "priority": 2,
+   "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/top100.txt"
+  },
+  {
+   "name": "Au1rxx-full",
+   "priority": 3,
+   "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml"
+  },
+  {
+   "name": "wzmwayne-aio",
+   "priority": 3,
+   "url": "https://raw.githubusercontent.com/wzmwayne/proxy-node/main/output/aio/clash.yaml"
+  },
+  {
+   "name": "nodesradar",
+   "priority": 3,
+   "url": "https://radarhub.top/clash.yaml"
+  },
+  {
+   "name": "node-sub-zixf",
+   "priority": 3,
+   "url": "https://raw.githubusercontent.com/chenzhihan1751-cyber/node-sub-zixf/main/sub/base64.txt"
+  },
+  {
+   "name": "Barabama-clash",
+   "priority": 3,
+   "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/clashmeta.yaml"
+  },
+  {
+   "name": "Barabama-merged",
+   "priority": 3,
+   "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.txt"
+  },
+  {
+   "name": "igareck-vless-black",
+   "priority": 3,
+   "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt"
+  },
+  {
+   "name": "igareck-ss-black",
+   "priority": 3,
+   "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_SS+All_RUS.txt"
+  },
+  {
+   "name": "goida-mirror-1",
+   "priority": 3,
+   "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/1.txt"
+  },
+  {
+   "name": "goida-mirror-7",
+   "priority": 3,
+   "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/7.txt"
+  }
+ ]
+}
