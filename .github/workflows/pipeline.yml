@@ -2,7 +2,7 @@ name: node-pipeline
 
 on:
   schedule:
-    - cron: '23 */2 * * *'
+    - cron: '23 */6 * * *'
   workflow_dispatch:
 
 concurrency:
