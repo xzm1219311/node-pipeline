@@ -34,7 +34,7 @@ proxies:
   skip-cert-verify: true
   sni: www.bing.com
   type: hysteria2
-- name: US | 🇭🇰 Hong Kong 29
+- name: US | 🇭🇰 Hong Kong 26
   type: vmess
   server: 154.37.223.56
   port: 52080
@@ -54,6 +54,6 @@ proxy-groups:
   - US | vless-2115983729
   - US | vless-2115983736
   - US | hysteria2-2117887832
-  - US | 🇭🇰 Hong Kong 29
+  - US | 🇭🇰 Hong Kong 26
 rules:
 - MATCH,1A 美国家宽+原生
