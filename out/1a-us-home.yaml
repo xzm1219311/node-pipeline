@@ -27,66 +27,31 @@ proxies:
   type: vless
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-- name: US | 🇺🇸 美国 (United States) 05
-  server: 216.167.119.75
-  port: 40410
+- alterId: 0
+  cipher: auto
+  name: US | vmess-2133761622
+  network: tcp
+  port: 27957
+  server: 64.81.35.177
+  type: vmess
   udp: true
-  type: vless
-  uuid: 0ef50eb6-5115-4809-8092-ae42e254aa83
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw
-    short-id: d24288ca
-  servername: explore.amd.com
-  client-fingerprint: chrome
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: US | vless-2129073403
+  uuid: 8a8fe3ed-a934-4599-959f-fafd20d1cb59
+- alterId: 0
+  cipher: auto
+  name: US | vmess-2133761630
   network: tcp
-  port: 443
-  reality-opts:
-    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
-    short-id: 34d522eb873ccc55
-  server: 82.148.230.250
-  servername: www.apple.com
-  tls: true
-  type: vless
+  port: 10470
+  server: 64.81.35.177
+  type: vmess
   udp: true
-  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
-- name: US | [OpenRay] 🌐XX-59
-  type: vless
-  server: hostelers-vocatives.freevideochats.org
-  port: 443
-  uuid: 5f40f5e7-1f22-4f28-be1b-012a2afd0037
-  network: tcp
-  tls: true
-  servername: smyk.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
-- name: US | [OpenRay] 🇺🇸US-226
-  type: vless
-  server: 176.126.122.121
-  port: 443
-  uuid: 5f40f5e7-1f22-4f28-be1b-012a2afd0037
-  network: tcp
-  tls: true
-  servername: smyk.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  uuid: 59593319-fa95-426a-de90-ecede7896332
 proxy-groups:
 - name: 1A 美国家宽+原生
   type: select
   proxies:
   - US | vless-2115983729
   - US | vless-2115983736
-  - US | 🇺🇸 美国 (United States) 05
-  - US | vless-2129073403
-  - US | [OpenRay] 🌐XX-59
-  - US | [OpenRay] 🇺🇸US-226
+  - US | vmess-2133761622
+  - US | vmess-2133761630
 rules:
 - MATCH,1A 美国家宽+原生

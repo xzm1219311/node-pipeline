@@ -1,97 +1,31 @@
 proxies:
-- name: US | 🇩🇪 Germany 04
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: RU | vless-2134701733
+  network: tcp
+  port: 443
+  reality-opts: &id001
+    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
+    short-id: a8
+  server: api.ashfieldatlas.top
+  servername: api.ashfieldatlas.top
+  tls: true
   type: vless
-  server: 104.20.0.89
-  port: 2053
-  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
   udp: true
-  tls: true
-  servername: farsnewsir.pages.dev
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: farsnewsir.pages.dev
-- name: CA | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
+  uuid: 3706631a-4acc-439d-92d9-f7f968914379
+- name: US | [OpenRay] 🌐XX-1535
   type: vless
-  server: 188.114.97.3
+  server: 104.21.209.174
   port: 443
-  uuid: e7727c1e-c5a7-4810-b31a-2eeb22f95d6d
+  uuid: 92720ee3-27b3-4204-ad2f-d5c8570a4404
   network: ws
   tls: true
-  servername: kjjwrmfezmelh9amswcvmuscxxuuqdzzgw9khj7cfgcp59yju9edrihsssssss6.oh7mn.workers.Dev
+  servername: auth-api-fbb93f-gw.dev-team-63276e.workers.dev
   client-fingerprint: chrome
   ws-opts:
-    path: telegram+channel+:+@pandavpntc
+    path: /0df6c30383d404f8?ed=2560
     headers:
-      Host: kjjwrmfezmelh9amswcvmuscxxuuqdzzgw9khj7cfgcp59yju9edrihsssssss6.oh7mn.workers.Dev
-- name: US | [OpenRay] 🌐XX-214
-  type: vless
-  server: 104.25.36.131
-  port: 443
-  uuid: 6620fbe6-2c8f-4e0a-ae1b-903b7f504862
-  network: ws
-  tls: true
-  servername: auto-scale-ad255b-gw.gdjbjfkbfbj.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /80017fc82a762c4a?ed=2560
-    headers:
-      Host: auto-scale-ad255b-gw.gdjbjfkbfbj.workers.dev
-- name: CA | 🇩🇪 Germany 19
-  type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
-  udp: true
-  tls: true
-  servername: farsnewsir.pages.dev
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: farsnewsir.pages.dev
-- name: US | 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮 | [BL]
-  type: vless
-  server: 8.6.112.0
-  port: 443
-  uuid: 320d3e8e-59d7-4389-90cf-da4a9be248bf
-  network: ws
-  tls: true
-  client-fingerprint: firefox
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.gogimi1942.workers.dev
-- name: CA | [OpenRay] 🌐XX-691
-  type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: c2f1f999-365f-42a7-87e7-726cbd0753ae
-  network: ws
-  tls: true
-  servername: auth-api-8be4aa-gw.prod-relay-110934.workers.dev
-  client-fingerprint: unsafe
-  ws-opts:
-    path: /294dd38929bdec5b?ed=2560
-    headers:
-      Host: auth-api-8be4aa-gw.prod-relay-110934.workers.dev
-- name: CA | [OpenRay] 🌐XX-727
-  type: vless
-  server: 188.114.98.5
-  port: 443
-  uuid: c3647117-baf4-4072-a872-fc762fc24ec9
-  network: ws
-  tls: true
-  servername: cdn-edge-2fba99-gw.eng-ops-7084b7.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /9ea36182644d0f1f?ed=2560
-    headers:
-      Host: cdn-edge-2fba99-gw.eng-ops-7084b7.workers.dev
+      Host: auth-api-fbb93f-gw.dev-team-63276e.workers.dev
 - client-fingerprint: safari
   flow: xtls-rprx-vision
   name: US | vless-2115983736
@@ -106,6 +40,74 @@ proxies:
   type: vless
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
+- name: US | US 🇺🇸 | @Raydikalx | 76E01A
+  type: vless
+  server: 45.77.77.174
+  port: 8443
+  uuid: 203b1c0a-085c-4009-935a-c7059ed3a068
+  network: ws
+  tls: true
+  servername: oxkcirrh.easyiran.org
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: oxkcirrh.easyiran.org
+- name: US | [OpenRay] 🌐XX-214
+  type: vless
+  server: 104.25.36.131
+  port: 443
+  uuid: 6620fbe6-2c8f-4e0a-ae1b-903b7f504862
+  network: ws
+  tls: true
+  servername: auto-scale-ad255b-gw.gdjbjfkbfbj.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /80017fc82a762c4a?ed=2560
+    headers:
+      Host: auto-scale-ad255b-gw.gdjbjfkbfbj.workers.dev
+- name: CA | CA 🇨🇦 | @Raydikalx | 732B66
+  type: vless
+  server: 155.138.156.13
+  port: 8443
+  uuid: 34f62515-e6bf-458a-a823-09332361cc5d
+  network: ws
+  tls: true
+  servername: lfk45ky1.zibayeman.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: lfk45ky1.zibayeman.com
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: US | vless-2115983729
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
+    short-id: 93923204863bd5bd
+  server: 154.40.137.87
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
+- name: US | 🇺🇸 美国 (United States) 12 R40
+  server: 206.223.233.65
+  port: 443
+  udp: true
+  type: vless
+  uuid: c8cd6460-ca0d-4d73-875b-abf6e7cf436e
+  tls: true
+  servername: mild-wolf.nyc.boxd.sh
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /api
+    headers:
+      Host: mild-wolf.nyc.boxd.sh
 - client-fingerprint: qq
   flow: xtls-rprx-vision
   name: RU | vless-2129707231
@@ -121,23 +123,37 @@ proxies:
   udp: true
   uuid: db8494dd-389e-4bda-985a-14f79ccabe79
   dialer-proxy: FRONT
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 'RU | vless-2134701733 #2'
+  network: tcp
+  port: 443
+  reality-opts: *id001
+  server: api.ashfieldatlas.top
+  servername: api.ashfieldatlas.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3706631a-4acc-439d-92d9-f7f968914379
+  dialer-proxy: FRONT
 proxy-groups:
 - name: FRONT
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - US | 🇩🇪 Germany 04
-  - CA | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  - US | [OpenRay] 🌐XX-214
-  - CA | 🇩🇪 Germany 19
-  - US | 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮 | [BL]
-  - CA | [OpenRay] 🌐XX-691
-  - CA | [OpenRay] 🌐XX-727
+  - RU | vless-2134701733
+  - US | [OpenRay] 🌐XX-1535
   - US | vless-2115983736
+  - US | US 🇺🇸 | @Raydikalx | 76E01A
+  - US | [OpenRay] 🌐XX-214
+  - CA | CA 🇨🇦 | @Raydikalx | 732B66
+  - US | vless-2115983729
+  - US | 🇺🇸 美国 (United States) 12 R40
 - name: 3B 其他家宽硬骨头(链式)
   type: select
   proxies:
   - RU | vless-2129707231
+  - 'RU | vless-2134701733 #2'
 rules:
 - MATCH,3B 其他家宽硬骨头(链式)
