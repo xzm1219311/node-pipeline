@@ -1,103 +1,111 @@
 proxies:
-- name: SG | [OpenRay] 🇸🇬SG-74
+- name: US | 🇩🇪 Germany 04
   type: vless
-  server: 43.174.195.1
-  port: 443
-  uuid: 24916ad0-847d-4522-9e17-f4347dee57fd
-  network: ws
+  server: 104.20.0.89
+  port: 2053
+  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
+  udp: true
   tls: true
-  servername: kv.074167.xyz
-  client-fingerprint: chrome
+  servername: farsnewsir.pages.dev
+  client-fingerprint: firefox
+  network: ws
   ws-opts:
     path: /
     headers:
-      Host: kv.074167.xyz
-- name: HK | 🇫🇷FR_8|222KB/s|M003-260806 [cc162bc70155]
-  client-fingerprint: chrome
-  network: ws
+      Host: farsnewsir.pages.dev
+- name: CA | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
+  type: vless
+  server: 188.114.97.3
   port: 443
-  server: 27.50.48.8
-  sub_tag: M003-260806
+  uuid: e7727c1e-c5a7-4810-b31a-2eeb22f95d6d
+  network: ws
+  tls: true
+  servername: kjjwrmfezmelh9amswcvmuscxxuuqdzzgw9khj7cfgcp59yju9edrihsssssss6.oh7mn.workers.Dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: telegram+channel+:+@pandavpntc
+    headers:
+      Host: kjjwrmfezmelh9amswcvmuscxxuuqdzzgw9khj7cfgcp59yju9edrihsssssss6.oh7mn.workers.Dev
+- name: US | [OpenRay] 🌐XX-214
+  type: vless
+  server: 104.25.36.131
+  port: 443
+  uuid: 6620fbe6-2c8f-4e0a-ae1b-903b7f504862
+  network: ws
+  tls: true
+  servername: auto-scale-ad255b-gw.gdjbjfkbfbj.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /80017fc82a762c4a?ed=2560
+    headers:
+      Host: auto-scale-ad255b-gw.gdjbjfkbfbj.workers.dev
+- name: CA | 🇩🇪 Germany 19
+  type: vless
+  server: 188.114.98.0
+  port: 443
+  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
+  udp: true
+  tls: true
+  servername: farsnewsir.pages.dev
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: farsnewsir.pages.dev
+- name: US | 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮 | [BL]
+  type: vless
+  server: 8.6.112.0
+  port: 443
+  uuid: 320d3e8e-59d7-4389-90cf-da4a9be248bf
+  network: ws
+  tls: true
+  client-fingerprint: firefox
+  ws-opts:
+    path: /
+    headers:
+      Host: worker3.gogimi1942.workers.dev
+- name: CA | [OpenRay] 🌐XX-691
+  type: vless
+  server: 188.114.98.0
+  port: 443
+  uuid: c2f1f999-365f-42a7-87e7-726cbd0753ae
+  network: ws
+  tls: true
+  servername: auth-api-8be4aa-gw.prod-relay-110934.workers.dev
+  client-fingerprint: unsafe
+  ws-opts:
+    path: /294dd38929bdec5b?ed=2560
+    headers:
+      Host: auth-api-8be4aa-gw.prod-relay-110934.workers.dev
+- name: CA | [OpenRay] 🌐XX-727
+  type: vless
+  server: 188.114.98.5
+  port: 443
+  uuid: c3647117-baf4-4072-a872-fc762fc24ec9
+  network: ws
+  tls: true
+  servername: cdn-edge-2fba99-gw.eng-ops-7084b7.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /9ea36182644d0f1f?ed=2560
+    headers:
+      Host: cdn-edge-2fba99-gw.eng-ops-7084b7.workers.dev
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: US | vless-2115983736
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
+    short-id: 472c65f5eb2cec18
+  server: 38.125.120.177
+  servername: www.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
-  ws-opts:
-    headers:
-      Host: vless2-8vx.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/69.0.3497.100 Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: vless2-8vx.pages.dev
-- name: US | 🇸🇬[www.v2nodes.com] vless-SG-2...
-  type: vless
-  server: 104.26.13.31
-  port: 8080
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
-  network: ws
-  servername: ip.sb
-  ws-opts:
-    path: /
-    headers:
-      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-- name: CA | [OpenRay] 🌐XX-11
-  type: vless
-  server: 188.114.98.112
-  port: 80
-  uuid: 0991a0c4-0ee5-4213-af89-7ad589f853f3
-  network: ws
-  ws-opts:
-    path: /ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY
-    headers:
-      Host: elenaaaaaaaaaa.cloudns.pro.
-- name: CA | [OpenRay] 🇨🇦CA-90
-  type: vless
-  server: 188.114.97.6
-  port: 8080
-  uuid: b9ede7a5-5b4b-4aee-ac37-2c307e587e47
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /eyJqdW5rIjoidVkzQm1ROUg4dyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
-    headers:
-      Host: courses.mftplus.qzz.io
-- name: US | 🇫🇷FR_6|246KB/s|M003-260806 [c0dff4b96d75]
-  type: vless
-  server: 172.67.75.172
-  port: 8080
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-- name: US | [OpenRay] 🌐XX-905
-  type: vless
-  server: 172.67.76.205
-  port: 2083
-  uuid: 24916ad0-847d-4522-9e17-f4347dee57fd
-  network: ws
-  tls: true
-  servername: kv.074167.xyz
-  client-fingerprint: random
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: kv.074167.xyz
-- name: US | [OpenRay] 🌐XX-133
-  type: vless
-  server: 104.26.4.60
-  port: 2053
-  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
-  network: ws
-  tls: true
-  servername: c7dabe95.proxy-978.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: c7dabe95.proxy-978.pages.dev
+  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
 - client-fingerprint: qq
   flow: xtls-rprx-vision
   name: RU | vless-2129707231
@@ -119,14 +127,14 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - SG | [OpenRay] 🇸🇬SG-74
-  - HK | 🇫🇷FR_8|222KB/s|M003-260806 [cc162bc70155]
-  - US | 🇸🇬[www.v2nodes.com] vless-SG-2...
-  - CA | [OpenRay] 🌐XX-11
-  - CA | [OpenRay] 🇨🇦CA-90
-  - US | 🇫🇷FR_6|246KB/s|M003-260806 [c0dff4b96d75]
-  - US | [OpenRay] 🌐XX-905
-  - US | [OpenRay] 🌐XX-133
+  - US | 🇩🇪 Germany 04
+  - CA | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
+  - US | [OpenRay] 🌐XX-214
+  - CA | 🇩🇪 Germany 19
+  - US | 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮 | [BL]
+  - CA | [OpenRay] 🌐XX-691
+  - CA | [OpenRay] 🌐XX-727
+  - US | vless-2115983736
 - name: 3B 其他家宽硬骨头(链式)
   type: select
   proxies:
