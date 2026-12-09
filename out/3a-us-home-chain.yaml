@@ -1,117 +1,111 @@
 proxies:
-- name: US | US 🇺🇸 | @Raydikalx | F135D5
+- name: SG | [OpenRay] 🇸🇬SG-74
   type: vless
-  server: 104.20.0.89
-  port: 2053
-  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
+  server: 43.174.195.1
+  port: 443
+  uuid: 24916ad0-847d-4522-9e17-f4347dee57fd
   network: ws
   tls: true
-  servername: farsnewsir.pages.dev
+  servername: kv.074167.xyz
   client-fingerprint: chrome
   ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2048
+    path: /
     headers:
-      Host: farsnewsir.pages.dev
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: US | vless-2115983736
-  network: tcp
+      Host: kv.074167.xyz
+- name: HK | 🇫🇷FR_8|222KB/s|M003-260806 [cc162bc70155]
+  client-fingerprint: chrome
+  network: ws
   port: 443
-  reality-opts: &id002
-    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
-    short-id: 472c65f5eb2cec18
-  server: 38.125.120.177
-  servername: www.apple.com
+  server: 27.50.48.8
+  sub_tag: M003-260806
   tls: true
   type: vless
   udp: true
-  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-- name: CA | CA 🇨🇦 | @Raydikalx | 5FDB94
+  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
+  ws-opts:
+    headers:
+      Host: vless2-8vx.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/69.0.3497.100 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: vless2-8vx.pages.dev
+- name: US | 🇸🇬[www.v2nodes.com] vless-SG-2...
   type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
+  server: 104.26.13.31
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
   network: ws
-  tls: true
-  servername: farsnewsir.pages.dev
+  servername: ip.sb
+  ws-opts:
+    path: /
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+- name: CA | [OpenRay] 🌐XX-11
+  type: vless
+  server: 188.114.98.112
+  port: 80
+  uuid: 0991a0c4-0ee5-4213-af89-7ad589f853f3
+  network: ws
+  ws-opts:
+    path: /ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY
+    headers:
+      Host: elenaaaaaaaaaa.cloudns.pro.
+- name: CA | [OpenRay] 🇨🇦CA-90
+  type: vless
+  server: 188.114.97.6
+  port: 8080
+  uuid: b9ede7a5-5b4b-4aee-ac37-2c307e587e47
+  network: ws
   client-fingerprint: chrome
   ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    path: /eyJqdW5rIjoidVkzQm1ROUg4dyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
     headers:
-      Host: farsnewsir.pages.dev
+      Host: courses.mftplus.qzz.io
+- name: US | 🇫🇷FR_6|246KB/s|M003-260806 [c0dff4b96d75]
+  type: vless
+  server: 172.67.75.172
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+- name: US | [OpenRay] 🌐XX-905
+  type: vless
+  server: 172.67.76.205
+  port: 2083
+  uuid: 24916ad0-847d-4522-9e17-f4347dee57fd
+  network: ws
+  tls: true
+  servername: kv.074167.xyz
+  client-fingerprint: random
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: kv.074167.xyz
+- name: US | [OpenRay] 🌐XX-133
+  type: vless
+  server: 104.26.4.60
+  port: 2053
+  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
+  network: ws
+  tls: true
+  servername: c7dabe95.proxy-978.pages.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: c7dabe95.proxy-978.pages.dev
 - client-fingerprint: safari
   flow: xtls-rprx-vision
   name: US | vless-2115983729
   network: tcp
   port: 443
-  reality-opts: &id001
+  reality-opts:
     public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
     short-id: 93923204863bd5bd
-  server: 154.40.137.87
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
-- name: US | [OpenRay] 🌐XX-1384
-  type: vless
-  server: mild-wolf.nyc.boxd.sh
-  port: 443
-  uuid: c8cd6460-ca0d-4d73-875b-abf6e7cf436e
-  network: ws
-  tls: true
-  servername: mild-wolf.nyc.boxd.sh
-  client-fingerprint: chrome
-  ws-opts:
-    path: /api
-    headers:
-      Host: mild-wolf.nyc.boxd.sh
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: US | vless-2128645818
-  network: raw
-  port: 443
-  reality-opts: &id003
-    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
-    short-id: 34d522eb873ccc55
-  server: 82.148.230.250
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
-- name: US | US 🇺🇸 | @Raydikalx | ACDFA1
-  type: vless
-  server: 104.19.56.65
-  port: 443
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  network: ws
-  tls: true
-  servername: senflarelink-node-wvu0gh.pages.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: senflarelink-node-wvu0gh.pages.dev
-- name: US | 🇺🇸 美国 (United States) 04
-  server: 192.255.149.219
-  port: 443
-  udp: true
-  type: vless
-  uuid: 9346a2f7-193d-4a9f-a64a-2386f530068e
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk
-    short-id: 96c3071ad2ae0e73
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: 'US | vless-2115983729 #2'
-  network: tcp
-  port: 443
-  reality-opts: *id001
   server: 154.40.137.87
   servername: www.apple.com
   tls: true
@@ -121,10 +115,12 @@ proxies:
   dialer-proxy: FRONT
 - client-fingerprint: safari
   flow: xtls-rprx-vision
-  name: 'US | vless-2115983736 #2'
+  name: US | vless-2115983736
   network: tcp
   port: 443
-  reality-opts: *id002
+  reality-opts:
+    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
+    short-id: 472c65f5eb2cec18
   server: 38.125.120.177
   servername: www.apple.com
   tls: true
@@ -146,54 +142,25 @@ proxies:
   servername: explore.amd.com
   client-fingerprint: chrome
   dialer-proxy: FRONT
-- name: US | 🇺🇸 美国 (United States) 17
-  server: portal-usa.peregrine-sub.net
-  port: 25037
-  udp: true
-  type: vless
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: m7JF6O88EoPkM45KPMKxVz5mTzH94Mpv-bDH8bcFIxw
-    short-id: c25cd373738c2b47
-  servername: portal-usa.peregrine-sub.net
-  client-fingerprint: chrome
-  dialer-proxy: FRONT
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 'US | vless-2128645818 #2'
-  network: raw
-  port: 443
-  reality-opts: *id003
-  server: 82.148.230.250
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
-  dialer-proxy: FRONT
 proxy-groups:
 - name: FRONT
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - US | US 🇺🇸 | @Raydikalx | F135D5
-  - US | vless-2115983736
-  - CA | CA 🇨🇦 | @Raydikalx | 5FDB94
-  - US | vless-2115983729
-  - US | [OpenRay] 🌐XX-1384
-  - US | vless-2128645818
-  - US | US 🇺🇸 | @Raydikalx | ACDFA1
-  - US | 🇺🇸 美国 (United States) 04
+  - SG | [OpenRay] 🇸🇬SG-74
+  - HK | 🇫🇷FR_8|222KB/s|M003-260806 [cc162bc70155]
+  - US | 🇸🇬[www.v2nodes.com] vless-SG-2...
+  - CA | [OpenRay] 🌐XX-11
+  - CA | [OpenRay] 🇨🇦CA-90
+  - US | 🇫🇷FR_6|246KB/s|M003-260806 [c0dff4b96d75]
+  - US | [OpenRay] 🌐XX-905
+  - US | [OpenRay] 🌐XX-133
 - name: 3A 美国家宽硬骨头(链式)
   type: select
   proxies:
-  - 'US | vless-2115983729 #2'
-  - 'US | vless-2115983736 #2'
+  - US | vless-2115983729
+  - US | vless-2115983736
   - US | 🇺🇸 美国 (United States) 05
-  - US | 🇺🇸 美国 (United States) 17
-  - 'US | vless-2128645818 #2'
 rules:
 - MATCH,3A 美国家宽硬骨头(链式)

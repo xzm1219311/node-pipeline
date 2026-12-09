@@ -1,37 +1,22 @@
 proxies:
-- client-fingerprint: firefox
+- client-fingerprint: qq
   flow: xtls-rprx-vision
-  name: TR | vless-2090079992
+  name: RU | vless-2129707231
   network: tcp
-  port: 443
+  port: 8457
   reality-opts:
-    public-key: C7PupVjB7qRNSoIsmmb4W0WC68_bATFNynrPBbWtBks
-    short-id: 03aa1508a969c267
-  server: 206.1.101.206
-  servername: 691fd6t.de15.h1clayd.lol
+    public-key: U_YTB9NDjCJgw3-JCxDh69zVDs0yHwogQ7Fj746NxFw
+    short-id: ''
+  server: 147.45.48.4
+  servername: browser.yandex.com
   tls: true
   type: vless
   udp: true
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: TR | vless-2129519021
-  network: tcp
-  port: 25037
-  reality-opts:
-    public-key: m7JF6O88EoPkM45KPMKxVz5mTzH94Mpv-bDH8bcFIxw
-    short-id: c25cd373738c2b47
-  server: 206.1.101.220
-  servername: portal-usa.peregrine-sub.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  uuid: db8494dd-389e-4bda-985a-14f79ccabe79
 proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
   proxies:
-  - TR | vless-2090079992
-  - TR | vless-2129519021
+  - RU | vless-2129707231
 rules:
 - MATCH,1B 其他国家家宽+原生
