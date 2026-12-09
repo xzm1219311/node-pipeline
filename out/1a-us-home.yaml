@@ -27,31 +27,55 @@ proxies:
   type: vless
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-- alterId: 0
-  cipher: auto
-  name: US | vmess-2133761622
-  network: tcp
-  port: 27957
-  server: 64.81.35.177
-  type: vmess
+- name: US | 🇺🇸 美国 (United States) 03
+  server: 216.167.119.75
+  port: 40410
   udp: true
-  uuid: 8a8fe3ed-a934-4599-959f-fafd20d1cb59
-- alterId: 0
-  cipher: auto
-  name: US | vmess-2133761630
+  type: vless
+  uuid: 0ef50eb6-5115-4809-8092-ae42e254aa83
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw
+    short-id: d24288ca
+  servername: explore.amd.com
+  client-fingerprint: chrome
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: US | vless-2129073403
   network: tcp
-  port: 10470
-  server: 64.81.35.177
-  type: vmess
+  port: 443
+  reality-opts:
+    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
+    short-id: 34d522eb873ccc55
+  server: 82.148.230.250
+  servername: www.apple.com
+  tls: true
+  type: vless
   udp: true
-  uuid: 59593319-fa95-426a-de90-ecede7896332
+  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: US | vless-2135454767
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+    short-id: ''
+  server: 176.126.122.121
+  servername: challenge.worldoftanks.eu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 766ecfc2-b974-461d-a943-5555aa1f8a14
 proxy-groups:
 - name: 1A 美国家宽+原生
   type: select
   proxies:
   - US | vless-2115983729
   - US | vless-2115983736
-  - US | vmess-2133761622
-  - US | vmess-2133761630
+  - US | 🇺🇸 美国 (United States) 03
+  - US | vless-2129073403
+  - US | vless-2135454767
 rules:
 - MATCH,1A 美国家宽+原生

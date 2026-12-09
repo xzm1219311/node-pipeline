@@ -13,25 +13,10 @@ proxies:
   type: vless
   udp: true
   uuid: db8494dd-389e-4bda-985a-14f79ccabe79
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: RU | vless-2134701733
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-  server: api.ashfieldatlas.top
-  servername: api.ashfieldatlas.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3706631a-4acc-439d-92d9-f7f968914379
 proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
   proxies:
   - RU | vless-2129707231
-  - RU | vless-2134701733
 rules:
 - MATCH,1B 其他国家家宽+原生
