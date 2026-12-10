@@ -1,22 +1,8 @@
-proxies:
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: TR | vless-2129519021
-  network: tcp
-  port: 25037
-  reality-opts:
-    public-key: m7JF6O88EoPkM45KPMKxVz5mTzH94Mpv-bDH8bcFIxw
-    short-id: c25cd373738c2b47
-  server: 206.1.101.220
-  servername: portal-usa.peregrine-sub.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+proxies: []
 proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
   proxies:
-  - TR | vless-2129519021
+  - DIRECT
 rules:
 - MATCH,1B 其他国家家宽+原生
