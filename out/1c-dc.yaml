@@ -1,126 +1,21 @@
 proxies:
-- name: US | 🌐 Anycast-IP | 🇬🇧 🇷🇺 | [BL]
-  type: trojan
-  server: 104.17.187.57
+- type: vmess
+  name: US | [269ms] 🇺🇸_美国 (5)
+  server: 169.197.141.159
   port: 443
-  password: zhs000666
-  sni: 666-4sd.pages.dev
-  network: ws
-  ws-opts:
-    path: /?ed=2560&proxyip=ts.hpc.tw
-    headers:
-      Host: 666-4sd.pages.dev
-- name: US | 🌐 Anycast-IP | 🇨🇦 🇬🇧 🇷🇺 | [BL]
-  type: vless
-  server: 104.16.219.230
-  port: 8443
-  uuid: 20b436fc-2c54-4248-b70d-14b8d6916d41
-  network: ws
-  tls: true
-  client-fingerprint: firefox
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.harijo3330.workers.dev
-- name: US | [264ms] 🇫🇮FI_3|219KB/s|M003-260806 [85db9baa6852
-  network: ws
-  port: 80
-  server: www.hcaptcha.com
-  sub_tag: M003-260806
-  type: vless
-  udp: true
-  uuid: d2a90ced-5cca-485a-8d25-f3ae38049151
-  ws-opts:
-    headers:
-      Host: worker3.xoxid22463.workers.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; WAS-LX3 Build/HUAWEIWAS-LX3)
-        AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /PRqCczzbfWhvkKK6
-  xudp: true
-  packet-encoding: xudp
-- name: CA | 🇫🇷FR_4|255KB/s|M003-260806 [f901c6aec70c]
-  type: vless
-  server: saas.sin.fan
-  port: 2096
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  network: ws
-  tls: true
-  servername: vp9.1145678.xyz
-  client-fingerprint: chrome
-  ws-opts:
-    path: /thread/list
-    headers:
-      Host: vp9.1145678.xyz
-- name: 'US | 🌐 Anycast-IP | 🇨🇦 🇬🇧 🇷🇺 | [BL] #2'
-  type: trojan
-  server: 104.17.22.231
-  port: 443
-  password: zhs000666
-  sni: 666-4sd.pages.dev
-  network: ws
-  ws-opts:
-    path: /?ed=2560&proxyip=ts.hpc.tw
-    headers:
-      Host: 666-4sd.pages.dev
-- name: 'US | 🌐 Anycast-IP | 🇨🇦 🇬🇧 🇷🇺 | [BL] #3'
-  type: trojan
-  server: 172.66.0.118
-  port: 443
-  password: zhs000666
-  sni: 666-4sd.pages.dev
-  network: ws
-  ws-opts:
-    path: /?ed=2560&proxyip=ts.hpc.tw
-    headers:
-      Host: 666-4sd.pages.dev
-- name: US | 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇬🇧 🇷🇺 | [BL]
-  type: vless
-  server: 104.16.106.32
-  port: 443
-  uuid: 08038e90-7fe9-49c9-bbdc-b7044d6bd348
-  network: ws
-  tls: true
-  servername: worker3.notoj58234.workers.dev
-  client-fingerprint: firefox
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.notoj58234.workers.dev
-- name: US | [OpenRay] 🌐XX-688
-  type: vless
-  server: xray-fqer2v7f-workspace-v5kuc1.cloady.io
-  port: 443
-  uuid: 04716e85-9051-f320-8d18-a6e4396b80ac
-  network: ws
-  tls: true
-  servername: xray-fqer2v7f-workspace-v5kuc1.cloady.io
-  client-fingerprint: chrome
-  ws-opts:
-    path: /ffeb22b7540ede98
-    headers:
-      Host: xray-fqer2v7f-workspace-v5kuc1.cloady.io
-- cipher: 2022-blake3-aes-128-gcm
-  name: US | shadowsocks-2138908872
-  password: rkJ/2GrnQ+h8o+0xmZDxhg==
-  port: 12162
-  server: 77.114.60.30
-  type: ss
-  udp: true
-- type: vless
-  name: US | [216ms] US美国(mibei77.com 米贝节点分享) (35)
-  server: www.vmware.com
-  port: 2087
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  cipher: auto
+  alterId: 0
   udp: true
   tls: true
-  servername: v7-e4v.pages.dev
-  sni: v7-e4v.pages.dev
+  servername: avgobeat.org
+  sni: avgobeat.org
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /
+    path: /linkvws
     headers:
-      Host: v7-e4v.pages.dev
+      Host: avgobeat.org
 - name: US | 🇺🇸 美国 (United States) 03
   server: 216.219.92.105
   port: 25037
@@ -149,6 +44,12 @@ proxies:
     path: /api
     headers:
       Host: mild-wolf.nyc.boxd.sh
+- name: US | 🇺🇸 美国 (United States) 19
+  server: xinxuanx.duckdns.org
+  port: 58
+  udp: true
+  type: vless
+  uuid: 9045d71f-4157-4cbd-a129-f7992926f4b6
 - name: US | 🇺🇸 美国 (United States) 40
   server: 179.254.186.152
   port: 8443
@@ -159,37 +60,18 @@ proxies:
   skip-cert-verify: false
   obfs: salamander
   obfs-password: QDubtywIPbBBrO05cbzysuqjcsQf66JE
-- name: US | 🇺🇸 美国 (United States) 19
-  server: xinxuanx.duckdns.org
-  port: 58
-  udp: true
-  type: vless
-  uuid: 9045d71f-4157-4cbd-a129-f7992926f4b6
-- name: US | 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇺🇸 | [BL]
-  type: vless
-  server: 01zhuweyungs.foxvpn551144.workers.dev
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-94f3a9eb1425
-  network: ws
-  tls: true
-  servername: 01zhuweyungs.foxvpn551144.workers.dev
-  ws-opts:
-    path: /stream/PANEL_ZEUS/94f3a9eb1425
-    headers:
-      Host: 01zhuweyungs.foxvpn551144.workers.dev
-- name: US | 🇺🇸 美国 (United States) 37
-  server: 186.244.245.117
+- name: US | 🇺🇸 美国 (United States) 24
+  server: 142.111.17.243
   port: 443
   udp: true
   type: vless
-  uuid: 753c69a3-c2c5-42fc-b212-d65be44eff11
-  flow: xtls-rprx-vision
+  uuid: a0cbcae7-53b0-5972-a140-c896694207c2
   tls: true
   reality-opts:
-    public-key: MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0
-    short-id: c5265be9bcd5c30c
-  servername: gateway.icloud.com
-  client-fingerprint: chrome
+    public-key: QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw
+    short-id: 85338d3f6157600a
+  servername: www.microsoft.com
+  client-fingerprint: firefox
 - name: TR | vless-2100779985
   network: tcp
   port: 44309
@@ -204,18 +86,6 @@ proxies:
   type: vless
   udp: true
   uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
-- name: US | 🇺🇸 美国 (United States) 24
-  server: 142.111.17.243
-  port: 443
-  udp: true
-  type: vless
-  uuid: a0cbcae7-53b0-5972-a140-c896694207c2
-  tls: true
-  reality-opts:
-    public-key: QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw
-    short-id: 85338d3f6157600a
-  servername: www.microsoft.com
-  client-fingerprint: firefox
 - name: US | 🇺🇸 美国 (United States) 25
   server: 192.255.149.219
   port: 443
@@ -229,18 +99,16 @@ proxies:
     short-id: 96c3071ad2ae0e73
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- type: vmess
-  name: US | 🇺🇸_US_美国_IPV4 (3)
-  server: 104.18.42.163
+- name: US | 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
+  type: vmess
+  server: www.shopify.com
   port: 443
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  cipher: auto
   alterId: 0
+  cipher: auto
+  network: ws
   tls: true
   servername: guanwang.awsno.com
-  sni: guanwang.awsno.com
-  client-fingerprint: chrome
-  network: ws
   ws-opts:
     path: /hls/cctv5phd.m3u8
     headers:
@@ -259,54 +127,19 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
-- type: vmess
-  name: US | 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
-  server: 172.67.190.164
+- name: US | 🇺🇸 美国 (United States) 37
+  server: 186.244.245.117
   port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  cipher: auto
-  alterId: 0
-  tls: true
-  servername: guanwang.awsno.com
-  sni: guanwang.awsno.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: US | [OpenRay] 🌐XX-116
-  type: vmess
-  server: nomino.11hi8itbaf.workers.dev
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  servername: nomino.11hi8itbaf.workers.dev
-  ws-opts:
-    path: /guanwang.awsno.com/hls/cctv5phd.m3u8
-    headers:
-      Host: ''
-- name: US | 🇺🇸 United States | 🌐 | [BL]
-  type: vless
-  server: coughed-gongs.freevideochats.org
-  port: 443
-  uuid: 4ffa1335-44ab-41d1-91b9-a4ddbba7c078
-  network: xhttp
-  tls: true
-  servername: gofuture.games
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
-- name: US | 🇺🇸 美国 (United States) 38
-  server: lists.damnsanket.link
-  port: 48048
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: FDKQkKoUQwkcm4V4ysPLL894ZVevZujsBSw8iTzyRpdngc86FMNbWH18knxqgUJfRCTYMVZSSutTYYKTzjgfxttmLiACttBy
+  type: vless
+  uuid: 753c69a3-c2c5-42fc-b212-d65be44eff11
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0
+    short-id: c5265be9bcd5c30c
+  servername: gateway.icloud.com
+  client-fingerprint: chrome
 - name: US | 🇺🇸 美国 (United States) 39
   server: guanwang.awsno.com
   port: 443
@@ -323,20 +156,47 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
-- name: 'US | 🇺🇸 United States | 🌐 | [BL] #2'
+- name: US | [OpenRay] 🌐XX-108
   type: vless
-  server: 5.8.93.203
+  server: 104.16.10.9
   port: 443
-  uuid: 4ffa1335-44ab-41d1-91b9-a4ddbba7c078
-  network: xhttp
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
   tls: true
-  servername: gofuture.games
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
-- name: US | [OpenRay] 🇨🇦CA-13
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: US | 🇫🇷 France, Paris | [BL]
   type: vless
-  server: 104.16.111.195
+  server: upload.plumstatic.com
+  port: 443
+  uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
+  network: ws
+  tls: true
+  servername: upload.plumstatic.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+    headers:
+      Host: ''
+- client-fingerprint: firefox
+  name: HK | vless-2138271908
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: Oq1HPX278bBu6j5AQIcWnz8HH5K1Nb4xievD9pauGzI
+    short-id: 644b6810b537edec
+  server: 64.118.134.42
+  servername: hk01.nube.mirrorspeed.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: bc4f0c67-f53b-579f-b555-43fdcc192f00
+- name: US | [OpenRay] 🌐XX-104
+  type: vless
+  server: 104.17.169.13
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
@@ -347,9 +207,9 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: US | [OpenRay] 🌐XX-572
+- name: US | [OpenRay] 🌐XX-633
   type: vless
-  server: 104.19.164.155
+  server: 104.16.10.84
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
@@ -360,49 +220,73 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: US | 🇸🇬SG_3|605KB/s|A004-260618 [15ad002de88f]
+- name: US | [OpenRay] 🌐XX-947
   type: vless
-  server: 104.18.30.133
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  server: 104.16.10.2
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
+  tls: true
+  servername: jp3.yohototo.top
   ws-opts:
-    path: /
+    path: /tyxyws#telegram--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI
     headers:
-      Host: free.nadun.store
-- name: US | [OpenRay] 🌐XX-493
+      Host: jp3.yohototo.top
+- name: US | [OpenRay] 🌐XX-148
   type: vless
-  server: 104.16.6.70
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  server: 104.21.0.87
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: US | [OpenRay] 🌐XX-89
+  type: vless
+  server: 104.16.0.1
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
   client-fingerprint: chrome
   ws-opts:
-    path: /
+    path: /tyxyws
     headers:
-      Host: free.nadun.store
-- name: US | [OpenRay] 🇺🇸US-262
-  type: vless
-  server: 199.181.197.1
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+      Host: jp3.yohototo.top
+- type: vmess
+  name: US | 🇺🇸_US_美国_IPV4 (3)
+  server: 104.18.42.163
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  cipher: auto
+  alterId: 0
+  tls: true
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
+  client-fingerprint: chrome
   network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: US | [OpenRay] 🌐XX-843
+  type: vless
+  server: 104.18.0.1
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
   client-fingerprint: chrome
   ws-opts:
-    path: /
+    path: /tyxyws
     headers:
-      Host: free.nadun.store
-- name: US | [OpenRay] 🌐XX-875
-  type: vless
-  server: 104.17.21.111
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: US | [OpenRay] 🌐XX-51
+      Host: jp3.yohototo.top
+- name: US | [OpenRay] 🌐XX-49
   type: vless
   server: 172.67.66.177
   port: 8080
@@ -412,73 +296,13 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: US | 🇱🇰[www.v2nodes.com] vless-LK-6...
+- name: US | [OpenRay] 🌐XX-462
   type: vless
-  server: 104.18.37.228
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: US | [OpenRay] 🌐XX-586
-  type: vless
-  server: 104.24.197.20
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: US | [OpenRay] 🌐XX-931
-  type: vless
-  server: 104.16.118.43
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: US | [OpenRay] 🌐XX-175
-  type: vless
-  server: 104.16.80.73
+  server: 104.16.6.70
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   network: ws
   client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 'US | 🏳[www.v2nodes.com] vless- #7'
-  type: vless
-  server: 8.6.112.86
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: US | [OpenRay] 🌐XX-987
-  type: vless
-  server: 172.67.68.157
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: US | ❓Other_20|263KB/s|A004-260618 [ea84a2b93506]
-  type: vless
-  server: 104.20.6.134
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
   ws-opts:
     path: /
     headers:
@@ -499,6 +323,78 @@ proxies:
     path: /
   xudp: true
   packet-encoding: xudp
+- name: US | [OpenRay] 🌐XX-836
+  type: vless
+  server: 104.17.21.111
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | [OpenRay] 🌐XX-1326
+  type: vless
+  server: 104.19.229.21
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | 🇱🇰[www.v2nodes.com] vless-LK-6...
+  type: vless
+  server: 104.18.37.228
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | [OpenRay] 🇺🇸US-266
+  type: vless
+  server: 199.181.197.1
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | [OpenRay] 🌐XX-168
+  type: vless
+  server: 104.16.80.73
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | [OpenRay] 🌐XX-1459
+  type: vless
+  server: 104.26.13.54
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | [OpenRay] 🌐XX-553
+  type: vless
+  server: 104.24.197.20
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
 - name: 'US | 🏳[www.v2nodes.com] vless- #8'
   type: vless
   server: 104.16.148.244
@@ -509,7 +405,7 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: US | [OpenRay] 🌐XX-235
+- name: US | [OpenRay] 🌐XX-228
   type: vless
   server: 172.64.154.211
   port: 8080
@@ -519,9 +415,86 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: US | [OpenRay] 🌐XX-107
+- name: US | [OpenRay] 🌐XX-893
   type: vless
-  server: 104.17.169.13
+  server: 104.16.118.43
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | 🇸🇬SG_3|605KB/s|A004-260618 [15ad002de88f]
+  type: vless
+  server: 104.18.30.133
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | [OpenRay] 🌐XX-1480
+  type: vless
+  server: 104.20.5.134
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | [OpenRay] 🌐XX-949
+  type: vless
+  server: 172.67.68.157
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | ❓Other_20|263KB/s|A004-260618 [ea84a2b93506]
+  type: vless
+  server: 104.20.6.134
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | [OpenRay] 🌐XX-538
+  type: vless
+  server: 104.19.164.155
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: chrome
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: US | 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
+  type: vless
+  server: 104.16.111.202
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: edge
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: US | [OpenRay] 🌐XX-908
+  type: vless
+  server: 104.19.33.25
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
@@ -532,45 +505,61 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: US | 🇺🇸 United States, Atlanta | [BL]
+- name: US | 🇺🇸 美国 (United States) 38
+  server: lists.damnsanket.link
+  port: 48048
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: FDKQkKoUQwkcm4V4ysPLL894ZVevZujsBSw8iTzyRpdngc86FMNbWH18knxqgUJfRCTYMVZSSutTYYKTzjgfxttmLiACttBy
+- name: US | [OpenRay] 🌐XX-1008
   type: vless
-  server: res.plumstatic.com
-  port: 443
-  uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
-  network: ws
-  tls: true
-  servername: res.plumstatic.com
-  ws-opts:
-    path: /ws
-    headers:
-      Host: ''
-- name: US | 🇫🇷 France, Paris | [BL]
-  type: vless
-  server: upload.plumstatic.com
-  port: 443
-  uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
-  network: ws
-  tls: true
-  servername: upload.plumstatic.com
-  client-fingerprint: chrome
-  ws-opts:
-    path: /ws
-    headers:
-      Host: ''
-- name: US | 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  type: vless
-  server: 104.16.10.48
+  server: 104.25.0.1
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
   tls: true
   servername: jp3.yohototo.top
-  client-fingerprint: safari
   ws-opts:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: US | [OpenRay] 🌐XX-46
+- name: 'US | 🏳[www.v2nodes.com] vless- #7'
+  type: vless
+  server: 8.6.112.86
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | [OpenRay] 🌐XX-179
+  type: vless
+  server: 104.17.50.227
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: US | [OpenRay] 🌐XX-184
+  type: vless
+  server: 104.19.48.107
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: chrome
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: US | [OpenRay] 🌐XX-44
   type: vless
   server: 104.21.6.186
   port: 443
@@ -583,20 +572,123 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
+- name: US | [OpenRay] 🌐XX-484
   type: vless
-  server: 172.64.150.205
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  server: 104.16.10.63
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
   tls: true
-  servername: site.check-looks.space
+  servername: jp3.yohototo.top
+  client-fingerprint: chrome
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: CA | 🇺🇸 United States, St Louis (Downtown) | [BL]
+  type: vmess
+  server: 188.114.96.3
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: US | [OpenRay] 🌐XX-520
+  type: vless
+  server: 104.17.210.74
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: chrome
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: US | [OpenRay] 🌐XX-374
+  type: vless
+  server: 104.19.33.237
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: chrome
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: US | [OpenRay] 🌐XX-180
+  type: vless
+  server: 172.67.217.240
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: ios
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: US | [OpenRay] 🌐XX-865
+  type: vless
+  server: 104.21.34.106
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: US | [OpenRay] 🌐XX-405
+  type: vless
+  server: 104.24.31.89
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
   client-fingerprint: edge
   ws-opts:
-    path: /
+    path: /tyxyws
     headers:
-      Host: site.check-looks.space
-- name: US | [OpenRay] 🌐XX-996
+      Host: jp3.yohototo.top
+- name: US | [OpenRay] 🌐XX-69
+  type: vless
+  server: 104.24.0.1
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: US | [OpenRay] 🌐XX-55
+  type: vless
+  server: 104.21.70.21
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: firefox
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: US | 🌐 Anycast-IP | 🇯🇵 🇿🇿 | [BL]
   type: vless
   server: 104.16.10.56
   port: 443
@@ -609,20 +701,84 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 'US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL] #2'
+- name: US | DE德国(mibei77.com 米贝节点分享)
   type: vless
-  server: 172.64.150.13
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  server: 104.18.42.98
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
   tls: true
-  servername: site.check-looks.space
-  client-fingerprint: firefox
+  servername: jp3.yohototo.top
+  client-fingerprint: chrome
   ws-opts:
-    path: /
+    path: /tyxyws
     headers:
-      Host: site.check-looks.space
-- name: US | [OpenRay] 🌐XX-1129
+      Host: jp3.yohototo.top
+- name: US | [OpenRay] 🌐XX-725
+  type: vless
+  server: 104.16.10.234
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: chrome
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: US | [OpenRay] 🌐XX-1313
+  type: vless
+  server: 104.19.12.94
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: US | [OpenRay] 🌐XX-70
+  type: vless
+  server: 104.21.33.59
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: chrome
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: US | [OpenRay] 🌐XX-86
+  type: vless
+  server: 162.159.254.3
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: qq
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: US | [OpenRay] 🌐XX-710
+  type: vless
+  server: 104.16.10.72
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: unsafe
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: US | [OpenRay] 🌐XX-1087
   type: vless
   server: 104.17.0.1
   port: 443
@@ -635,52 +791,80 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: US | [OpenRay] 🌐XX-984
+- name: US | [OpenRay] 🇨🇦CA-9
   type: vless
-  server: 104.16.10.2
+  server: 104.16.10.104
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
   tls: true
   servername: jp3.yohototo.top
+  client-fingerprint: unsafe
   ws-opts:
     path: /tyxyws#telegram--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI
     headers:
       Host: jp3.yohototo.top
-- name: US | 🇲🇲 Myanmar, Nay Pyi Taw | [BL]
-  type: vless
-  server: 172.67.209.246
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-3491f38fc8f6
+- name: US | 🇺🇸 United States, St Louis (Downtown) | [BL]
+  type: vmess
+  server: 104.18.37.116
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
   network: ws
   tls: true
-  servername: rezblheru5ds.8cznx9eeukls.workers.dev
-  client-fingerprint: firefox
+  servername: v2ray1.dozapp.xyz
   ws-opts:
-    path: /stream/PANEL_ZEUS/3491f38fc8f6/loc-0
+    path: /lMnsZUN4/
     headers:
-      Host: rezblheru5ds.8cznx9eeukls.workers.dev
-- name: 'US | 🇲🇲 Myanmar, Nay Pyi Taw | [BL] #2'
+      Host: v2ray1.dozapp.xyz
+- name: US | [OpenRay] 🌐XX-265
   type: vless
-  server: rezblheru5ds.8cznx9eeukls.workers.dev
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-3491f38fc8f6
-  network: ws
-  tls: true
-  servername: rezblheru5ds.8cznx9eeukls.workers.dev
-  ws-opts:
-    path: /stream/PANEL_ZEUS/3491f38fc8f6/loc-0fp=unsafe
-    headers:
-      Host: rezblheru5ds.8cznx9eeukls.workers.dev
-- name: US | [OpenRay] 🌐XX-191
-  type: vless
-  server: 104.19.48.107
+  server: 104.17.50.53
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
   tls: true
   servername: jp3.yohototo.top
-  client-fingerprint: chrome
+  client-fingerprint: safari
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: US | [OpenRay] 🌐XX-197
+  type: vless
+  server: 104.16.10.185
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: CA | [OpenRay] 🌐XX-674
+  type: vmess
+  server: 188.114.97.3
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: CA | [OpenRay] 🌐XX-194
+  type: vless
+  server: 188.114.97.6
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
   ws-opts:
     path: /tyxyws
     headers:
@@ -700,199 +884,6 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: CA | 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
-  type: vless
-  server: 162.159.152.118
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  network: ws
-  tls: true
-  servername: site.check-looks.space
-  client-fingerprint: ios
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: US | [OpenRay] 🇨🇦CA-9
-  type: vless
-  server: 104.16.10.104
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: unsafe
-  ws-opts:
-    path: /tyxyws#telegram--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI
-    headers:
-      Host: jp3.yohototo.top
-- name: US | [OpenRay] 🌐XX-695
-  type: vless
-  server: 188.114.99.137
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: US | [OpenRay] 🌐XX-105
-  type: vmess
-  server: 104.18.0.181
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: 'US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL] #3'
-  type: vless
-  server: 104.24.9.103
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  network: ws
-  tls: true
-  servername: site.check-looks.space
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: US | [OpenRay] 🌐XX-187
-  type: vless
-  server: 172.67.217.240
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: ios
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: US | 🇫🇷 France, Gravelines | [BL]
-  type: vless
-  server: kfz.enzonic.dev
-  port: 443
-  uuid: 326145ce-3a76-410d-9c40-6b1e0efcc3e8
-  network: ws
-  tls: true
-  servername: kfz.enzonic.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-- name: 'US | 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #2'
-  type: vless
-  server: 104.16.10.185
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: ios
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: US | [OpenRay] 🌐XX-71
-  type: vless
-  server: 104.21.33.59
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: chrome
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: US | [OpenRay] 🌐XX-746
-  type: vless
-  server: 104.16.10.72
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: unsafe
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: US | [OpenRay] 🌐XX-883
-  type: vless
-  server: 104.18.0.1
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: chrome
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: US | [OpenRay] 🌐XX-552
-  type: vless
-  server: 104.17.210.74
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: chrome
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: US | [OpenRay] 🌐XX-668
-  type: vless
-  server: 104.16.10.84
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: chrome
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: US | [OpenRay] 🌐XX-276
-  type: vless
-  server: 104.17.50.53
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: safari
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: US | [OpenRay] 🌐XX-1032
-  type: vless
-  server: 104.21.70.228
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: firefox
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
 - client-fingerprint: random
   name: NL | vless-2128912153
   network: tcp
@@ -906,43 +897,38 @@ proxies:
   type: vless
   udp: true
   uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-- name: US | ❓Other_20|67KB/s|M003-260806 [4ec70eaf2873]
-  alpn:
-  - http/1.1
-  alterId: '0'
-  cipher: auto
-  network: ws
-  port: 443
-  server: 104.16.0.1
-  skip-cert-verify: false
-  sub_tag: M003-260806
-  tls: true
-  type: vmess
+- cipher: 2022-blake3-aes-128-gcm
+  name: US | shadowsocks-2087325405
+  password: 1/XJ4FuKp5cmPrP+LDvGUQ==:eTX0Gm4urgfkyrATLduUHg==
+  port: 44326
+  server: 68.164.50.198
+  type: ss
   udp: true
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    max-early-data: 2048
-    path: /ws
-  xudp: true
-  packet-encoding: xudp
-  servername: vmess.lbw666.dpdns.org
-- name: US | [OpenRay] 🌐XX-514
+- name: US | [OpenRay] 🌐XX-252
   type: vless
-  server: 104.16.10.63
+  server: 104.18.37.127
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
   tls: true
   servername: jp3.yohototo.top
-  client-fingerprint: chrome
   ws-opts:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: US | [OpenRay] 🌐XX-79
+- name: US | 🇺🇸 United States, Atlanta | [BL]
+  type: vless
+  server: res.plumstatic.com
+  port: 443
+  uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
+  network: ws
+  tls: true
+  servername: res.plumstatic.com
+  ws-opts:
+    path: /ws
+    headers:
+      Host: ''
+- name: US | [OpenRay] 🌐XX-76
   type: vless
   server: 104.16.10.22
   port: 443
@@ -955,9 +941,51 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 'US | 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #3'
+- name: 'US | 🇺🇸 United States, St Louis (Downtown) | [BL] #2'
+  type: vmess
+  server: 172.64.147.239
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 'US | 🇺🇸 United States, St Louis (Downtown) | [BL] #3'
+  type: vmess
+  server: 104.16.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 'US | 🇺🇸 United States, St Louis (Downtown) | [BL] #4'
+  type: vmess
+  server: 104.19.250.20
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: US | [OpenRay] 🌐XX-591
   type: vless
-  server: 104.16.111.202
+  server: 104.19.9.47
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
@@ -967,9 +995,100 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 'US | 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #4'
+- name: US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
   type: vless
-  server: 104.18.37.127
+  server: 104.26.14.111
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  network: ws
+  tls: true
+  servername: site.check-looks.space
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: US | US 🇺🇸 | @Raydikalx | E8D081
+  type: vmess
+  server: 172.66.203.67
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: US | [OpenRay] 🌐XX-315
+  type: vless
+  server: 104.16.111.102
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: ios
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 'US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL] #2'
+  type: vless
+  server: 104.17.145.43
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  network: ws
+  tls: true
+  servername: site.check-looks.space
+  client-fingerprint: firefox
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: US | [OpenRay] 🌐XX-993
+  type: vless
+  server: 104.21.70.228
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: firefox
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: US | [OpenRay] 🌐XX-281
+  type: vless
+  server: 104.27.0.1
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: firefox
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 'US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL] #3'
+  type: vless
+  server: 172.64.150.13
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  network: ws
+  tls: true
+  servername: site.check-looks.space
+  client-fingerprint: firefox
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: US | [OpenRay] 🌐XX-663
+  type: vless
+  server: 188.114.99.137
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
@@ -979,253 +1098,447 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: US | [OpenRay] 🌐XX-88
+- name: 'US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL] #4'
   type: vless
-  server: 162.159.254.3
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  server: 104.17.3.81
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   network: ws
   tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: qq
+  servername: site.check-looks.space
+  client-fingerprint: chrome
   ws-opts:
-    path: /tyxyws
+    path: /
     headers:
-      Host: jp3.yohototo.top
-- name: US | [OpenRay] 🌐XX-427
+      Host: site.check-looks.space
+- name: 'US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL] #5'
   type: vless
-  server: 104.24.31.89
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  server: 104.17.145.145
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   network: ws
   tls: true
-  servername: jp3.yohototo.top
+  servername: site.check-looks.space
+  client-fingerprint: firefox
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 'US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL] #6'
+  type: vless
+  server: 172.64.150.205
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  network: ws
+  tls: true
+  servername: site.check-looks.space
   client-fingerprint: edge
   ws-opts:
-    path: /tyxyws
+    path: /
     headers:
-      Host: jp3.yohototo.top
-- name: 'US | 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #5'
+      Host: site.check-looks.space
+- name: 'US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL] #7'
   type: vless
-  server: 104.19.33.25
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  server: 188.114.99.137
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   network: ws
   tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: android
-  ws-opts:
-    path: tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 'US | 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #6'
-  type: vless
-  server: 104.19.12.94
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
+  servername: site.check-looks.space
   client-fingerprint: chrome
   ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 'US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL] #8'
+  type: vless
+  server: 172.67.74.177
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  network: ws
+  tls: true
+  servername: site.check-looks.space
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: CA | 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
+  type: vless
+  server: 162.159.152.118
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  network: ws
+  tls: true
+  servername: site.check-looks.space
+  client-fingerprint: ios
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 'US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL] #9'
+  type: vless
+  server: 104.24.9.103
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  network: ws
+  tls: true
+  servername: site.check-looks.space
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: US | [OpenRay] 🌐XX-88
+  type: vless
+  server: 104.16.10.135
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  ws-opts:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- cipher: 2022-blake3-aes-128-gcm
-  name: US | shadowsocks-2087325405
-  password: 1/XJ4FuKp5cmPrP+LDvGUQ==:eTX0Gm4urgfkyrATLduUHg==
-  port: 44326
-  server: 68.164.50.198
-  type: ss
+- name: US | [OpenRay] 🇨🇦CA-13
+  type: vless
+  server: 104.16.111.195
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: unsafe
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 'US | 🇺🇸 United States, St Louis (Downtown) | [BL] #5'
+  type: vmess
+  server: chatgpt.com
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: US | 🇺🇸 United States 033
+  type: vmess
+  server: 172.245.106.236
+  port: 52080
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  alterId: 0
+  cipher: auto
   udp: true
-- name: US | [OpenRay] 🌐XX-70
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /x
+- name: US | [OpenRay] 🌐XX-580
+  type: vmess
+  server: 104.18.37.116
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  network: ws
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: US | [OpenRay] 🌐XX-549
+  type: vmess
+  server: 104.21.7.133
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  network: ws
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: US | [OpenRay] 🌐XX-923
   type: vless
-  server: 104.24.0.1
+  server: 104.21.63.142
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: US | 美国(yudou99.com 玉豆分享)
+  type: vmess
+  server: 104.21.0.1
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  network: ws
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: CA | [OpenRay] 🌐XX-493
+  type: vless
+  server: 188.114.98.0
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
   tls: true
   servername: jp3.yohototo.top
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- type: vless
-  name: US | [2198ms] US美国(mibei77.com 米贝节点分享) (29)
-  server: 172.67.156.147
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  servername: jp3.yohototo.top
-  sni: jp3.yohototo.top
-  skip-cert-verify: false
   client-fingerprint: chrome
-  network: ws
   ws-opts:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 'US | 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #7'
-  type: vless
-  server: 104.21.70.21
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: US | [OpenRay] 🌐XX-1535
+  type: vmess
+  server: 104.17.0.1
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  network: ws
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: US | [OpenRay] 🌐XX-258
+  type: vmess
+  server: 172.67.187.145
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  network: ws
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 'CA | 🇺🇸 United States, St Louis (Downtown) | [BL] #2'
+  type: vmess
+  server: 162.159.140.245
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
   network: ws
   tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: qq
+  servername: v2ray1.dozapp.xyz
   ws-opts:
-    path: /tyxyws
+    path: /lMnsZUN4/
     headers:
-      Host: jp3.yohototo.top
-- name: 'US | 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #8'
+      Host: v2ray1.dozapp.xyz
+- name: US | [OpenRay] 🌐XX-1093
   type: vless
-  server: 104.17.50.227
+  server: 172.64.150.43
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: US | 🇺🇸 United States, Chicago | 🌐 | [BL]
+  type: vmess
+  server: 172.67.156.116
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
   network: ws
   tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: safari
+  servername: vmess.lbw666.dpdns.org
   ws-opts:
-    path: /tyxyws
+    path: /ws
     headers:
-      Host: jp3.yohototo.top
-- name: US | DE德国(mibei77.com 米贝节点分享)
-  type: vless
-  server: 104.18.42.98
+      Host: vmess.lbw666.dpdns.org
+- name: US | [OpenRay] 🌐XX-653
+  type: vmess
+  server: 104.17.0.1
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
   network: ws
   tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: chrome
+  servername: vmess.lbw666.dpdns.org
   ws-opts:
-    path: /tyxyws
+    path: /ws?ed=2048
     headers:
-      Host: jp3.yohototo.top
-- name: 'US | 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #9'
-  type: vless
-  server: 104.16.0.1
+      Host: vmess.lbw666.dpdns.org
+- name: CA | 🇺🇸 United States, Chicago | [BL]
+  type: vmess
+  server: 188.114.96.3
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
   network: ws
   tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: safari
+  servername: vmess.lbw666.dpdns.org
   ws-opts:
-    path: '%2Ftyxyws'
+    path: /ws
     headers:
-      Host: jp3.yohototo.top
-- name: 'US | 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #10'
-  type: vless
-  server: 104.16.10.234
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+      Host: vmess.lbw666.dpdns.org
+- name: US | [OpenRay] 🌐XX-102
+  type: vmess
+  server: 104.18.0.181
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
   network: ws
   tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: qq
+  servername: v2ray1.dozapp.xyz
   ws-opts:
-    path: /tyxyws
+    path: /lMnsZUN4/
     headers:
-      Host: jp3.yohototo.top
+      Host: v2ray1.dozapp.xyz
+- name: 'US | 🇺🇸 United States, St Louis (Downtown) | [BL] #6'
+  type: vmess
+  server: 104.18.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
 proxy-groups:
 - name: 1C 干净机房
   type: select
   proxies:
-  - US | 🌐 Anycast-IP | 🇬🇧 🇷🇺 | [BL]
-  - US | 🌐 Anycast-IP | 🇨🇦 🇬🇧 🇷🇺 | [BL]
-  - US | [264ms] 🇫🇮FI_3|219KB/s|M003-260806 [85db9baa6852
-  - CA | 🇫🇷FR_4|255KB/s|M003-260806 [f901c6aec70c]
-  - 'US | 🌐 Anycast-IP | 🇨🇦 🇬🇧 🇷🇺 | [BL] #2'
-  - 'US | 🌐 Anycast-IP | 🇨🇦 🇬🇧 🇷🇺 | [BL] #3'
-  - US | 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇬🇧 🇷🇺 | [BL]
-  - US | [OpenRay] 🌐XX-688
-  - US | shadowsocks-2138908872
-  - US | [216ms] US美国(mibei77.com 米贝节点分享) (35)
+  - US | [269ms] 🇺🇸_美国 (5)
   - US | 🇺🇸 美国 (United States) 03
   - US | 🇺🇸 美国 (United States) 07 R40
-  - US | 🇺🇸 美国 (United States) 40
   - US | 🇺🇸 美国 (United States) 19
-  - US | 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇺🇸 | [BL]
-  - US | 🇺🇸 美国 (United States) 37
+  - US | 🇺🇸 美国 (United States) 40
+  - US | 🇺🇸 美国 (United States) 24
   - TR | vless-2100779985
   - TR | vless-2095129284
-  - US | 🇺🇸 美国 (United States) 24
   - US | 🇺🇸 美国 (United States) 25
-  - US | 🇺🇸_US_美国_IPV4 (3)
+  - US | 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
   - US | @DeltaKroneckerGithub_3021_IPV4
-  - US | 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
-  - US | [OpenRay] 🌐XX-116
-  - US | 🇺🇸 United States | 🌐 | [BL]
-  - US | 🇺🇸 美国 (United States) 38
+  - US | 🇺🇸 美国 (United States) 37
   - US | 🇺🇸 美国 (United States) 39
-  - 'US | 🇺🇸 United States | 🌐 | [BL] #2'
-  - US | [OpenRay] 🇨🇦CA-13
-  - US | [OpenRay] 🌐XX-572
-  - US | 🇸🇬SG_3|605KB/s|A004-260618 [15ad002de88f]
-  - US | [OpenRay] 🌐XX-493
-  - US | [OpenRay] 🇺🇸US-262
-  - US | [OpenRay] 🌐XX-875
-  - US | [OpenRay] 🌐XX-51
-  - US | 🇱🇰[www.v2nodes.com] vless-LK-6...
-  - US | [OpenRay] 🌐XX-586
-  - US | [OpenRay] 🌐XX-931
-  - US | [OpenRay] 🌐XX-175
-  - 'US | 🏳[www.v2nodes.com] vless- #7'
-  - US | [OpenRay] 🌐XX-987
-  - US | ❓Other_20|263KB/s|A004-260618 [ea84a2b93506]
-  - US | 🇸🇬SG_4|185KB/s|A004-260618 [d205b61fe5de]
-  - 'US | 🏳[www.v2nodes.com] vless- #8'
-  - US | [OpenRay] 🌐XX-235
-  - US | [OpenRay] 🌐XX-107
-  - US | 🇺🇸 United States, Atlanta | [BL]
+  - US | [OpenRay] 🌐XX-108
   - US | 🇫🇷 France, Paris | [BL]
+  - HK | vless-2138271908
+  - US | [OpenRay] 🌐XX-104
+  - US | [OpenRay] 🌐XX-633
+  - US | [OpenRay] 🌐XX-947
+  - US | [OpenRay] 🌐XX-148
+  - US | [OpenRay] 🌐XX-89
+  - US | 🇺🇸_US_美国_IPV4 (3)
+  - US | [OpenRay] 🌐XX-843
+  - US | [OpenRay] 🌐XX-49
+  - US | [OpenRay] 🌐XX-462
+  - US | 🇸🇬SG_4|185KB/s|A004-260618 [d205b61fe5de]
+  - US | [OpenRay] 🌐XX-836
+  - US | [OpenRay] 🌐XX-1326
+  - US | 🇱🇰[www.v2nodes.com] vless-LK-6...
+  - US | [OpenRay] 🇺🇸US-266
+  - US | [OpenRay] 🌐XX-168
+  - US | [OpenRay] 🌐XX-1459
+  - US | [OpenRay] 🌐XX-553
+  - 'US | 🏳[www.v2nodes.com] vless- #8'
+  - US | [OpenRay] 🌐XX-228
+  - US | [OpenRay] 🌐XX-893
+  - US | 🇸🇬SG_3|605KB/s|A004-260618 [15ad002de88f]
+  - US | [OpenRay] 🌐XX-1480
+  - US | [OpenRay] 🌐XX-949
+  - US | ❓Other_20|263KB/s|A004-260618 [ea84a2b93506]
+  - US | [OpenRay] 🌐XX-538
   - US | 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  - US | [OpenRay] 🌐XX-46
-  - US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
-  - US | [OpenRay] 🌐XX-996
-  - 'US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL] #2'
-  - US | [OpenRay] 🌐XX-1129
-  - US | [OpenRay] 🌐XX-984
-  - US | 🇲🇲 Myanmar, Nay Pyi Taw | [BL]
-  - 'US | 🇲🇲 Myanmar, Nay Pyi Taw | [BL] #2'
-  - US | [OpenRay] 🌐XX-191
-  - US | [3221ms] US美国(mibei77.com 米贝节点分享) (26)
-  - CA | 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
-  - US | [OpenRay] 🇨🇦CA-9
-  - US | [OpenRay] 🌐XX-695
-  - US | [OpenRay] 🌐XX-105
-  - 'US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL] #3'
-  - US | [OpenRay] 🌐XX-187
-  - US | 🇫🇷 France, Gravelines | [BL]
-  - 'US | 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #2'
-  - US | [OpenRay] 🌐XX-71
-  - US | [OpenRay] 🌐XX-746
-  - US | [OpenRay] 🌐XX-883
-  - US | [OpenRay] 🌐XX-552
-  - US | [OpenRay] 🌐XX-668
-  - US | [OpenRay] 🌐XX-276
-  - US | [OpenRay] 🌐XX-1032
-  - NL | vless-2128912153
-  - US | ❓Other_20|67KB/s|M003-260806 [4ec70eaf2873]
-  - US | [OpenRay] 🌐XX-514
-  - US | [OpenRay] 🌐XX-79
-  - 'US | 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #3'
-  - 'US | 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #4'
-  - US | [OpenRay] 🌐XX-88
-  - US | [OpenRay] 🌐XX-427
-  - 'US | 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #5'
-  - 'US | 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #6'
-  - US | shadowsocks-2087325405
-  - US | [OpenRay] 🌐XX-70
-  - US | [2198ms] US美国(mibei77.com 米贝节点分享) (29)
-  - 'US | 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #7'
-  - 'US | 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #8'
+  - US | [OpenRay] 🌐XX-908
+  - US | 🇺🇸 美国 (United States) 38
+  - US | [OpenRay] 🌐XX-1008
+  - 'US | 🏳[www.v2nodes.com] vless- #7'
+  - US | [OpenRay] 🌐XX-179
+  - US | [OpenRay] 🌐XX-184
+  - US | [OpenRay] 🌐XX-44
+  - US | [OpenRay] 🌐XX-484
+  - CA | 🇺🇸 United States, St Louis (Downtown) | [BL]
+  - US | [OpenRay] 🌐XX-520
+  - US | [OpenRay] 🌐XX-374
+  - US | [OpenRay] 🌐XX-180
+  - US | [OpenRay] 🌐XX-865
+  - US | [OpenRay] 🌐XX-405
+  - US | [OpenRay] 🌐XX-69
+  - US | [OpenRay] 🌐XX-55
+  - US | 🌐 Anycast-IP | 🇯🇵 🇿🇿 | [BL]
   - US | DE德国(mibei77.com 米贝节点分享)
-  - 'US | 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #9'
-  - 'US | 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #10'
+  - US | [OpenRay] 🌐XX-725
+  - US | [OpenRay] 🌐XX-1313
+  - US | [OpenRay] 🌐XX-70
+  - US | [OpenRay] 🌐XX-86
+  - US | [OpenRay] 🌐XX-710
+  - US | [OpenRay] 🌐XX-1087
+  - US | [OpenRay] 🇨🇦CA-9
+  - US | 🇺🇸 United States, St Louis (Downtown) | [BL]
+  - US | [OpenRay] 🌐XX-265
+  - US | [OpenRay] 🌐XX-197
+  - CA | [OpenRay] 🌐XX-674
+  - CA | [OpenRay] 🌐XX-194
+  - US | [3221ms] US美国(mibei77.com 米贝节点分享) (26)
+  - NL | vless-2128912153
+  - US | shadowsocks-2087325405
+  - US | [OpenRay] 🌐XX-252
+  - US | 🇺🇸 United States, Atlanta | [BL]
+  - US | [OpenRay] 🌐XX-76
+  - 'US | 🇺🇸 United States, St Louis (Downtown) | [BL] #2'
+  - 'US | 🇺🇸 United States, St Louis (Downtown) | [BL] #3'
+  - 'US | 🇺🇸 United States, St Louis (Downtown) | [BL] #4'
+  - US | [OpenRay] 🌐XX-591
+  - US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
+  - US | US 🇺🇸 | @Raydikalx | E8D081
+  - US | [OpenRay] 🌐XX-315
+  - 'US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL] #2'
+  - US | [OpenRay] 🌐XX-993
+  - US | [OpenRay] 🌐XX-281
+  - 'US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL] #3'
+  - US | [OpenRay] 🌐XX-663
+  - 'US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL] #4'
+  - 'US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL] #5'
+  - 'US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL] #6'
+  - 'US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL] #7'
+  - 'US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL] #8'
+  - CA | 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
+  - 'US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL] #9'
+  - US | [OpenRay] 🌐XX-88
+  - US | [OpenRay] 🇨🇦CA-13
+  - 'US | 🇺🇸 United States, St Louis (Downtown) | [BL] #5'
+  - US | 🇺🇸 United States 033
+  - US | [OpenRay] 🌐XX-580
+  - US | [OpenRay] 🌐XX-549
+  - US | [OpenRay] 🌐XX-923
+  - US | 美国(yudou99.com 玉豆分享)
+  - CA | [OpenRay] 🌐XX-493
+  - US | [OpenRay] 🌐XX-1535
+  - US | [OpenRay] 🌐XX-258
+  - 'CA | 🇺🇸 United States, St Louis (Downtown) | [BL] #2'
+  - US | [OpenRay] 🌐XX-1093
+  - US | 🇺🇸 United States, Chicago | 🌐 | [BL]
+  - US | [OpenRay] 🌐XX-653
+  - CA | 🇺🇸 United States, Chicago | [BL]
+  - US | [OpenRay] 🌐XX-102
+  - 'US | 🇺🇸 United States, St Louis (Downtown) | [BL] #6'
 rules:
 - MATCH,1C 干净机房
