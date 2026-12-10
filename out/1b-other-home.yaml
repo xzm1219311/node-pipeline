@@ -27,25 +27,26 @@ proxies:
   type: vless
   udp: true
   uuid: db8494dd-389e-4bda-985a-14f79ccabe79
-- client-fingerprint: firefox
-  name: RU | vless-2136270624
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: HK | vless-2137621338
   network: tcp
-  port: 7443
+  port: 443
   reality-opts:
-    public-key: 547blw-mW8th_C4P82at5AplRE_jHryZ3dINqRj4wjY
-    short-id: 821a1a4f
-  server: 89.221.203.195
-  servername: www.telekom.de
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: c6b71ca78e0b8edf
+  server: 191.223.39.194
+  servername: www.17173.com
   tls: true
   type: vless
   udp: true
-  uuid: c45deb3c-18a7-4fbd-849c-525503c0e2a0
+  uuid: 9b8257a5-78d3-47af-9aeb-e7c187fead82
 proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
   proxies:
   - TR | vless-2129519021
   - RU | vless-2129707231
-  - RU | vless-2136270624
+  - HK | vless-2137621338
 rules:
 - MATCH,1B 其他国家家宽+原生
