@@ -15,8 +15,8 @@ proxies:
   uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
 - client-fingerprint: safari
   flow: xtls-rprx-vision
-  name: US | vless-2116347077
-  network: raw
+  name: US | vless-2115983736
+  network: tcp
   port: 443
   reality-opts:
     public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
@@ -58,7 +58,7 @@ proxy-groups:
   type: select
   proxies:
   - US | vless-2115983729
-  - US | vless-2116347077
+  - US | vless-2115983736
   - US | 🇺🇸 美国 (United States) 13
   - US | 🇺🇸 美国 (United States) 20
 rules:

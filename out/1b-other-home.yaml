@@ -1,67 +1,8 @@
-proxies:
-- client-fingerprint: edge
-  flow: xtls-rprx-vision
-  name: RU | vless-2136763887
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: SiwxBWpYrdcS70DDnr0yBrTgpJY-MiqKiOs3_yjK1Cc
-    short-id: 5b555442d5975d6b
-  server: 157.22.241.229
-  servername: ru1.japancase.site
-  tls: true
-  type: vless
-  udp: true
-  uuid: db80088c-32a1-4cb8-a907-0f3cb7844152
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: HK | vless-2142947585
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: c6b71ca78e0b8edf
-  server: 191.223.39.246
-  servername: www.17173.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 16e7bbe3-1299-4ddb-a4d8-cb3c027e09c6
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: RU | vless-2142728426
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-  server: api.ashfieldatlas.top
-  servername: api.ashfieldatlas.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4b689f54-8737-40f7-b0b2-f983770e0203
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: RU | vless-2142798509
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-  server: 45.128.131.3
-  servername: api.ashfieldatlas.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4b689f54-8737-40f7-b0b2-f983770e0203
+proxies: []
 proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
   proxies:
-  - RU | vless-2136763887
-  - HK | vless-2142947585
-  - RU | vless-2142728426
-  - RU | vless-2142798509
+  - DIRECT
 rules:
 - MATCH,1B 其他国家家宽+原生
