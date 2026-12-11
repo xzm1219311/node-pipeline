@@ -1,24 +1,24 @@
 {
- "updated_utc": "2026-12-11T14:44:57Z",
- "updated_cst": "2026-12-11 22:44 CST",
+ "updated_utc": "2026-12-11T20:44:58Z",
+ "updated_cst": "2026-12-12 04:44 CST",
  "mode": "verify",
  "chain_enabled": true,
  "verify_ran": true,
  "funnel": {
-  "raw": 10430,
+  "raw": 9981,
   "deduped": 4000,
-  "tcp_alive": 3333,
-  "verified_alive": 178,
-  "published_total": 218
+  "tcp_alive": 3310,
+  "verified_alive": 243,
+  "published_total": 296
  },
  "counts": {
   "1a-us-home": 4,
-  "1b-other-home": 0,
-  "1c-dc": 90,
-  "1d-general": 84,
-  "2-fast": 36,
+  "1b-other-home": 2,
+  "1c-dc": 120,
+  "1d-general": 117,
+  "2-fast": 47,
   "3a-us-home-chain": 4,
-  "3b-other-home-chain": 0
+  "3b-other-home-chain": 2
  },
  "txt_skipped_no_uri": 0,
  "sources": [
@@ -30,7 +30,7 @@
   {
    "name": "OgdenThomas-us-resi",
    "ok": true,
-   "parsed": 29
+   "parsed": 19
   },
   {
    "name": "oversizexl-FreeSubsCheck",
@@ -60,7 +60,7 @@
   {
    "name": "node-sub-zixf",
    "ok": true,
-   "parsed": 679
+   "parsed": 558
   },
   {
    "name": "Barabama-clash",
@@ -70,22 +70,22 @@
   {
    "name": "Barabama-merged",
    "ok": true,
-   "parsed": 1265
+   "parsed": 1038
   },
   {
    "name": "igareck-vless-black",
    "ok": true,
-   "parsed": 248
+   "parsed": 204
   },
   {
    "name": "igareck-ss-black",
    "ok": true,
-   "parsed": 95
+   "parsed": 73
   },
   {
    "name": "goida-mirror-1",
    "ok": true,
-   "parsed": 5282
+   "parsed": 5257
   },
   {
    "name": "goida-mirror-7",
@@ -93,7 +93,7 @@
    "parsed": 640
   }
  ],
- "runtime_sec": 178,
+ "runtime_sec": 179,
  "notes": [
   "流水线运行在海外主机（Enzonic 免费服务器，美国节点）上：存活与延迟均为海外视角实测。",
   "国内直连可达性无法从海外实测，未做验证，请勿把本订阅当作已验证国内直连。",

@@ -1,8 +1,38 @@
-proxies: []
+proxies:
+- name: IL | 🇺🇸 美国 (United States) 18
+  server: a67a39g.us12.safetunn.shop
+  port: 443
+  udp: true
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  tls: true
+  reality-opts:
+    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
+    short-id: 28b99a1914c6d218
+  servername: a67a39g.us12.safetunn.shop
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 27275890f08a
+- client-fingerprint: chrome
+  name: RU | [3736ms] C🟠🇳🇱hos[🤖💬🔮🎵]_dokng.com_dcaa1fbb
+  network: ws
+  port: 443
+  server: 95.129.236.149
+  servername: d.nehtar.ru
+  tls: true
+  type: vless
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  ws-opts:
+    headers:
+      Host: d.nehtar.ru
+    path: /gateway/v1/ws/ed538a1fa54bd54fb14352a847675357
+  x-toolall-mihomo: true
 proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
   proxies:
-  - DIRECT
+  - IL | 🇺🇸 美国 (United States) 18
+  - RU | [3736ms] C🟠🇳🇱hos[🤖💬🔮🎵]_dokng.com_dcaa1fbb
 rules:
 - MATCH,1B 其他国家家宽+原生
