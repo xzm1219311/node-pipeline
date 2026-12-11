@@ -1,22 +1,8 @@
 proxies:
-- client-fingerprint: safari
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: US | vless-2115983729
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
-    short-id: 93923204863bd5bd
-  server: 154.40.137.87
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: US | vless-2115983736
-  network: tcp
+  name: US | vless-2120327120
+  network: raw
   port: 443
   reality-opts:
     public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
@@ -27,6 +13,20 @@ proxies:
   type: vless
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: US | vless-2128645810
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
+    short-id: 93923204863bd5bd
+  server: 154.40.137.87
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
 - name: US | 🇺🇸 美国 (United States) 13
   server: 154.9.249.77
   port: 20244
@@ -57,8 +57,8 @@ proxy-groups:
 - name: 1A 美国家宽+原生
   type: select
   proxies:
-  - US | vless-2115983729
-  - US | vless-2115983736
+  - US | vless-2120327120
+  - US | vless-2128645810
   - US | 🇺🇸 美国 (United States) 13
   - US | 🇺🇸 美国 (United States) 20
 rules:

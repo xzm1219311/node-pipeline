@@ -1,45 +1,22 @@
 proxies:
-- name: US | 🇫🇮FI_3|219KB/s|M003-260806 [85db9baa6852]
-  network: ws
-  port: 80
-  server: www.hcaptcha.com
-  sub_tag: M003-260806
+- name: US | [OpenRay] 🇺🇸US-791
   type: vless
-  udp: true
-  uuid: d2a90ced-5cca-485a-8d25-f3ae38049151
-  ws-opts:
-    headers:
-      Host: worker3.xoxid22463.workers.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; WAS-LX3 Build/HUAWEIWAS-LX3)
-        AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /PRqCczzbfWhvkKK6
-  xudp: true
-  packet-encoding: xudp
-- name: US | 🇺🇸 美国 (United States) 20
-  server: 38.76.150.25
+  server: 216.219.92.177
   port: 443
-  udp: true
-  type: vless
-  uuid: 8d87ed9f-5bca-4414-ad98-34ed9ffc7c21
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts: &id004
-    public-key: R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA
-    short-id: b55cf7eaff554a3d
-  servername: gateway.icloud.com
-  client-fingerprint: random
-- name: US | 🇺🇸 美国 (United States) 06
-  server: xinxuanx.duckdns.org
-  port: 58
-  udp: true
-  type: vless
-  uuid: 9045d71f-4157-4cbd-a129-f7992926f4b6
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: US | vless-2115983736
+  uuid: 621328f0-84f2-4500-9f63-6c80547476ba
   network: tcp
+  tls: true
+  servername: b005aet.us14.hopnode.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: pwJIjeAFZfGbwK8y0swcB3i9Zr8q01Rkx_6kX_-YLQU
+    short-id: b362b8261b8be88f
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: US | vless-2120327120
+  network: raw
   port: 443
-  reality-opts: &id002
+  reality-opts: &id001
     public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
     short-id: 472c65f5eb2cec18
   server: 38.125.120.177
@@ -48,25 +25,12 @@ proxies:
   type: vless
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-- name: US | 🇺🇸 美国 (United States) 15
-  server: 192.255.149.219
-  port: 443
-  udp: true
-  type: vless
-  uuid: 9346a2f7-193d-4a9f-a64a-2386f530068e
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk
-    short-id: 96c3071ad2ae0e73
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: US | vless-2115983729
-  network: tcp
+  name: US | vless-2128645810
+  network: raw
   port: 443
-  reality-opts: &id001
+  reality-opts: &id002
     public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
     short-id: 93923204863bd5bd
   server: 154.40.137.87
@@ -88,6 +52,38 @@ proxies:
     path: /b085d8e6
     headers:
       Host: 154.9.249.77
+- name: US | 🇺🇸 美国 (United States) 06
+  server: xinxuanx.duckdns.org
+  port: 58
+  udp: true
+  type: vless
+  uuid: 9045d71f-4157-4cbd-a129-f7992926f4b6
+- name: US | 🇺🇸 美国 (United States) 20
+  server: 38.76.150.25
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8d87ed9f-5bca-4414-ad98-34ed9ffc7c21
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts: &id004
+    public-key: R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA
+    short-id: b55cf7eaff554a3d
+  servername: gateway.icloud.com
+  client-fingerprint: random
+- name: US | 🇺🇸 美国 (United States) 15
+  server: 192.255.149.219
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9346a2f7-193d-4a9f-a64a-2386f530068e
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk
+    short-id: 96c3071ad2ae0e73
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 - name: US | 🇺🇸 美国 (United States) 09
   server: 142.111.17.243
   port: 443
@@ -100,31 +96,31 @@ proxies:
     short-id: 85338d3f6157600a
   servername: www.microsoft.com
   client-fingerprint: chrome
-- client-fingerprint: safari
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 'US | vless-2115983729 #2'
-  network: tcp
+  name: 'US | vless-2120327120 #2'
+  network: raw
   port: 443
   reality-opts: *id001
-  server: 154.40.137.87
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
-  dialer-proxy: FRONT
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: 'US | vless-2115983736 #2'
-  network: tcp
-  port: 443
-  reality-opts: *id002
   server: 38.125.120.177
   servername: www.apple.com
   tls: true
   type: vless
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
+  dialer-proxy: FRONT
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 'US | vless-2128645810 #2'
+  network: raw
+  port: 443
+  reality-opts: *id002
+  server: 154.40.137.87
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
   dialer-proxy: FRONT
 - name: 'US | 🇺🇸 美国 (United States) 13 #2'
   server: 154.9.249.77
@@ -155,19 +151,19 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - US | 🇫🇮FI_3|219KB/s|M003-260806 [85db9baa6852]
-  - US | 🇺🇸 美国 (United States) 20
-  - US | 🇺🇸 美国 (United States) 06
-  - US | vless-2115983736
-  - US | 🇺🇸 美国 (United States) 15
-  - US | vless-2115983729
+  - US | [OpenRay] 🇺🇸US-791
+  - US | vless-2120327120
+  - US | vless-2128645810
   - US | 🇺🇸 美国 (United States) 13
+  - US | 🇺🇸 美国 (United States) 06
+  - US | 🇺🇸 美国 (United States) 20
+  - US | 🇺🇸 美国 (United States) 15
   - US | 🇺🇸 美国 (United States) 09
 - name: 3A 美国家宽硬骨头(链式)
   type: select
   proxies:
-  - 'US | vless-2115983729 #2'
-  - 'US | vless-2115983736 #2'
+  - 'US | vless-2120327120 #2'
+  - 'US | vless-2128645810 #2'
   - 'US | 🇺🇸 美国 (United States) 13 #2'
   - 'US | 🇺🇸 美国 (United States) 20 #2'
 rules:
