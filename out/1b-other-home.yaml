@@ -1,8 +1,21 @@
-proxies: []
+proxies:
+- client-fingerprint: firefox
+  name: RU | vless-2136270624
+  network: tcp
+  port: 7443
+  reality-opts:
+    public-key: 547blw-mW8th_C4P82at5AplRE_jHryZ3dINqRj4wjY
+    short-id: 821a1a4f
+  server: 89.221.203.195
+  servername: www.telekom.de
+  tls: true
+  type: vless
+  udp: true
+  uuid: c45deb3c-18a7-4fbd-849c-525503c0e2a0
 proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
   proxies:
-  - DIRECT
+  - RU | vless-2136270624
 rules:
 - MATCH,1B 其他国家家宽+原生

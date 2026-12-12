@@ -51,27 +51,13 @@ proxies:
   network: ws
   ws-opts:
     path: /609f98eb5e487534
-- name: US | 🇺🇸 美国 (United States) 04
-  server: 129.146.138.113
-  port: 58
+- name: US | 🇺🇸 美国 (United States) 09
+  server: 199.127.152.69
+  port: 8388
   udp: true
-  type: vless
-  uuid: 9045d71f-4157-4cbd-a129-f7992926f4b6
-- name: US | 🇺🇸 美国 (United States) 21 R46
-  server: 209.126.77.206
-  port: 443
-  udp: true
-  type: vless
-  uuid: 04716e85-9051-f320-8d18-a6e4396b80ac
-  tls: true
-  servername: xray-fqer2v7f-workspace-v5kuc1.cloady.io
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ffeb22b7540ede98
-    headers:
-      Host: xray-fqer2v7f-workspace-v5kuc1.cloady.io
+  type: ss
+  cipher: aes-256-gcm
+  password: sJFGoLR6iAbtC08B
 - name: US | 🇺🇸 美国 (United States) 05
   server: 154.9.249.77
   port: 20244
@@ -98,6 +84,31 @@ proxies:
     short-id: b55cf7eaff554a3d
   servername: gateway.icloud.com
   client-fingerprint: chrome
+- name: CA | 🇩🇪DE_12|126KB/s|M003-260806 [5265c2bbb2f9]
+  type: vless
+  server: 188.114.97.3
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  servername: eu02.123450908.xyz
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- client-fingerprint: firefox
+  name: RU | vless-2136270624
+  network: tcp
+  port: 7443
+  reality-opts:
+    public-key: 547blw-mW8th_C4P82at5AplRE_jHryZ3dINqRj4wjY
+    short-id: 821a1a4f
+  server: 89.221.203.195
+  servername: www.telekom.de
+  tls: true
+  type: vless
+  udp: true
+  uuid: c45deb3c-18a7-4fbd-849c-525503c0e2a0
+  dialer-proxy: FRONT
 proxy-groups:
 - name: FRONT
   type: url-test
@@ -108,13 +119,13 @@ proxy-groups:
   - US | vless-2115983736
   - US | vless-2115983729
   - US | 🇺🇸 美国 (United States) 18
-  - US | 🇺🇸 美国 (United States) 04
-  - US | 🇺🇸 美国 (United States) 21 R46
+  - US | 🇺🇸 美国 (United States) 09
   - US | 🇺🇸 美国 (United States) 05
   - US | 🇺🇸 美国 (United States) 06
+  - CA | 🇩🇪DE_12|126KB/s|M003-260806 [5265c2bbb2f9]
 - name: 3B 其他家宽硬骨头(链式)
   type: select
   proxies:
-  - DIRECT
+  - RU | vless-2136270624
 rules:
 - MATCH,3B 其他家宽硬骨头(链式)
