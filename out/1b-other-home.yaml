@@ -1,23 +1,8 @@
-proxies:
-- name: IL | 🇺🇸 美国 (United States) 18
-  server: a67a39g.us12.safetunn.shop
-  port: 443
-  udp: true
-  type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  tls: true
-  reality-opts:
-    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
-    short-id: 28b99a1914c6d218
-  servername: a67a39g.us12.safetunn.shop
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 27275890f08a
+proxies: []
 proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
   proxies:
-  - IL | 🇺🇸 美国 (United States) 18
+  - DIRECT
 rules:
 - MATCH,1B 其他国家家宽+原生

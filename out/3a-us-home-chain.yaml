@@ -1,4 +1,17 @@
 proxies:
+- client-fingerprint: firefox
+  name: HK | vless-2138271908
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: Oq1HPX278bBu6j5AQIcWnz8HH5K1Nb4xievD9pauGzI
+    short-id: 644b6810b537edec
+  server: 64.118.134.42
+  servername: hk01.nube.mirrorspeed.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: bc4f0c67-f53b-579f-b555-43fdcc192f00
 - client-fingerprint: safari
   flow: xtls-rprx-vision
   name: US | vless-2115983736
@@ -27,7 +40,7 @@ proxies:
   type: vless
   udp: true
   uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
-- name: US | 🇺🇸 美国 (United States) 14
+- name: US | 🇺🇸 美国 (United States) 18
   server: 107.172.3.234
   port: 8443
   udp: true
@@ -38,38 +51,28 @@ proxies:
   network: ws
   ws-opts:
     path: /609f98eb5e487534
-- name: CA | 🌐 Anycast-IP | 🇨🇦 🇬🇧 🇷🇺 | [BL]
+- name: US | 🇺🇸 美国 (United States) 04
+  server: 129.146.138.113
+  port: 58
+  udp: true
   type: vless
-  server: 162.159.130.234
+  uuid: 9045d71f-4157-4cbd-a129-f7992926f4b6
+- name: US | 🇺🇸 美国 (United States) 21 R46
+  server: 209.126.77.206
   port: 443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  network: ws
+  udp: true
+  type: vless
+  uuid: 04716e85-9051-f320-8d18-a6e4396b80ac
   tls: true
-  servername: v2n1.11676767.xyz
+  servername: xray-fqer2v7f-workspace-v5kuc1.cloady.io
+  skip-cert-verify: false
   client-fingerprint: chrome
+  network: ws
   ws-opts:
-    path: /static/cart
+    path: /ffeb22b7540ede98
     headers:
-      Host: v2n1.11676767.xyz
-- name: RU | 🇵🇱 Poland | 🌐 | [BL]
-  type: vless
-  server: 178.170.177.61
-  port: 443
-  uuid: f74514f6-6e00-4952-8e31-b6a619f1900f
-  network: xhttp
-  tls: true
-  servername: 51.baklajann.ru
-  client-fingerprint: edge
-- name: RU | 🇵🇱 Poland, Wroclaw (Krzyki) | 🌐 | [BL]
-  type: vless
-  server: 178.170.177.238
-  port: 443
-  uuid: f74514f6-6e00-4952-8e31-b6a619f1900f
-  network: xhttp
-  tls: true
-  servername: mama542.baklajann.ru
-  client-fingerprint: edge
-- name: US | 🇺🇸 美国 (United States) 02
+      Host: xray-fqer2v7f-workspace-v5kuc1.cloady.io
+- name: US | 🇺🇸 美国 (United States) 05
   server: 154.9.249.77
   port: 20244
   udp: true
@@ -82,12 +85,19 @@ proxies:
     path: /b085d8e6
     headers:
       Host: 154.9.249.77
-- name: US | 🇺🇸 美国 (United States) 12
-  server: xinxuanx.duckdns.org
-  port: 58
+- name: US | 🇺🇸 美国 (United States) 06
+  server: 38.76.150.25
+  port: 443
   udp: true
   type: vless
-  uuid: 9045d71f-4157-4cbd-a129-f7992926f4b6
+  uuid: 8d87ed9f-5bca-4414-ad98-34ed9ffc7c21
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts: &id004
+    public-key: R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA
+    short-id: b55cf7eaff554a3d
+  servername: gateway.icloud.com
+  client-fingerprint: chrome
 - client-fingerprint: safari
   flow: xtls-rprx-vision
   name: 'US | vless-2115983729 #2'
@@ -114,21 +124,7 @@ proxies:
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
   dialer-proxy: FRONT
-- name: US | 🇺🇸 美国 (United States) 01
-  server: 38.76.150.25
-  port: 443
-  udp: true
-  type: vless
-  uuid: 8d87ed9f-5bca-4414-ad98-34ed9ffc7c21
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA
-    short-id: b55cf7eaff554a3d
-  servername: gateway.icloud.com
-  client-fingerprint: chrome
-  dialer-proxy: FRONT
-- name: 'US | 🇺🇸 美国 (United States) 02 #2'
+- name: 'US | 🇺🇸 美国 (United States) 05 #2'
   server: 154.9.249.77
   port: 20244
   udp: true
@@ -139,26 +135,38 @@ proxies:
   network: ws
   ws-opts: *id003
   dialer-proxy: FRONT
+- name: 'US | 🇺🇸 美国 (United States) 06 #2'
+  server: 38.76.150.25
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8d87ed9f-5bca-4414-ad98-34ed9ffc7c21
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts: *id004
+  servername: gateway.icloud.com
+  client-fingerprint: chrome
+  dialer-proxy: FRONT
 proxy-groups:
 - name: FRONT
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - HK | vless-2138271908
   - US | vless-2115983736
   - US | vless-2115983729
-  - US | 🇺🇸 美国 (United States) 14
-  - CA | 🌐 Anycast-IP | 🇨🇦 🇬🇧 🇷🇺 | [BL]
-  - RU | 🇵🇱 Poland | 🌐 | [BL]
-  - RU | 🇵🇱 Poland, Wroclaw (Krzyki) | 🌐 | [BL]
-  - US | 🇺🇸 美国 (United States) 02
-  - US | 🇺🇸 美国 (United States) 12
+  - US | 🇺🇸 美国 (United States) 18
+  - US | 🇺🇸 美国 (United States) 04
+  - US | 🇺🇸 美国 (United States) 21 R46
+  - US | 🇺🇸 美国 (United States) 05
+  - US | 🇺🇸 美国 (United States) 06
 - name: 3A 美国家宽硬骨头(链式)
   type: select
   proxies:
   - 'US | vless-2115983729 #2'
   - 'US | vless-2115983736 #2'
-  - US | 🇺🇸 美国 (United States) 01
-  - 'US | 🇺🇸 美国 (United States) 02 #2'
+  - 'US | 🇺🇸 美国 (United States) 05 #2'
+  - 'US | 🇺🇸 美国 (United States) 06 #2'
 rules:
 - MATCH,3A 美国家宽硬骨头(链式)

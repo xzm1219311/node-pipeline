@@ -27,20 +27,7 @@ proxies:
   type: vless
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-- name: US | 🇺🇸 美国 (United States) 01
-  server: 38.76.150.25
-  port: 443
-  udp: true
-  type: vless
-  uuid: 8d87ed9f-5bca-4414-ad98-34ed9ffc7c21
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA
-    short-id: b55cf7eaff554a3d
-  servername: gateway.icloud.com
-  client-fingerprint: chrome
-- name: US | 🇺🇸 美国 (United States) 02
+- name: US | 🇺🇸 美国 (United States) 05
   server: 154.9.249.77
   port: 20244
   udp: true
@@ -53,13 +40,26 @@ proxies:
     path: /b085d8e6
     headers:
       Host: 154.9.249.77
+- name: US | 🇺🇸 美国 (United States) 06
+  server: 38.76.150.25
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8d87ed9f-5bca-4414-ad98-34ed9ffc7c21
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA
+    short-id: b55cf7eaff554a3d
+  servername: gateway.icloud.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: 1A 美国家宽+原生
   type: select
   proxies:
   - US | vless-2115983729
   - US | vless-2115983736
-  - US | 🇺🇸 美国 (United States) 01
-  - US | 🇺🇸 美国 (United States) 02
+  - US | 🇺🇸 美国 (United States) 05
+  - US | 🇺🇸 美国 (United States) 06
 rules:
 - MATCH,1A 美国家宽+原生
