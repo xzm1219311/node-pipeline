@@ -1,114 +1,10 @@
 proxies:
-- name: SG | 🇳🇱NL_16|256KB/s|M003-260806 [8dfdcfa423aa]
-  type: vless
-  server: 43.174.195.1
-  port: 443
-  uuid: 24916ad0-847d-4522-9e17-f4347dee57fd
-  network: ws
-  tls: true
-  servername: kv.074167.xyz
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: kv.074167.xyz
-- name: US | ❓Other_6|165KB/s|T001-260618 [59ed3b13717e]
-  type: vless
-  server: 104.21.70.21
-  port: 8080
-  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
-  network: ws
-  servername: nautica-cff.kloningstrife002.workers.dev
-  ws-opts:
-    path: /138.2.74.219-28616
-    headers:
-      Host: nautica-cff.kloningstrife002.workers.dev
-- name: US | [OpenRay] 🌐XX-885
-  type: vless
-  server: 172.67.76.205
-  port: 2083
-  uuid: 24916ad0-847d-4522-9e17-f4347dee57fd
-  network: ws
-  tls: true
-  servername: kv.074167.xyz
-  client-fingerprint: random
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: kv.074167.xyz
-- name: CA | [OpenRay] 🌐XX-996
-  type: vless
-  server: 162.159.152.4
-  port: 443
-  uuid: f2a73750-3087-48ff-a763-1348c15dce68
-  network: ws
-  tls: true
-  servername: rayan-007.maxima.dpdns.org
-  client-fingerprint: chrome
-  ws-opts:
-    path: /XIXVPN?ed=2560
-    headers:
-      Host: rayan-007.maxima.dpdns.org
-- name: US | [OpenRay] 🌐XX-1321
-  type: vless
-  server: 104.19.34.37
-  port: 2053
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  network: ws
-  tls: true
-  servername: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
-- name: US | 🇫🇷FR_21|201KB/s|M003-260806 [bbd7c6ae593a]
-  type: vless
-  server: 104.21.70.21
-  port: 8080
-  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: newwk1.f1w.de5.net
-- name: CA | [OpenRay] 🌐XX-317
-  type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: 1753c03f-39c4-4bf2-ae83-38e90c847e8e
-  network: ws
-  tls: true
-  servername: ydyg0908.mynameiszt.eu.org
-  ws-opts:
-    path: /?ed=2560fp=unsafe
-    headers:
-      Host: ydyg0908.mynameiszt.eu.org
-- name: US | ❓Other_12|214KB/s|M003-260806 [05fcb9753d86]
-  client-fingerprint: chrome
-  network: ws
-  port: 2083
-  server: 172.67.67.89
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
-  ws-opts:
-    headers:
-      Host: wk1.f1w.de5.net
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/70.0.3538.77 Safari/537.36
-    path: /%2F
-  xudp: true
-  packet-encoding: xudp
-  servername: wk1.f1w.de5.net
-- client-fingerprint: chrome
+- client-fingerprint: safari
   flow: xtls-rprx-vision
-  name: US | vless-2120327120
-  network: raw
+  name: US | vless-2115983736
+  network: tcp
   port: 443
-  reality-opts:
+  reality-opts: &id002
     public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
     short-id: 472c65f5eb2cec18
   server: 38.125.120.177
@@ -117,13 +13,12 @@ proxies:
   type: vless
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-  dialer-proxy: FRONT
-- client-fingerprint: firefox
+- client-fingerprint: safari
   flow: xtls-rprx-vision
-  name: US | vless-2128645810
-  network: raw
+  name: US | vless-2115983729
+  network: tcp
   port: 443
-  reality-opts:
+  reality-opts: &id001
     public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
     short-id: 93923204863bd5bd
   server: 154.40.137.87
@@ -132,6 +27,92 @@ proxies:
   type: vless
   udp: true
   uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
+- name: US | 🇺🇸 美国 (United States) 14
+  server: 107.172.3.234
+  port: 8443
+  udp: true
+  type: vmess
+  uuid: f05aa8f7-2dea-41d8-abbe-425de0eca7dd
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /609f98eb5e487534
+- name: CA | 🌐 Anycast-IP | 🇨🇦 🇬🇧 🇷🇺 | [BL]
+  type: vless
+  server: 162.159.130.234
+  port: 443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  network: ws
+  tls: true
+  servername: v2n1.11676767.xyz
+  client-fingerprint: chrome
+  ws-opts:
+    path: /static/cart
+    headers:
+      Host: v2n1.11676767.xyz
+- name: RU | 🇵🇱 Poland | 🌐 | [BL]
+  type: vless
+  server: 178.170.177.61
+  port: 443
+  uuid: f74514f6-6e00-4952-8e31-b6a619f1900f
+  network: xhttp
+  tls: true
+  servername: 51.baklajann.ru
+  client-fingerprint: edge
+- name: RU | 🇵🇱 Poland, Wroclaw (Krzyki) | 🌐 | [BL]
+  type: vless
+  server: 178.170.177.238
+  port: 443
+  uuid: f74514f6-6e00-4952-8e31-b6a619f1900f
+  network: xhttp
+  tls: true
+  servername: mama542.baklajann.ru
+  client-fingerprint: edge
+- name: US | 🇺🇸 美国 (United States) 02
+  server: 154.9.249.77
+  port: 20244
+  udp: true
+  type: vmess
+  uuid: b085d8e6-42c1-4d24-9d88-f55ec5b68842
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts: &id003
+    path: /b085d8e6
+    headers:
+      Host: 154.9.249.77
+- name: US | 🇺🇸 美国 (United States) 12
+  server: xinxuanx.duckdns.org
+  port: 58
+  udp: true
+  type: vless
+  uuid: 9045d71f-4157-4cbd-a129-f7992926f4b6
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 'US | vless-2115983729 #2'
+  network: tcp
+  port: 443
+  reality-opts: *id001
+  server: 154.40.137.87
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
+  dialer-proxy: FRONT
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 'US | vless-2115983736 #2'
+  network: tcp
+  port: 443
+  reality-opts: *id002
+  server: 38.125.120.177
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
   dialer-proxy: FRONT
 - name: US | 🇺🇸 美国 (United States) 01
   server: 38.76.150.25
@@ -147,7 +128,7 @@ proxies:
   servername: gateway.icloud.com
   client-fingerprint: chrome
   dialer-proxy: FRONT
-- name: US | 🇺🇸 美国 (United States) 02
+- name: 'US | 🇺🇸 美国 (United States) 02 #2'
   server: 154.9.249.77
   port: 20244
   udp: true
@@ -156,10 +137,7 @@ proxies:
   alterId: 0
   cipher: auto
   network: ws
-  ws-opts:
-    path: /b085d8e6
-    headers:
-      Host: 154.9.249.77
+  ws-opts: *id003
   dialer-proxy: FRONT
 proxy-groups:
 - name: FRONT
@@ -167,20 +145,20 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - SG | 🇳🇱NL_16|256KB/s|M003-260806 [8dfdcfa423aa]
-  - US | ❓Other_6|165KB/s|T001-260618 [59ed3b13717e]
-  - US | [OpenRay] 🌐XX-885
-  - CA | [OpenRay] 🌐XX-996
-  - US | [OpenRay] 🌐XX-1321
-  - US | 🇫🇷FR_21|201KB/s|M003-260806 [bbd7c6ae593a]
-  - CA | [OpenRay] 🌐XX-317
-  - US | ❓Other_12|214KB/s|M003-260806 [05fcb9753d86]
+  - US | vless-2115983736
+  - US | vless-2115983729
+  - US | 🇺🇸 美国 (United States) 14
+  - CA | 🌐 Anycast-IP | 🇨🇦 🇬🇧 🇷🇺 | [BL]
+  - RU | 🇵🇱 Poland | 🌐 | [BL]
+  - RU | 🇵🇱 Poland, Wroclaw (Krzyki) | 🌐 | [BL]
+  - US | 🇺🇸 美国 (United States) 02
+  - US | 🇺🇸 美国 (United States) 12
 - name: 3A 美国家宽硬骨头(链式)
   type: select
   proxies:
-  - US | vless-2120327120
-  - US | vless-2128645810
+  - 'US | vless-2115983729 #2'
+  - 'US | vless-2115983736 #2'
   - US | 🇺🇸 美国 (United States) 01
-  - US | 🇺🇸 美国 (United States) 02
+  - 'US | 🇺🇸 美国 (United States) 02 #2'
 rules:
 - MATCH,3A 美国家宽硬骨头(链式)
