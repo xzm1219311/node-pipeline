@@ -1,123 +1,136 @@
 proxies:
-- name: SG | [OpenRay] 🇸🇬SG-74
-  type: vless
-  server: 43.174.195.1
+- client-fingerprint: firefox
+  name: HK | vless-2138271908
+  network: tcp
   port: 443
-  uuid: 24916ad0-847d-4522-9e17-f4347dee57fd
-  network: ws
-  tls: true
-  servername: kv.074167.xyz
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: kv.074167.xyz
-- name: SG | HK香港(mibei77.com 米贝节点分享)
-  type: vless
-  server: 43.174.195.1
-  port: 443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  network: ws
-  tls: true
-  servername: v1n3.11676767.xyz
-  ws-opts:
-    path: /go.php/products
-    headers:
-      Host: v1n3.11676767.xyz
-- name: HK | 🇫🇷FR_8|222KB/s|M003-260806 [cc162bc70155]
-  client-fingerprint: chrome
-  network: ws
-  port: 443
-  server: 27.50.48.8
-  sub_tag: M003-260806
+  reality-opts:
+    public-key: Oq1HPX278bBu6j5AQIcWnz8HH5K1Nb4xievD9pauGzI
+    short-id: 644b6810b537edec
+  server: 64.118.134.42
+  servername: hk01.nube.mirrorspeed.com
   tls: true
   type: vless
   udp: true
-  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
+  uuid: bc4f0c67-f53b-579f-b555-43fdcc192f00
+- name: US | 🌐 Anycast-IP | 🇨🇦 🇬🇧 🇷🇺 | [BL]
+  type: vless
+  server: www.speedtest.net
+  port: 443
+  uuid: ec23f217-23a1-4f62-b98d-ba56070de89c
+  network: ws
+  tls: true
+  servername: wallweb4.pages.dev
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: wallweb4.pages.dev
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: US | vless-2115983736
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
+    short-id: 472c65f5eb2cec18
+  server: 38.125.120.177
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
+- name: US | 🇺🇸 美国 (United States) 16 R65
+  server: 104.16.117.43
+  port: 443
+  udp: true
+  type: vless
+  uuid: 92bc3b48-60a2-4a2a-8146-9fc471cfe1f5
+  tls: true
+  servername: jkafhkak.jy.edus.lovie.me
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /pg/lzy1258-5675ea7a3f631ef6
+    headers:
+      Host: jkafhkak.jy.edus.lovie.me
+- name: US | 🇫🇮FI_3|219KB/s|M003-260806 [85db9baa6852]
+  network: ws
+  port: 80
+  server: www.hcaptcha.com
+  sub_tag: M003-260806
+  type: vless
+  udp: true
+  uuid: d2a90ced-5cca-485a-8d25-f3ae38049151
   ws-opts:
     headers:
-      Host: vless2-8vx.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/69.0.3497.100 Safari/537.36
-    path: /
+      Host: worker3.xoxid22463.workers.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; WAS-LX3 Build/HUAWEIWAS-LX3)
+        AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    path: /PRqCczzbfWhvkKK6
   xudp: true
   packet-encoding: xudp
-  servername: vless2-8vx.pages.dev
-- name: US | 🇫🇷FR_26|911KB/s|M003-260806 [c3900218a05c]
-  type: vless
-  server: www.hcaptcha.com
-  port: 80
-  uuid: 2ef30a82-2f35-42a7-8908-da4b6124f293
+- name: US | 🇺🇸 美国 (United States) 04
+  server: 107.172.3.234
+  port: 8443
+  udp: true
+  type: vmess
+  uuid: f05aa8f7-2dea-41d8-abbe-425de0eca7dd
+  alterId: 0
+  cipher: auto
   network: ws
   ws-opts:
-    path: /gkOut3g6sZDs9hSO?ed=2560
-    headers:
-      Host: worker3.jiyaho8345.workers.dev
-- name: US | [OpenRay] 🌐XX-1439
-  type: vless
-  server: 104.21.70.21
-  port: 8080
-  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: newwk1.f1w.de5.net
-- name: CA | [OpenRay] 🌐XX-303
-  type: vless
-  server: 188.114.98.0
+    path: /609f98eb5e487534
+- name: US | 🇺🇸 美国 (United States) 09
+  server: 82.148.230.250
   port: 443
-  uuid: 1753c03f-39c4-4bf2-ae83-38e90c847e8e
-  network: ws
-  tls: true
-  servername: ydyg0908.mynameiszt.eu.org
-  ws-opts:
-    path: /?ed=2560fp=unsafe
-    headers:
-      Host: ydyg0908.mynameiszt.eu.org
-- name: CA | 🇫🇷FR_51|105KB/s|M003-260806 [c0b7579a1841]
+  udp: true
   type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: ac532d5e-2b9c-45a2-85df-37b3b74cffde
-  network: ws
+  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
+  flow: xtls-rprx-vision
   tls: true
-  servername: fast-route-4aa49d-gw.staging-api-05a87c.workers.dev
-  client-fingerprint: unsafe
-  ws-opts:
-    path: /9dffa10cc2d3b317?ed=2560
-    headers:
-      Host: fast-route-4aa49d-gw.staging-api-05a87c.workers.dev
-- name: US | [OpenRay] 🌐XX-658
-  type: vless
-  server: 8.39.125.124
-  port: 2053
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  network: ws
-  tls: true
-  servername: alireza48596.pages.dev
+  reality-opts:
+    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
+    short-id: 34d522eb873ccc55
+  servername: www.apple.com
   client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: alireza48596.pages.dev
+- name: US | US 🇺🇸 | @Raydikalx | 09A35E
+  type: ss
+  server: 16.216.65.71
+  port: 2096
+  cipher: 2022-blake3-aes-256-gcm
+  password: AOi5jxhye6vphDseK5nDKS5yw1DBwnFyMTAoXEeXn/0=
+- name: IL | 🇺🇸 美国 (United States) 25
+  server: a67a39g.us12.safetunn.shop
+  port: 443
+  udp: true
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  tls: true
+  reality-opts:
+    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
+    short-id: 28b99a1914c6d218
+  servername: a67a39g.us12.safetunn.shop
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 27275890f08a
+  dialer-proxy: FRONT
 proxy-groups:
 - name: FRONT
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - SG | [OpenRay] 🇸🇬SG-74
-  - SG | HK香港(mibei77.com 米贝节点分享)
-  - HK | 🇫🇷FR_8|222KB/s|M003-260806 [cc162bc70155]
-  - US | 🇫🇷FR_26|911KB/s|M003-260806 [c3900218a05c]
-  - US | [OpenRay] 🌐XX-1439
-  - CA | [OpenRay] 🌐XX-303
-  - CA | 🇫🇷FR_51|105KB/s|M003-260806 [c0b7579a1841]
-  - US | [OpenRay] 🌐XX-658
+  - HK | vless-2138271908
+  - US | 🌐 Anycast-IP | 🇨🇦 🇬🇧 🇷🇺 | [BL]
+  - US | vless-2115983736
+  - US | 🇺🇸 美国 (United States) 16 R65
+  - US | 🇫🇮FI_3|219KB/s|M003-260806 [85db9baa6852]
+  - US | 🇺🇸 美国 (United States) 04
+  - US | 🇺🇸 美国 (United States) 09
+  - US | US 🇺🇸 | @Raydikalx | 09A35E
 - name: 3B 其他家宽硬骨头(链式)
   type: select
   proxies:
-  - DIRECT
+  - IL | 🇺🇸 美国 (United States) 25
 rules:
 - MATCH,3B 其他家宽硬骨头(链式)

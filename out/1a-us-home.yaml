@@ -27,30 +27,20 @@ proxies:
   type: vless
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-- name: US | vless-2135168959
-  network: tcp
+- name: US | 🇺🇸 美国 (United States) 09
+  server: 82.148.230.250
   port: 443
-  server: 154.36.141.5
-  servername: tt.hysenvedio.top
-  skip-cert-verify: false
-  tls: true
+  udp: true
   type: vless
-  udp: true
-  uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
-- name: US | 🇺🇸 美国 (United States) 05
-  server: 154.9.249.77
-  port: 20244
-  udp: true
-  type: vmess
-  uuid: b085d8e6-42c1-4d24-9d88-f55ec5b68842
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /b085d8e6
-    headers:
-      Host: 154.9.249.77
-- name: US | 🇺🇸 美国 (United States) 06
+  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
+    short-id: 34d522eb873ccc55
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: US | 🇺🇸 美国 (United States) 14
   server: 38.76.150.25
   port: 443
   udp: true
@@ -63,14 +53,27 @@ proxies:
     short-id: b55cf7eaff554a3d
   servername: gateway.icloud.com
   client-fingerprint: chrome
+- name: US | 🇺🇸 美国 (United States) 17
+  server: 154.9.249.77
+  port: 20244
+  udp: true
+  type: vmess
+  uuid: b085d8e6-42c1-4d24-9d88-f55ec5b68842
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /b085d8e6
+    headers:
+      Host: 154.9.249.77
 proxy-groups:
 - name: 1A 美国家宽+原生
   type: select
   proxies:
   - US | vless-2115983729
   - US | vless-2115983736
-  - US | vless-2135168959
-  - US | 🇺🇸 美国 (United States) 05
-  - US | 🇺🇸 美国 (United States) 06
+  - US | 🇺🇸 美国 (United States) 09
+  - US | 🇺🇸 美国 (United States) 14
+  - US | 🇺🇸 美国 (United States) 17
 rules:
 - MATCH,1A 美国家宽+原生
