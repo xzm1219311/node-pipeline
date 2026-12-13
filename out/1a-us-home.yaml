@@ -27,19 +27,6 @@ proxies:
   type: vless
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-- name: US | 🇺🇸 美国 (United States) 09
-  server: 82.148.230.250
-  port: 443
-  udp: true
-  type: vless
-  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
-    short-id: 34d522eb873ccc55
-  servername: www.apple.com
-  client-fingerprint: chrome
 - name: US | 🇺🇸 美国 (United States) 14
   server: 38.76.150.25
   port: 443
@@ -66,14 +53,26 @@ proxies:
     path: /b085d8e6
     headers:
       Host: 154.9.249.77
+- name: US | 🇺🇸 美国 (United States) 21
+  server: 84.75.64.196
+  port: 443
+  udp: true
+  type: vless
+  uuid: cd600c44-1030-4a83-aab0-39ce3504c22d
+  tls: true
+  reality-opts:
+    public-key: TdAhn-R7afHIL9xeIgjd6yJ62UNTA3NAaJuN9DM5oBE
+    short-id: 8885adebb7620569
+  servername: 794b2ft.us9.hopnode.icu
+  client-fingerprint: firefox
 proxy-groups:
 - name: 1A 美国家宽+原生
   type: select
   proxies:
   - US | vless-2115983729
   - US | vless-2115983736
-  - US | 🇺🇸 美国 (United States) 09
   - US | 🇺🇸 美国 (United States) 14
   - US | 🇺🇸 美国 (United States) 17
+  - US | 🇺🇸 美国 (United States) 21
 rules:
 - MATCH,1A 美国家宽+原生
