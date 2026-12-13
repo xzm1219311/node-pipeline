@@ -1,17 +1,4 @@
 proxies:
-- client-fingerprint: firefox
-  name: HK | vless-2138271908
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: Oq1HPX278bBu6j5AQIcWnz8HH5K1Nb4xievD9pauGzI
-    short-id: 644b6810b537edec
-  server: 64.118.134.42
-  servername: hk01.nube.mirrorspeed.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: bc4f0c67-f53b-579f-b555-43fdcc192f00
 - client-fingerprint: safari
   flow: xtls-rprx-vision
   name: US | vless-2115983736
@@ -57,19 +44,6 @@ proxies:
   udp: true
   type: vless
   uuid: 9045d71f-4157-4cbd-a129-f7992926f4b6
-- name: US | 🇺🇸 美国 (United States) 14
-  server: 38.76.150.25
-  port: 443
-  udp: true
-  type: vless
-  uuid: 8d87ed9f-5bca-4414-ad98-34ed9ffc7c21
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts: &id003
-    public-key: R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA
-    short-id: b55cf7eaff554a3d
-  servername: gateway.icloud.com
-  client-fingerprint: chrome
 - name: US | 🇺🇸 美国 (United States) 17
   server: 154.9.249.77
   port: 20244
@@ -83,13 +57,47 @@ proxies:
     path: /b085d8e6
     headers:
       Host: 154.9.249.77
-- cipher: 2022-blake3-aes-128-gcm
-  name: US | shadowsocks-2087325405
-  password: 1/XJ4FuKp5cmPrP+LDvGUQ==:eTX0Gm4urgfkyrATLduUHg==
-  port: 44326
-  server: 68.164.50.198
-  type: ss
+- name: US | 🇺🇸 美国 (United States) 14
+  server: 38.76.150.25
+  port: 443
   udp: true
+  type: vless
+  uuid: 8d87ed9f-5bca-4414-ad98-34ed9ffc7c21
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts: &id003
+    public-key: R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA
+    short-id: b55cf7eaff554a3d
+  servername: gateway.icloud.com
+  client-fingerprint: chrome
+- name: US | 🇺🇸_US_美国_IPV4
+  type: vmess
+  server: 199.181.197.1
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: guanwang.awsno.com
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: US | 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
+  type: vmess
+  server: www.shopify.com
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: guanwang.awsno.com
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
 - client-fingerprint: safari
   flow: xtls-rprx-vision
   name: 'US | vless-2115983729 #2'
@@ -115,6 +123,20 @@ proxies:
   type: vless
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
+  dialer-proxy: FRONT
+- name: US | 🇺🇸 美国 (United States) 09
+  server: 82.148.230.250
+  port: 443
+  udp: true
+  type: vless
+  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
+    short-id: 34d522eb873ccc55
+  servername: www.apple.com
+  client-fingerprint: chrome
   dialer-proxy: FRONT
 - name: 'US | 🇺🇸 美国 (United States) 14 #2'
   server: 38.76.150.25
@@ -158,19 +180,20 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - HK | vless-2138271908
   - US | vless-2115983736
   - US | vless-2115983729
   - US | 🇺🇸 美国 (United States) 04
   - US | 🇺🇸 美国 (United States) 05
-  - US | 🇺🇸 美国 (United States) 14
   - US | 🇺🇸 美国 (United States) 17
-  - US | shadowsocks-2087325405
+  - US | 🇺🇸 美国 (United States) 14
+  - US | 🇺🇸_US_美国_IPV4
+  - US | 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
 - name: 3A 美国家宽硬骨头(链式)
   type: select
   proxies:
   - 'US | vless-2115983729 #2'
   - 'US | vless-2115983736 #2'
+  - US | 🇺🇸 美国 (United States) 09
   - 'US | 🇺🇸 美国 (United States) 14 #2'
   - 'US | 🇺🇸 美国 (United States) 17 #2'
   - US | 🇺🇸 美国 (United States) 21
