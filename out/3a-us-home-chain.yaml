@@ -1,24 +1,117 @@
 proxies:
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: US | vless-2115983736
-  network: tcp
+- name: SG | [OpenRay] 🇸🇬SG-75
+  type: vless
+  server: 43.174.195.1
   port: 443
-  reality-opts: &id002
-    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
-    short-id: 472c65f5eb2cec18
-  server: 38.125.120.177
-  servername: www.apple.com
+  uuid: 24916ad0-847d-4522-9e17-f4347dee57fd
+  network: ws
+  tls: true
+  servername: kv.074167.xyz
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: kv.074167.xyz
+- name: US | 🇸🇬[www.v2nodes.com] vless-SG-2...
+  type: vless
+  server: 104.26.13.31
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  network: ws
+  servername: ip.sb
+  ws-opts:
+    path: /
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+- name: US | 🇫🇷FR_26|90KB/s|B007-260618 [51c5d9d09f2f]
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 172.66.47.56
+  sub_tag: B007-260618
   tls: true
   type: vless
   udp: true
-  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
+  uuid: 3dc83518-4002-485e-a066-d3bbcaaa2b2e
+  ws-opts:
+    headers:
+      Host: k9-85j.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/69.0.3497.100 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: k9-85j.pages.dev
+- name: US | [OpenRay] 🌐XX-1151
+  type: vless
+  server: 172.67.177.145
+  port: 443
+  uuid: 225fd421-a6f4-42f4-82ee-02ba56525bb1
+  network: ws
+  tls: true
+  servername: auth-api-7e527c-gw.prod-relay-65065f.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /408be874076591ed?ed=2560
+    headers:
+      Host: auth-api-7e527c-gw.prod-relay-65065f.workers.dev
+- name: US | 🇫🇷FR_53|612KB/s|M003-260806 [c3870c17be32]
+  type: vless
+  server: 104.21.77.142
+  port: 2096
+  uuid: b9ede7a5-5b4b-4aee-ac37-2c307e587e47
+  network: ws
+  tls: true
+  servername: courses.mftplus.qzz.io
+  client-fingerprint: chrome
+  ws-opts:
+    path: /eyJqdW5rIjoidVkzQm1ROUg4dyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0
+    headers:
+      Host: courses.mftplus.qzz.io
+- name: US | [OpenRay] 🌐XX-718
+  type: vless
+  server: 172.66.207.25
+  port: 2053
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  network: ws
+  tls: true
+  servername: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
+- name: CA | [OpenRay] 🌐XX-938
+  type: vless
+  server: 162.159.152.4
+  port: 443
+  uuid: f2a73750-3087-48ff-a763-1348c15dce68
+  network: ws
+  tls: true
+  servername: rayan-007.maxima.dpdns.org
+  client-fingerprint: chrome
+  ws-opts:
+    path: /XIXVPN?ed=2560
+    headers:
+      Host: rayan-007.maxima.dpdns.org
+- name: US | [OpenRay] 🌐XX-1062
+  type: vless
+  server: 172.64.144.243
+  port: 8443
+  uuid: 24916ad0-847d-4522-9e17-f4347dee57fd
+  network: ws
+  tls: true
+  servername: kv.074167.xyz
+  client-fingerprint: firefox
+  ws-opts:
+    path: /
+    headers:
+      Host: kv.074167.xyz
 - client-fingerprint: safari
   flow: xtls-rprx-vision
   name: US | vless-2115983729
   network: tcp
   port: 443
-  reality-opts: &id001
+  reality-opts:
     public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
     short-id: 93923204863bd5bd
   server: 154.40.137.87
@@ -27,96 +120,15 @@ proxies:
   type: vless
   udp: true
   uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
-- name: US | 🇺🇸 美国 (United States) 04
-  server: 107.172.3.234
-  port: 8443
-  udp: true
-  type: vmess
-  uuid: f05aa8f7-2dea-41d8-abbe-425de0eca7dd
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /609f98eb5e487534
-- name: US | 🇺🇸 美国 (United States) 05
-  server: 129.146.138.113
-  port: 58
-  udp: true
-  type: vless
-  uuid: 9045d71f-4157-4cbd-a129-f7992926f4b6
-- name: US | 🇺🇸 美国 (United States) 17
-  server: 154.9.249.77
-  port: 20244
-  udp: true
-  type: vmess
-  uuid: b085d8e6-42c1-4d24-9d88-f55ec5b68842
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts: &id004
-    path: /b085d8e6
-    headers:
-      Host: 154.9.249.77
-- name: US | 🇺🇸 美国 (United States) 14
-  server: 38.76.150.25
-  port: 443
-  udp: true
-  type: vless
-  uuid: 8d87ed9f-5bca-4414-ad98-34ed9ffc7c21
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts: &id003
-    public-key: R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA
-    short-id: b55cf7eaff554a3d
-  servername: gateway.icloud.com
-  client-fingerprint: chrome
-- name: US | 🇺🇸_US_美国_IPV4
-  type: vmess
-  server: 199.181.197.1
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  servername: guanwang.awsno.com
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: US | 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
-  type: vmess
-  server: www.shopify.com
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  servername: guanwang.awsno.com
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: 'US | vless-2115983729 #2'
-  network: tcp
-  port: 443
-  reality-opts: *id001
-  server: 154.40.137.87
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
   dialer-proxy: FRONT
 - client-fingerprint: safari
   flow: xtls-rprx-vision
-  name: 'US | vless-2115983736 #2'
+  name: US | vless-2115983736
   network: tcp
   port: 443
-  reality-opts: *id002
+  reality-opts:
+    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
+    short-id: 472c65f5eb2cec18
   server: 38.125.120.177
   servername: www.apple.com
   tls: true
@@ -124,7 +136,18 @@ proxies:
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
   dialer-proxy: FRONT
-- name: US | 🇺🇸 美国 (United States) 09
+- name: US | vless-2135168959
+  network: tcp
+  port: 443
+  server: 154.36.141.5
+  servername: tt.hysenvedio.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
+  dialer-proxy: FRONT
+- name: US | 🇺🇸 美国 (United States) 06
   server: 82.148.230.250
   port: 443
   udp: true
@@ -138,7 +161,21 @@ proxies:
   servername: www.apple.com
   client-fingerprint: chrome
   dialer-proxy: FRONT
-- name: 'US | 🇺🇸 美国 (United States) 14 #2'
+- name: US | 🇺🇸 美国 (United States) 09
+  server: 82.148.230.249
+  port: 443
+  udp: true
+  type: vless
+  uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
+    short-id: ae003b493b7cb759
+  servername: www.apple.com
+  client-fingerprint: safari
+  dialer-proxy: FRONT
+- name: US | 🇺🇸 美国 (United States) 13
   server: 38.76.150.25
   port: 443
   udp: true
@@ -146,11 +183,22 @@ proxies:
   uuid: 8d87ed9f-5bca-4414-ad98-34ed9ffc7c21
   flow: xtls-rprx-vision
   tls: true
-  reality-opts: *id003
+  reality-opts:
+    public-key: R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA
+    short-id: b55cf7eaff554a3d
   servername: gateway.icloud.com
   client-fingerprint: chrome
   dialer-proxy: FRONT
-- name: 'US | 🇺🇸 美国 (United States) 17 #2'
+- name: US | 🇺🇸 美国 (United States) 21 R43
+  server: 173.249.207.119
+  port: 443
+  udp: true
+  type: hysteria2
+  password: eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4
+  sni: cfg.summerleaf.me
+  skip-cert-verify: false
+  dialer-proxy: FRONT
+- name: US | 🇺🇸 美国 (United States) 23
   server: 154.9.249.77
   port: 20244
   udp: true
@@ -159,20 +207,10 @@ proxies:
   alterId: 0
   cipher: auto
   network: ws
-  ws-opts: *id004
-  dialer-proxy: FRONT
-- name: US | 🇺🇸 美国 (United States) 21
-  server: 84.75.64.196
-  port: 443
-  udp: true
-  type: vless
-  uuid: cd600c44-1030-4a83-aab0-39ce3504c22d
-  tls: true
-  reality-opts:
-    public-key: TdAhn-R7afHIL9xeIgjd6yJ62UNTA3NAaJuN9DM5oBE
-    short-id: 8885adebb7620569
-  servername: 794b2ft.us9.hopnode.icu
-  client-fingerprint: firefox
+  ws-opts:
+    path: /b085d8e6
+    headers:
+      Host: 154.9.249.77
   dialer-proxy: FRONT
 proxy-groups:
 - name: FRONT
@@ -180,22 +218,24 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - US | vless-2115983736
-  - US | vless-2115983729
-  - US | 🇺🇸 美国 (United States) 04
-  - US | 🇺🇸 美国 (United States) 05
-  - US | 🇺🇸 美国 (United States) 17
-  - US | 🇺🇸 美国 (United States) 14
-  - US | 🇺🇸_US_美国_IPV4
-  - US | 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
+  - SG | [OpenRay] 🇸🇬SG-75
+  - US | 🇸🇬[www.v2nodes.com] vless-SG-2...
+  - US | 🇫🇷FR_26|90KB/s|B007-260618 [51c5d9d09f2f]
+  - US | [OpenRay] 🌐XX-1151
+  - US | 🇫🇷FR_53|612KB/s|M003-260806 [c3870c17be32]
+  - US | [OpenRay] 🌐XX-718
+  - CA | [OpenRay] 🌐XX-938
+  - US | [OpenRay] 🌐XX-1062
 - name: 3A 美国家宽硬骨头(链式)
   type: select
   proxies:
-  - 'US | vless-2115983729 #2'
-  - 'US | vless-2115983736 #2'
+  - US | vless-2115983729
+  - US | vless-2115983736
+  - US | vless-2135168959
+  - US | 🇺🇸 美国 (United States) 06
   - US | 🇺🇸 美国 (United States) 09
-  - 'US | 🇺🇸 美国 (United States) 14 #2'
-  - 'US | 🇺🇸 美国 (United States) 17 #2'
-  - US | 🇺🇸 美国 (United States) 21
+  - US | 🇺🇸 美国 (United States) 13
+  - US | 🇺🇸 美国 (United States) 21 R43
+  - US | 🇺🇸 美国 (United States) 23
 rules:
 - MATCH,3A 美国家宽硬骨头(链式)
