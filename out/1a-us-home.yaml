@@ -27,17 +27,7 @@ proxies:
   type: vless
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-- name: US | vless-2136521324
-  network: tcp
-  port: 443
-  server: 154.36.141.5
-  servername: tt.hysenvedio.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
-- name: US | 🇺🇸 美国 (United States) 06
+- name: US | 🇺🇸 美国 (United States) 07
   server: 82.148.230.250
   port: 443
   udp: true
@@ -49,7 +39,7 @@ proxies:
     public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
     short-id: 34d522eb873ccc55
   servername: www.apple.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: US | 🇺🇸 美国 (United States) 09
   server: 82.148.230.249
   port: 443
@@ -63,7 +53,7 @@ proxies:
     short-id: ae003b493b7cb759
   servername: www.apple.com
   client-fingerprint: safari
-- name: US | 🇺🇸 美国 (United States) 13
+- name: US | 🇺🇸 美国 (United States) 11
   server: 38.76.150.25
   port: 443
   udp: true
@@ -76,15 +66,7 @@ proxies:
     short-id: b55cf7eaff554a3d
   servername: gateway.icloud.com
   client-fingerprint: chrome
-- name: US | 🇺🇸 美国 (United States) 21 R43
-  server: 173.249.207.119
-  port: 443
-  udp: true
-  type: hysteria2
-  password: eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4
-  sni: cfg.summerleaf.me
-  skip-cert-verify: false
-- name: US | 🇺🇸 美国 (United States) 23
+- name: US | 🇺🇸 美国 (United States) 17
   server: 154.9.249.77
   port: 20244
   udp: true
@@ -97,14 +79,13 @@ proxies:
     path: /b085d8e6
     headers:
       Host: 154.9.249.77
-- name: US | 🇺🇸 美国 (United States) 24
-  server: 216.167.115.108
+- name: US | 🇺🇸 美国 (United States) 18 R43
+  server: 173.249.207.119
   port: 443
   udp: true
-  type: vless
-  uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
-  tls: true
-  servername: tt.hysenvedio.top
+  type: hysteria2
+  password: eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4
+  sni: cfg.summerleaf.me
   skip-cert-verify: false
 proxy-groups:
 - name: 1A 美国家宽+原生
@@ -112,12 +93,10 @@ proxy-groups:
   proxies:
   - US | vless-2115983729
   - US | vless-2115983736
-  - US | vless-2136521324
-  - US | 🇺🇸 美国 (United States) 06
+  - US | 🇺🇸 美国 (United States) 07
   - US | 🇺🇸 美国 (United States) 09
-  - US | 🇺🇸 美国 (United States) 13
-  - US | 🇺🇸 美国 (United States) 21 R43
-  - US | 🇺🇸 美国 (United States) 23
-  - US | 🇺🇸 美国 (United States) 24
+  - US | 🇺🇸 美国 (United States) 11
+  - US | 🇺🇸 美国 (United States) 17
+  - US | 🇺🇸 美国 (United States) 18 R43
 rules:
 - MATCH,1A 美国家宽+原生

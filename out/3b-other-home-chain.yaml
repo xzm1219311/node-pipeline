@@ -1,71 +1,18 @@
 proxies:
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: US | vless-2115983736
-  network: tcp
+- name: US | 🇺🇸 美国 (United States) 03
+  server: 3.15.21.206
   port: 443
-  reality-opts:
-    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
-    short-id: 472c65f5eb2cec18
-  server: 38.125.120.177
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-- name: US | [243ms] 🇫🇮FI_3|219KB/s|M003-260806 [85db9baa6852
-  network: ws
-  port: 80
-  server: www.hcaptcha.com
-  sub_tag: M003-260806
-  type: vless
-  udp: true
-  uuid: d2a90ced-5cca-485a-8d25-f3ae38049151
-  ws-opts:
-    headers:
-      Host: worker3.xoxid22463.workers.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; WAS-LX3 Build/HUAWEIWAS-LX3)
-        AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /PRqCczzbfWhvkKK6
-  xudp: true
-  packet-encoding: xudp
-- name: US | 🇺🇸 美国 (United States) 05
-  server: 107.172.3.234
-  port: 8443
-  udp: true
-  type: vmess
-  uuid: f05aa8f7-2dea-41d8-abbe-425de0eca7dd
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /609f98eb5e487534
-- name: US | 🇺🇸 美国 (United States) 06
-  server: 82.148.230.250
-  port: 443
-  udp: true
-  type: vless
-  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
-    short-id: 34d522eb873ccc55
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: US | 🇺🇸 美国 (United States) 10
-  server: 16.216.65.71
-  port: 2096
   udp: true
   type: ss
-  cipher: 2022-blake3-aes-256-gcm
-  password: AOi5jxhye6vphDseK5nDKS5yw1DBwnFyMTAoXEeXn/0=
+  cipher: aes-256-cfb
+  password: amazonskr05
 - name: US | 🇺🇸 美国 (United States) 04
-  server: 129.146.138.113
-  port: 58
+  server: 18.225.77.180
+  port: 443
   udp: true
-  type: vless
-  uuid: 9045d71f-4157-4cbd-a129-f7992926f4b6
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
 - client-fingerprint: safari
   flow: xtls-rprx-vision
   name: US | vless-2115983729
@@ -80,6 +27,36 @@ proxies:
   type: vless
   udp: true
   uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
+- name: US | 🇺🇸US_20|133KB/s|C001-260618 [66f1ca097cf8]
+  type: vmess
+  server: 107.172.3.234
+  port: 8443
+  uuid: f05aa8f7-2dea-41d8-abbe-425de0eca7dd
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /609f98eb5e487534
+    headers:
+      Host: ''
+- name: US | [734ms] 美国-001
+  type: vmess
+  network: http
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  server: 172.245.106.236
+  port: 52080
+  skip-cert-verify: true
+  tls: false
+  udp: true
+  alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
 - name: US | 🇺🇸 美国 (United States) 09
   server: 82.148.230.249
   port: 443
@@ -93,6 +70,37 @@ proxies:
     short-id: ae003b493b7cb759
   servername: www.apple.com
   client-fingerprint: safari
+- name: US | 🇺🇸 美国 (United States) 08
+  server: 198.46.187.31
+  port: 52001
+  udp: true
+  type: vless
+  uuid: 408f08d0-898a-43ab-80b8-574c739ecfb1
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: BlGA_6mnhd_yhrrlaD48mnFsp4oZaI-TCC1RNoYSuis
+    short-id: ef48b69e71f89afb
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: US | [748ms] 美国-002
+  type: vmess
+  network: http
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+  server: 172.245.106.236
+  port: 23567
+  skip-cert-verify: true
+  tls: false
+  udp: true
+  alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
 - name: AE | [OpenRay] 🇦🇪AE-5
   type: vless
   server: 185.225.195.7
@@ -113,14 +121,14 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - US | vless-2115983736
-  - US | [243ms] 🇫🇮FI_3|219KB/s|M003-260806 [85db9baa6852
-  - US | 🇺🇸 美国 (United States) 05
-  - US | 🇺🇸 美国 (United States) 06
-  - US | 🇺🇸 美国 (United States) 10
+  - US | 🇺🇸 美国 (United States) 03
   - US | 🇺🇸 美国 (United States) 04
   - US | vless-2115983729
+  - US | 🇺🇸US_20|133KB/s|C001-260618 [66f1ca097cf8]
+  - US | [734ms] 美国-001
   - US | 🇺🇸 美国 (United States) 09
+  - US | 🇺🇸 美国 (United States) 08
+  - US | [748ms] 美国-002
 - name: 3B 其他家宽硬骨头(链式)
   type: select
   proxies:
