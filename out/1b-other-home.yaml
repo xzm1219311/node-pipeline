@@ -1,15 +1,36 @@
 proxies:
-- cipher: chacha20-ietf-poly1305
-  name: TR | shadowsocks-2149403125
-  password: -f7a0Ot25UHgeN1BRFSrgsvDKkwJXYC8
-  port: 4050
-  server: 206.1.96.242
-  type: ss
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: GB | vless-2163660267
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: CuZT-xRS29IIEmZieEulZroAP8-_c_0fEyZqk253QTM
+    short-id: c9aeca4f
+  server: 46.202.82.139
+  servername: v1-dy.ixigua.com
+  tls: true
+  type: vless
   udp: true
+  uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
+- name: AE | [OpenRay] 🇦🇪AE-5
+  type: vless
+  server: 185.225.195.7
+  port: 8443
+  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
+  network: ws
+  tls: true
+  servername: speed.dulacloud.store
+  client-fingerprint: chrome
+  ws-opts:
+    path: /dula?Telegram-WangCai2
+    headers:
+      Host: speed.dulacloud.store
 proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
   proxies:
-  - TR | shadowsocks-2149403125
+  - GB | vless-2163660267
+  - AE | [OpenRay] 🇦🇪AE-5
 rules:
 - MATCH,1B 其他国家家宽+原生
