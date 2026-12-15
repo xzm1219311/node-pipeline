@@ -1,25 +1,30 @@
 proxies:
-- name: HK | 🇫🇷FR_13|182KB/s|B004-260618 [c267f8acac97]
-  client-fingerprint: chrome
-  network: ws
-  port: 443
-  server: 27.50.48.8
-  sub_tag: B004-260618
+- alterId: 0
+  cipher: auto
+  name: HK | vmess-2168967990
+  network: tcp
+  port: 11371
+  server: 151.247.44.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
   tls: true
-  type: vless
+  type: vmess
   udp: true
-  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
-  ws-opts:
-    headers:
-      Host: vless2-8vx.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/57.0.2987.133 Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: vless2-8vx.pages.dev
-- client-fingerprint: chrome
-  name: HK | vless-2167775336
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: HK | vmess-2168967984
+  network: tcp
+  port: 1270
+  server: 151.247.44.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: firefox
+  name: HK | vless-2167232309
   network: tcp
   port: 443
   reality-opts: &id001
@@ -31,99 +36,64 @@ proxies:
   type: vless
   udp: true
   uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
-- name: CA | 🇫🇷FR_348|745KB/s|M003-260806 [ec093c313d47]
+- name: US | 🇫🇷FR_120|686KB/s|B004-260618 [01411208eccf]
   type: vless
-  server: 188.114.98.0
+  server: www.hcaptcha.com
+  port: 80
+  uuid: d2a90ced-5cca-485a-8d25-f3ae38049151
+  network: ws
+  ws-opts:
+    path: /PRqCczzbfWhvkKK6
+    headers:
+      Host: worker3.xoxid22463.workers.dev
+- name: US | US 🇺🇸 | @Raydikalx | C4BF9B
+  type: vmess
+  server: 216.122.186.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: US | US 🇺🇸 | @Raydikalx | AB8442
+  type: vmess
+  server: 216.122.186.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: US | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
+  type: vless
+  server: 8.6.112.0
   port: 443
-  uuid: f72a1c13-8f4d-41f8-b481-4b1f753b1f8f
+  uuid: 320d3e8e-59d7-4389-90cf-da4a9be248bf
   network: ws
   tls: true
-  servername: CP48btUgNxQVhX0Yn.d3kVLCx9b2.wOrKERs.dev
-  client-fingerprint: unsafe
-  ws-opts:
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: CP48btUgNxQVhX0Yn.d3kVLCx9b2.wOrKERs.dev
-- name: CA | 🇫🇷FR_42|294KB/s|M003-260806 [a0f5dd317b24]
-  client-fingerprint: chrome
-  network: ws
-  port: 443
-  server: 188.114.97.3
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 72f10005-8849-4072-b081-db3258c1350f
-  ws-opts:
-    headers:
-      Host: xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev
-      User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/42.0.2311.135 Safari/537.36
-    path: /fp=chrome
-  xudp: true
-  packet-encoding: xudp
-  servername: xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev
-- name: CA | 🇫🇷FR_269|325KB/s|M003-260806 [56940737d459]
-  type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: 51c5a070-39ff-43fd-ac53-597bb7e7ff3d
-  network: ws
-  tls: true
-  servername: fast-route-4aa49d-gw.staging-api-05a87c.workers.dev
-  client-fingerprint: unsafe
-  ws-opts:
-    path: /9dffa10cc2d3b317?ed=2560
-    headers:
-      Host: fast-route-4aa49d-gw.staging-api-05a87c.workers.dev
-- name: CA | 🇫🇷FR_45|131KB/s|M003-260806 [0384b42ef5f7]
-  alpn:
-  - http/1.1
-  encryption: none
-  network: ws
-  port: 443
-  server: 188.114.98.0
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 92720ee3-27b3-4204-ad2f-d5c8570a4404
-  ws-opts:
-    headers:
-      Host: auth-api-fbb93f-gw.dev-team-63276e.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/35.0.1916.153 Safari/537.36
-    path: /0df6c30383d404f8
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-  xudp: true
-  packet-encoding: xudp
-  servername: auth-api-fbb93f-gw.dev-team-63276e.workers.dev
-- name: US | 🇫🇷FR_170|1.0MB/s|B007-260618 [eedeadb8f1ab]
-  type: vless
-  server: 104.25.140.242
-  port: 443
-  uuid: ccf77c73-e06f-4bca-8fa7-08806ada8360
-  network: ws
-  tls: true
-  servername: micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /ef76a487a3a6a1fb?ed=2560
-    headers:
-      Host: micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev
-- name: US | 🇫🇷FR_69|815KB/s|B007-260618 [b1ca0159e8f6]
-  type: vless
-  server: 104.19.173.68
-  port: 8080
-  uuid: 2500e602-671c-4654-a602-c518b7282167
-  network: ws
+  client-fingerprint: firefox
   ws-opts:
     path: /
     headers:
-      Host: 2639w-throbbing-band-3840.xphnn6jp.workers.dev
-- client-fingerprint: chrome
-  name: 'HK | vless-2167775336 #2'
+      Host: worker3.gogimi1942.workers.dev
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: US | vless-2115983736
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
+    short-id: 472c65f5eb2cec18
+  server: 38.125.120.177
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
+- client-fingerprint: firefox
+  name: 'HK | vless-2167232309 #2'
   network: tcp
   port: 443
   reality-opts: *id001
@@ -154,18 +124,18 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - HK | 🇫🇷FR_13|182KB/s|B004-260618 [c267f8acac97]
-  - HK | vless-2167775336
-  - CA | 🇫🇷FR_348|745KB/s|M003-260806 [ec093c313d47]
-  - CA | 🇫🇷FR_42|294KB/s|M003-260806 [a0f5dd317b24]
-  - CA | 🇫🇷FR_269|325KB/s|M003-260806 [56940737d459]
-  - CA | 🇫🇷FR_45|131KB/s|M003-260806 [0384b42ef5f7]
-  - US | 🇫🇷FR_170|1.0MB/s|B007-260618 [eedeadb8f1ab]
-  - US | 🇫🇷FR_69|815KB/s|B007-260618 [b1ca0159e8f6]
+  - HK | vmess-2168967990
+  - HK | vmess-2168967984
+  - HK | vless-2167232309
+  - US | 🇫🇷FR_120|686KB/s|B004-260618 [01411208eccf]
+  - US | US 🇺🇸 | @Raydikalx | C4BF9B
+  - US | US 🇺🇸 | @Raydikalx | AB8442
+  - US | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
+  - US | vless-2115983736
 - name: 3B 其他家宽硬骨头(链式)
   type: select
   proxies:
-  - 'HK | vless-2167775336 #2'
+  - 'HK | vless-2167232309 #2'
   - AE | [OpenRay] 🇦🇪AE-5
 rules:
 - MATCH,3B 其他家宽硬骨头(链式)

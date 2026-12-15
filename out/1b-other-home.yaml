@@ -1,6 +1,6 @@
 proxies:
-- client-fingerprint: chrome
-  name: HK | vless-2167775336
+- client-fingerprint: firefox
+  name: HK | vless-2167232309
   network: tcp
   port: 443
   reality-opts:
@@ -29,7 +29,7 @@ proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
   proxies:
-  - HK | vless-2167775336
+  - HK | vless-2167232309
   - AE | [OpenRay] 🇦🇪AE-5
 rules:
 - MATCH,1B 其他国家家宽+原生
