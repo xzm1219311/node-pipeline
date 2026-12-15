@@ -1,23 +1,23 @@
 {
- "updated_utc": "2026-12-15T00:26:01Z",
- "updated_cst": "2026-12-15 08:26 CST",
+ "updated_utc": "2026-12-15T06:26:01Z",
+ "updated_cst": "2026-12-15 14:26 CST",
  "mode": "verify",
  "chain_enabled": true,
  "verify_ran": true,
  "funnel": {
-  "raw": 14412,
+  "raw": 15044,
   "deduped": 4000,
-  "tcp_alive": 3530,
-  "verified_alive": 631,
-  "published_total": 593
+  "tcp_alive": 3578,
+  "verified_alive": 351,
+  "published_total": 492
  },
  "counts": {
-  "1a-us-home": 10,
+  "1a-us-home": 9,
   "1b-other-home": 2,
-  "1c-dc": 300,
-  "1d-general": 119,
-  "2-fast": 150,
-  "3a-us-home-chain": 10,
+  "1c-dc": 193,
+  "1d-general": 147,
+  "2-fast": 130,
+  "3a-us-home-chain": 9,
   "3b-other-home-chain": 2
  },
  "txt_skipped_no_uri": 0,
@@ -75,17 +75,17 @@
   {
    "name": "igareck-vless-black",
    "ok": true,
-   "parsed": 849
+   "parsed": 1247
   },
   {
    "name": "igareck-ss-black",
    "ok": true,
-   "parsed": 579
+   "parsed": 739
   },
   {
    "name": "goida-mirror-1",
    "ok": true,
-   "parsed": 4824
+   "parsed": 4898
   },
   {
    "name": "goida-mirror-7",

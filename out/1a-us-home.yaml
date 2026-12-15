@@ -110,14 +110,6 @@ proxies:
     path: /b085d8e6
     headers:
       Host: 154.9.249.77
-- name: US | 🇺🇸 美国 (United States) 18 R43
-  server: 173.249.207.119
-  port: 443
-  udp: true
-  type: hysteria2
-  password: eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4
-  sni: cfg.summerleaf.me
-  skip-cert-verify: false
 proxy-groups:
 - name: 1A 美国家宽+原生
   type: select
@@ -131,6 +123,5 @@ proxy-groups:
   - US | 🇺🇸 美国 (United States) 09
   - US | 🇺🇸 美国 (United States) 11
   - US | 🇺🇸 美国 (United States) 17
-  - US | 🇺🇸 美国 (United States) 18 R43
 rules:
 - MATCH,1A 美国家宽+原生

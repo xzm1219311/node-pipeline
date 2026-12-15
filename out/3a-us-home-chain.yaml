@@ -1,17 +1,4 @@
 proxies:
-- name: SG | [OpenRay] 🇸🇬SG-84
-  type: vless
-  server: 43.174.195.1
-  port: 443
-  uuid: 24916ad0-847d-4522-9e17-f4347dee57fd
-  network: ws
-  tls: true
-  servername: kv.074167.xyz
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: kv.074167.xyz
 - name: HK | 🇫🇷FR_13|182KB/s|B004-260618 [c267f8acac97]
   client-fingerprint: chrome
   network: ws
@@ -31,44 +18,100 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: vless2-8vx.pages.dev
-- name: US | [OpenRay] 🌐XX-844
-  type: vless
-  server: 172.66.47.45
-  port: 2083
-  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
-  network: ws
-  tls: true
-  servername: wk1.f1w.de5.net
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: wk1.f1w.de5.net
-- name: CA | 🇫🇷FR_338|905KB/s|M003-260806 [7d6032e47906]
-  type: vless
-  server: 188.114.97.6
+- client-fingerprint: chrome
+  name: HK | vless-2167775336
+  network: tcp
   port: 443
-  uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
-  network: ws
+  reality-opts:
+    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
+    short-id: ca82ffe0b09674f2
+  server: 210.0.244.253
+  servername: cloudflare.com
   tls: true
-  servername: ezaccess-project-f62c30.pages.dev
-  client-fingerprint: firefox
-  ws-opts:
-    path: /eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
-    headers:
-      Host: ezaccess-project-f62c30.pages.dev
-- name: US | 美国(yudou99.com 玉豆分享)
   type: vless
-  server: 172.67.67.89
+  udp: true
+  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
+- name: CA | 🇫🇷FR_348|745KB/s|M003-260806 [ec093c313d47]
+  type: vless
+  server: 188.114.98.0
   port: 443
-  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+  uuid: f72a1c13-8f4d-41f8-b481-4b1f753b1f8f
   network: ws
   tls: true
-  servername: 1.proxy2.us.ci.
-  client-fingerprint: ios
+  servername: CP48btUgNxQVhX0Yn.d3kVLCx9b2.wOrKERs.dev
+  client-fingerprint: unsafe
   ws-opts:
-    path: /?ed=2560
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
-      Host: 1.proxy2.us.ci.
+      Host: CP48btUgNxQVhX0Yn.d3kVLCx9b2.wOrKERs.dev
+- name: CA | 🇫🇷FR_42|294KB/s|M003-260806 [a0f5dd317b24]
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 188.114.97.3
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 72f10005-8849-4072-b081-db3258c1350f
+  ws-opts:
+    headers:
+      Host: xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev
+      User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/42.0.2311.135 Safari/537.36
+    path: /fp=chrome
+  xudp: true
+  packet-encoding: xudp
+  servername: xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev
+- name: CA | 🇫🇷FR_269|325KB/s|M003-260806 [56940737d459]
+  type: vless
+  server: 188.114.98.0
+  port: 443
+  uuid: 51c5a070-39ff-43fd-ac53-597bb7e7ff3d
+  network: ws
+  tls: true
+  servername: fast-route-4aa49d-gw.staging-api-05a87c.workers.dev
+  client-fingerprint: unsafe
+  ws-opts:
+    path: /9dffa10cc2d3b317?ed=2560
+    headers:
+      Host: fast-route-4aa49d-gw.staging-api-05a87c.workers.dev
+- name: CA | 🇫🇷FR_45|131KB/s|M003-260806 [0384b42ef5f7]
+  alpn:
+  - http/1.1
+  encryption: none
+  network: ws
+  port: 443
+  server: 188.114.98.0
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 92720ee3-27b3-4204-ad2f-d5c8570a4404
+  ws-opts:
+    headers:
+      Host: auth-api-fbb93f-gw.dev-team-63276e.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/35.0.1916.153 Safari/537.36
+    path: /0df6c30383d404f8
+    early-data-header-name: Sec-WebSocket-Protocol
+    max-early-data: 2560
+  xudp: true
+  packet-encoding: xudp
+  servername: auth-api-fbb93f-gw.dev-team-63276e.workers.dev
+- name: US | 🇫🇷FR_170|1.0MB/s|B007-260618 [eedeadb8f1ab]
+  type: vless
+  server: 104.25.140.242
+  port: 443
+  uuid: ccf77c73-e06f-4bca-8fa7-08806ada8360
+  network: ws
+  tls: true
+  servername: micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ef76a487a3a6a1fb?ed=2560
+    headers:
+      Host: micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev
 - name: US | 🇫🇷FR_69|815KB/s|B007-260618 [b1ca0159e8f6]
   type: vless
   server: 104.19.173.68
@@ -79,32 +122,6 @@ proxies:
     path: /
     headers:
       Host: 2639w-throbbing-band-3840.xphnn6jp.workers.dev
-- name: CA | 🇫🇷FR_345|817KB/s|M003-260806 [0efd307376fa]
-  type: vless
-  server: 162.159.152.4
-  port: 443
-  uuid: f2a73750-3087-48ff-a763-1348c15dce68
-  network: ws
-  tls: true
-  servername: rAyAn-007.mAxImA.DpDnS.OrG
-  client-fingerprint: chrome
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: rAyAn-007.mAxImA.DpDnS.OrG
-- name: CA | 🇫🇷FR_311|1.1MB/s|M003-260806 [bcff09b75e79]
-  type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: bb2a729c-6185-4170-8769-6f5b9f64d5b8
-  network: ws
-  tls: true
-  servername: cloud-sync-3d1512-gw.maziarkish.workers.dev
-  client-fingerprint: unsafe
-  ws-opts:
-    path: /11290579a72cdb4e?ed=2560
-    headers:
-      Host: cloud-sync-3d1512-gw.maziarkish.workers.dev
 - client-fingerprint: safari
   flow: xtls-rprx-vision
   name: US | vless-2115983729
@@ -225,29 +242,20 @@ proxies:
     headers:
       Host: 154.9.249.77
   dialer-proxy: FRONT
-- name: US | 🇺🇸 美国 (United States) 18 R43
-  server: 173.249.207.119
-  port: 443
-  udp: true
-  type: hysteria2
-  password: eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4
-  sni: cfg.summerleaf.me
-  skip-cert-verify: false
-  dialer-proxy: FRONT
 proxy-groups:
 - name: FRONT
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - SG | [OpenRay] 🇸🇬SG-84
   - HK | 🇫🇷FR_13|182KB/s|B004-260618 [c267f8acac97]
-  - US | [OpenRay] 🌐XX-844
-  - CA | 🇫🇷FR_338|905KB/s|M003-260806 [7d6032e47906]
-  - US | 美国(yudou99.com 玉豆分享)
+  - HK | vless-2167775336
+  - CA | 🇫🇷FR_348|745KB/s|M003-260806 [ec093c313d47]
+  - CA | 🇫🇷FR_42|294KB/s|M003-260806 [a0f5dd317b24]
+  - CA | 🇫🇷FR_269|325KB/s|M003-260806 [56940737d459]
+  - CA | 🇫🇷FR_45|131KB/s|M003-260806 [0384b42ef5f7]
+  - US | 🇫🇷FR_170|1.0MB/s|B007-260618 [eedeadb8f1ab]
   - US | 🇫🇷FR_69|815KB/s|B007-260618 [b1ca0159e8f6]
-  - CA | 🇫🇷FR_345|817KB/s|M003-260806 [0efd307376fa]
-  - CA | 🇫🇷FR_311|1.1MB/s|M003-260806 [bcff09b75e79]
 - name: 3A 美国家宽硬骨头(链式)
   type: select
   proxies:
@@ -260,6 +268,5 @@ proxy-groups:
   - US | 🇺🇸 美国 (United States) 09
   - US | 🇺🇸 美国 (United States) 11
   - US | 🇺🇸 美国 (United States) 17
-  - US | 🇺🇸 美国 (United States) 18 R43
 rules:
 - MATCH,3A 美国家宽硬骨头(链式)
