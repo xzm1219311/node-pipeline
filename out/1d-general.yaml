@@ -1,89 +1,170 @@
 proxies:
-- name: US | 🇺🇸 United States 004
+- name: US | 🇺🇸 United States 002
   type: ss
-  server: 172.111.38.72
-  port: 19999
+  server: 15.204.247.244
+  port: 4444
   cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  password: pKEW8JPByTVTLtM
   udp: true
-- name: US | US 🇺🇸 | @Raydikalx | BBBCFF
-  type: ss
-  server: 185.230.230.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | 96E9C3
-  type: ss
-  server: 45.86.51.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: US | US 🇺🇸 | @Raydikalx | D9415D
   type: ss
   server: 38.107.226.140
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | 9E759D
+- name: US | US 🇺🇸 | @Raydikalx | 26A368
   type: ss
-  server: 135.148.42.13
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
+  server: 108.181.133.138
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: H12pAAJYL
 - name: US | US 🇺🇸 | @Raydikalx | AD3647
   type: ss
   server: 40.160.86.43
   port: 8388
   cipher: aes-256-gcm
   password: itzvpn@321
-- name: US | US 🇺🇸 | @Raydikalx | 943FAE
-  type: vmess
-  server: 38.107.226.5
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
+- alterId: 0
   cipher: auto
+  name: US | vmess-2073981813
   network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: US | US 🇺🇸 | @Raydikalx | 4A4A80
-  type: vmess
-  server: 172.111.38.246
   port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: US | US 🇺🇸 | @Raydikalx | 2314F7
-  type: vmess
   server: 67.220.95.49
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
   servername: xmfhlpy.com
-- name: CA | CA 🇨🇦 | @Raydikalx | 810F88
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US | US 🇺🇸 | @Raydikalx | 9E759D
   type: ss
-  server: 192.99.151.230
+  server: 135.148.42.13
   port: 8388
   cipher: aes-256-gcm
   password: itzvpn@321
-- name: CA | CA 🇨🇦 | @Raydikalx | A7D452
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  network: tcp
-  servername: 134.195.196.211
-- name: US | US 🇺🇸 | @Raydikalx | 245362
+- name: US | US 🇺🇸 | @Raydikalx | BBBCFF
   type: ss
-  server: 38.121.43.231
+  server: 185.230.230.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- cipher: chacha20-ietf-poly1305
+  name: US | shadowsocks-1827146529
+  password: eDfN7SODQceIOmIAbtJJtK
+  port: 443
+  server: 198.98.53.130
+  type: ss
+  udp: true
+- name: US | US 🇺🇸 | @Raydikalx | 96E9C3
+  type: ss
+  server: 45.86.51.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 10 R49
+  server: 138.197.89.234
+  port: 28960
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
+- alterId: 0
+  cipher: auto
+  name: US | vmess-1958678637
+  network: tcp
+  port: 1270
+  server: 172.111.38.246
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US | [OpenRay] 🇺🇸US-513
+  type: vless
+  server: 47.253.226.114
+  port: 443
+  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
+  network: tcp
+  tls: true
+  servername: www.cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: ios
+  reality-opts:
+    public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
+- cipher: chacha20-ietf-poly1305
+  name: US | shadowsocks-2072374957
+  password: TyWIy6paiFUX
+  port: 443
+  server: 38.99.82.34
+  type: ss
+  udp: true
+- name: US | 🇺🇸 United States 088
+  type: ss
+  server: 98.98.79.198
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- cipher: rc4-md5
+  name: US | shadowsocks-1827147700
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 138.199.42.68
+  type: ss
+  udp: true
+- name: US | 🇺🇸 United States 009
+  type: ss
+  server: 15.204.247.244
+  port: 443
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+  udp: true
+- name: US | [372ms] 🇺🇸US_22|126KB/s|M003-260806 [22a28303568
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.22.17.214
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: CA | [459ms] shadowsocks-2049963431
+  password: itzvpn@321
+  port: 8388
+  server: 192.99.151.230
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: US | shadowsocks-1959021490
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.88.63.99
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: US | shadowsocks-1875022992
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.215.132.9
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: US | [321ms] shadowsocks-1959022485
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.22.17.219
+  type: ss
+  udp: true
+- name: US | US 🇺🇸 | @Raydikalx | 089D0B
+  type: ss
+  server: 38.121.43.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | US 🇺🇸 | @Raydikalx | 29E163
+  type: ss
+  server: 193.151.163.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -93,127 +174,9 @@ proxies:
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | 6AB77E
-  type: ss
-  server: 185.215.132.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | C6B1E2
-  type: ss
-  server: 185.215.132.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | BA43A3
-  type: vmess
-  server: 67.220.85.46
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  network: tcp
-- name: US | US 🇺🇸 | @Raydikalx | AFF520
-  type: ss
-  server: leviko-us1775.shopingggg.ir
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 02 R50
-  server: 198.98.53.130
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: eDfN7SODQceIOmIAbtJJtK
-- name: US | US 🇺🇸 | @Raydikalx | 90D4F2
-  type: ss
-  server: 67.220.73.247
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: DGjtV63aPW3E
-- name: US | 🇺🇸 美国 (United States) 01 R49
-  server: 138.197.89.234
-  port: 28960
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: DZRy4Q3QH0jUGfKFl2jDCZ
-- name: US | US 🇺🇸 | @Raydikalx | A5832D
-  type: ss
-  server: 167.88.63.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | B9D01B
-  type: ss
-  server: 193.151.160.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | 3492A7
-  type: ss
-  server: 216.106.178.169
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | 572B79
-  type: vmess
-  server: 38.128.66.249
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: US | US 🇺🇸 | @Raydikalx | 0EC4B2
-  type: ss
-  server: 38.128.66.32
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | 089D0B
-  type: ss
-  server: 38.121.43.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: US | US 🇺🇸 | @Raydikalx | 82C99B
   type: ss
   server: 38.22.17.139
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: ES | 🇫🇷FR_99|3.6MB/s|M003-260806 [89b31f8adf77]
-  type: vless
-  server: 185.18.250.2
-  port: 443
-  uuid: 167d7768-2f0a-4f9d-86e0-81514362c189
-  network: ws
-  tls: true
-  servername: worker3.biwir20896.workers.dev
-  client-fingerprint: firefox
-  ws-opts:
-    path: /LF5LdoZelHLG07nl
-    headers:
-      Host: worker3.biwir20896.workers.dev
-- name: ES | 🇫🇷FR_90|2.4MB/s|B006-260618 [6df4e248b9c2]
-  type: vless
-  server: 185.18.250.2
-  port: 443
-  uuid: 1058c340-5e14-45ff-bd10-ebd64a225be2
-  network: ws
-  tls: true
-  servername: worker3.nojisoj4574.workers.dev
-  client-fingerprint: firefox
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.nojisoj4574.workers.dev
-- name: US | US 🇺🇸 | @Raydikalx | 7BB59B
-  type: ss
-  server: 67.220.73.178
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -223,18 +186,682 @@ proxies:
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | 68C2B0
+- name: US | US 🇺🇸 | @Raydikalx | C441ED
   type: ss
+  server: 172.111.36.123
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸US_89|953KB/s|B007-260618 [94a4682d5bc1]
+  type: ss
+  server: 200.102.179.179
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- alterId: 0
+  cipher: auto
+  name: US | vmess-1977007549
+  network: tcp
+  port: 1270
+  server: 172.111.36.137
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: US | vmess-2070763240
+  network: tcp
+  port: 1270
+  server: 38.22.17.197
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: US | vmess-2005609812
+  network: tcp
+  port: 1270
+  server: 38.22.17.64
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: US | vmess-2005631492
+  network: tcp
+  port: 1270
+  server: 38.22.17.251
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: rc4-md5
+  name: CA | shadowsocks-1827964140
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 138.197.141.58
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: US | vmess-2070763241
+  network: tcp
+  port: 1270
+  server: 167.88.63.37
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US | US 🇺🇸 | @Raydikalx | 31EAE9
+  type: ss
+  server: 167.88.63.39
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- alterId: 0
+  cipher: auto
+  name: US | vmess-2075847946
+  network: tcp
+  port: 1270
+  server: 167.88.63.39
+  servername: 167.88.63.39
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: US | vmess-1973548005
+  network: tcp
+  port: 1270
+  server: 172.111.36.147
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: US | shadowsocks-1875022941
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 193.151.160.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | 5312D2
   type: ss
-  server: 66.163.125.120
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: US | [418ms] vmess-2078096805
+  network: tcp
+  port: 1270
+  server: 172.111.36.244
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: CA | CA 🇨🇦 | @Raydikalx | 0EC88D
+  type: vmess
+  server: 178.93.212.231
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: US | US 🇺🇸 | @Raydikalx | DED924
+  type: ss
+  server: 38.22.17.129
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: CA | 🇺🇸 United States, Redwood City | [BL]
+  type: vmess
+  server: 178.93.212.222
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'CA | 🇺🇸 United States, Redwood City | [BL] #2'
+  type: vmess
+  server: 178.93.212.143
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: CA | CA 🇨🇦 | @Raydikalx | 5A302E
+  type: ss
+  server: 134.195.198.163
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: PmCqK98WqhSC
+- cipher: aes-256-gcm
+  name: US | shadowsocks-1959070401
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.91.107.57
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: US | vmess-1977007535
+  network: tcp
+  port: 1270
+  server: 167.88.63.99
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: US | vmess-1973547984
+  network: tcp
+  port: 1270
+  server: 167.88.63.47
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 'CA | 🇺🇸 United States, Redwood City | [BL] #3'
+  type: vmess
+  server: 178.93.212.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'CA | 🇺🇸 United States, Redwood City | [BL] #4'
+  type: vmess
+  server: 178.93.212.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: US | 🇺🇸US_33|105KB/s|R002-260618 [2043b2569216]
+  password: jxheu7wm7uyi
+  port: 44445
+  server: brd.superproxy.io
+  sub_tag: R002-260618
+  type: http
+  username: brd-customer-hl_72555e2c-zone-isp_proxy1-ip-185.97.1.79
+  udp: true
+- cipher: rc4-md5
+  name: CA | shadowsocks-1827147479
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 137.184.174.93
+  type: ss
+  udp: true
+- name: 'CA | 🇺🇸 United States, Redwood City | [BL] #5'
+  type: vmess
+  server: 178.93.212.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: US | US 🇺🇸 | @Raydikalx | 6AB77E
+  type: ss
+  server: 185.215.132.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 'CA | 🇺🇸 United States, Redwood City | [BL] #6'
+  type: vmess
+  server: 178.93.212.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'CA | 🇺🇸 United States, Redwood City | [BL] #7'
+  type: vmess
+  server: 178.93.212.141
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'CA | 🇺🇸 United States, Redwood City | [BL] #8'
+  type: vmess
+  server: 178.93.212.159
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'CA | 🇺🇸 United States, Redwood City | [BL] #9'
+  type: vmess
+  server: 178.93.212.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: CA | vless-2070516893
+  network: tcp
+  port: 443
+  server: 66.163.113.9
+  servername: kuruish.org
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+- name: 'CA | 🇺🇸 United States, Redwood City | [BL] #10'
+  type: vmess
+  server: 178.93.212.224
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'CA | 🇺🇸 United States, Redwood City | [BL] #11'
+  type: vmess
+  server: 178.93.212.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'CA | 🇺🇸 United States, Redwood City | [BL] #12'
+  type: vmess
+  server: 178.93.212.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'CA | 🇺🇸 United States, Redwood City | [BL] #13'
+  type: vmess
+  server: 178.93.212.152
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'CA | 🇺🇸 United States, Redwood City | [BL] #14'
+  type: vmess
+  server: 178.93.212.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: US | vmess-2098490645
+  network: raw
+  port: 1270
+  server: 142.202.48.87
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: US | vmess-2052945873
+  network: tcp
+  port: 1270
+  server: 38.91.100.16
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: US | shadowsocks-1959048522
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.91.107.19
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: US | vmess-1973547999
+  network: tcp
+  port: 1270
+  server: 172.111.36.253
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 'CA | 🇺🇸 United States, Redwood City | [BL] #15'
+  type: vmess
+  server: 178.93.212.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: US | US 🇺🇸 | @Raydikalx | 8E1F6F
+  type: ss
+  server: 38.91.100.39
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 'CA | 🇺🇸 United States, Redwood City | [BL] #16'
+  type: vmess
+  server: 178.93.212.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: US | US 🇺🇸 | @Raydikalx | 3AFA33
+  type: ss
+  server: 149.40.57.138
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- alterId: 0
+  cipher: auto
+  name: US | vmess-1975435110
+  network: tcp
+  port: 1270
+  server: 38.22.17.89
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: US | vmess-2016396564
+  network: tcp
+  port: 1270
+  server: 38.91.100.69
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 'CA | 🇺🇸 United States, Redwood City | [BL] #17'
+  type: vmess
+  server: 178.93.212.170
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: US | US 🇺🇸 | @Raydikalx | 9A2303
+  type: ss
+  server: 149.40.57.134
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 'CA | 🇺🇸 United States, Redwood City | [BL] #18'
+  type: vmess
+  server: 178.93.212.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- client-fingerprint: chrome
+  name: CA | vless-2074188243
+  network: tcp
+  port: 2053
+  reality-opts:
+    public-key: M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU
+    short-id: d9706edfd06bbdd1
+  server: 66.70.179.198
+  servername: www.google.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54e63e71-e69e-4955-ad51-20b8dcb23587
+- name: 'CA | 🇺🇸 United States, Redwood City | [BL] #19'
+  type: vmess
+  server: 178.93.212.150
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'CA | 🇺🇸 United States, Redwood City | [BL] #20'
+  type: vmess
+  server: 178.93.212.168
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: US | US 🇺🇸 | @Raydikalx | 3C790D
+  type: vmess
+  server: 38.128.66.212
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: US | vmess-1973548000
+  network: tcp
+  port: 1270
+  server: 172.111.36.126
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 'CA | 🇺🇸 United States, Redwood City | [BL] #21'
+  type: vmess
+  server: 178.93.212.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: US | vmess-2150011993
+  network: tcp
+  port: 1270
+  server: 162.251.62.35
+  servername: 162.251.62.35
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 'CA | 🇺🇸 United States, Redwood City | [BL] #22'
+  type: vmess
+  server: 178.93.212.195
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: CA | [977ms] shadowsocks-1827147187
+  password: kDWvXYZoTBcGkC4
+  port: 8882
+  server: 51.222.136.236
+  type: ss
+  udp: true
+- name: 'CA | 🇺🇸 United States, Redwood City | [BL] #23'
+  type: vmess
+  server: 178.93.212.233
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'CA | 🇺🇸 United States, Redwood City | [BL] #24'
+  type: vmess
+  server: 178.93.212.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: US | US 🇺🇸 | @Raydikalx | 3492A7
+  type: ss
+  server: 216.106.178.169
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | US 🇺🇸 | @Raydikalx | 6425CE
+  type: vmess
+  server: 38.128.66.241
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: US | vless-2155584816
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 38.91.101.135
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: US | US 🇺🇸 | @Raydikalx | 7BB59B
+  type: ss
+  server: 67.220.73.178
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- cipher: aes-256-gcm
+  name: US | shadowsocks-1959071399
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 84.20.27.183
+  type: ss
+  udp: true
+- name: US | US 🇺🇸 | @Raydikalx | C9207D
+  type: ss
+  server: 92.113.194.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | US 🇺🇸 | @Raydikalx | 64D2F8
+  type: vmess
+  server: 38.64.138.187
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'CA | 🇺🇸 United States, Redwood City | [BL] #25'
+  type: vmess
+  server: 178.93.212.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: US | US 🇺🇸 | @Raydikalx | 1B1316
+  type: ss
+  server: 108.181.88.2
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 6yzcGxLalx0T
+- name: US | US 🇺🇸 | @Raydikalx | FC978E
+  type: vmess
+  server: 38.64.138.135
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
 - name: US | US 🇺🇸 | @Raydikalx | FA8862
   type: vmess
   server: 162.251.60.97
@@ -245,13 +872,73 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: US | US 🇺🇸 | @Raydikalx | 2B9AEB
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: US | vless-2008695006
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 38.121.43.108
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: 'CA | 🇺🇸 United States, Redwood City | [BL] #26'
+  type: vmess
+  server: 178.93.212.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: US | US 🇺🇸 | @Raydikalx | 572B79
+  type: vmess
+  server: 38.128.66.249
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: US | vless-2008695914
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 38.121.43.102
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: US | US 🇺🇸 | @Raydikalx | B9D01B
   type: ss
-  server: 38.91.107.19
+  server: 193.151.160.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | 072F29
+- alterId: 0
+  cipher: auto
+  name: US | vmess-1975435102
+  network: tcp
+  port: 1270
+  server: 38.91.106.182
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US | US 🇺🇸 | @Raydikalx | 1541BE
   type: vmess
   server: 162.251.61.46
   port: 1270
@@ -261,158 +948,127 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: ES | 🇫🇷FR_102|691KB/s|M003-260806 [3fd9ac13ed2b]
-  type: vless
-  server: 185.18.250.2
-  port: 443
-  uuid: e7678bcb-be0c-4275-aa1d-6298324a003e
-  network: ws
-  tls: true
-  servername: worker3.cidayo573832.workers.dev
-  client-fingerprint: firefox
-  ws-opts:
-    path: /ZSwEHuFy9lC7zgDp
-    headers:
-      Host: worker3.cidayo573832.workers.dev
-- name: US | US 🇺🇸 | @Raydikalx | A8D213
-  type: vmess
-  server: 162.251.62.42
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
+- name: US | US 🇺🇸 | @Raydikalx | 638286
+  type: ss
+  server: 188.208.51.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 United States 180
+  type: ss
+  server: 169.197.140.247
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- alterId: 0
   cipher: auto
-  network: tcp
-  tls: true
+  name: US | vmess-2101639674
+  network: raw
+  port: 1270
+  server: 66.163.125.51
   servername: xmfhlpy.com
-- name: US | US 🇺🇸 | @Raydikalx | 902E01
-  type: vless
-  server: 38.128.66.32
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
+  skip-cert-verify: false
   tls: true
-  servername: cloudflare.com
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US | [OpenRay] 🇺🇸US-82
+  type: socks5
+  server: 216.132.114.27
+  port: 62000
+  username: JzufiJ62
+  password: 75bPoRcB
+- alterId: 0
+  cipher: auto
+  name: US | vmess-1973560021
+  network: tcp
+  port: 1270
+  server: 38.91.107.188
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  client-fingerprint: chrome
+  name: US | vless-2076314118
+  network: tcp
+  port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: US | US 🇺🇸 | @Raydikalx | DB6C8A
-  type: vmess
-  server: 38.64.138.187
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
+  server: 38.91.106.247
+  servername: cloudflare.com
   tls: true
-  servername: xmfhlpy.com
-- name: US | US 🇺🇸 | @Raydikalx | 882A7F
-  type: vmess
-  server: 38.128.66.212
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: US | US 🇺🇸 | @Raydikalx | 457A0D
-  type: vmess
-  server: 162.251.62.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: US | US 🇺🇸 | @Raydikalx | 674F39
-  type: vmess
-  server: 38.64.138.135
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: US | US 🇺🇸 | @Raydikalx | 6F0B17
-  type: vmess
-  server: 38.91.107.84
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: US | US 🇺🇸 | @Raydikalx | AD2F7C
-  type: vmess
-  server: 66.163.125.51
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: US | 🇺🇸 美国 (United States) 06
-  server: 195.211.98.43
-  port: 443
-  udp: true
   type: vless
-  uuid: 1b4b11d5-4c2d-4533-9a55-636757cdee94
-  flow: xtls-rprx-vision
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: US | US 🇺🇸 | @Raydikalx | 275DD2
+  type: ss
+  server: 38.143.66.146
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | US 🇺🇸 | @Raydikalx | 983667
+  type: ss
+  server: 95.215.201.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- alterId: 0
+  cipher: auto
+  name: US | vmess-2155456350
+  network: tcp
+  port: 1270
+  server: 162.251.62.44
+  servername: 162.251.62.44
+  skip-cert-verify: true
   tls: true
-  reality-opts:
-    public-key: xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA
-    short-id: 9c56fddf237e8eaf
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: US | US 🇺🇸 | @Raydikalx | B4FC38
   type: vmess
-  server: 84.17.41.2
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: US | vmess-1985689480
+  network: tcp
+  port: 1270
+  server: 38.91.107.84
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US | US 🇺🇸 | @Raydikalx | 66526B
+  type: vmess
+  server: 67.220.85.46
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
   network: tcp
-  servername: vmess.lbw666.dpdns.org
 - name: US | US 🇺🇸 | @Raydikalx | DFD1D5
   type: ss
   server: 23.150.152.38
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | 700118
-  type: vmess
-  server: 162.251.62.31
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: US | US 🇺🇸 | @Raydikalx | A9A7A4
-  type: vmess
-  server: 38.91.106.159
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: US | 🇺🇸 美国 (United States) 12
+- name: US | US 🇺🇸 | @Raydikalx | 826BF5
+  type: ss
+  server: 137.184.89.151
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 03
   server: 108.181.9.202
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: G5p6ww4o67HB
-- name: US | 🇺🇸 美国 (United States) 26 R46
+- name: US | 🇺🇸 美国 (United States) 12 R44
   server: 207.244.243.12
   port: 443
   udp: true
@@ -424,88 +1080,45 @@ proxies:
     public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
     short-id: d5f348390b201e86
   servername: www.cloudflare.com
-  client-fingerprint: random
-- name: US | US 🇺🇸 | @Raydikalx | 6DB3A4
-  type: vmess
-  server: 162.251.62.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: US | US 🇺🇸 | @Raydikalx | 983667
-  type: ss
-  server: 95.215.201.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | 826BF5
-  type: ss
-  server: 137.184.89.151
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | 867ED3
-  type: vmess
-  server: 67.220.74.250
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
+  client-fingerprint: chrome
 - name: US | US 🇺🇸 | @Raydikalx | E2EDF3
   type: ss
   server: 173.244.56.9
   port: 443
   cipher: aes-128-gcm
   password: shadowsocks
-- name: US | US 🇺🇸 | @Raydikalx | 2A207C
-  type: vmess
-  server: 38.91.107.188
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
+- name: US | 🇺🇸 United States 210
+  type: ss
+  server: 15.204.246.108
+  port: 8881
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+  udp: true
 - name: US | US 🇺🇸 | @Raydikalx | C86ABA
   type: ss
   server: 173.244.56.6
   port: 443
   cipher: aes-128-gcm
   password: shadowsocks
-- name: US | 🇺🇸 United States 204
+- cipher: aes-256-gcm
+  name: EG | shadowsocks-2169828292
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.83.235.9
   type: ss
-  server: 15.204.246.107
-  port: 8888
+  udp: true
+- name: CA | 🇨🇦[www.v2nodes.com] ss-CA-1546...
+  type: ss
+  server: 51.222.155.113
+  port: 5601
   cipher: aes-256-gcm
   password: Y6R9pAtvxxzmGC
-  udp: true
-- name: US | US 🇺🇸 | @Raydikalx | D3ABDB
-  type: vmess
-  server: 66.163.125.149
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: US | US 🇺🇸 | @Raydikalx | 42BF00
-  type: vmess
-  server: 216.106.182.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
+- name: US | US 🇺🇸 | @Raydikalx | 4D6F71
+  type: ss
+  server: 169.197.142.68
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: US | US 🇺🇸 | @Raydikalx | 481678
   type: vmess
   server: 23.150.152.65
@@ -516,7 +1129,19 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: US | US 🇺🇸 | @Raydikalx | 043EA8
+- name: US | US 🇺🇸 | @Raydikalx | B5E24A
+  type: vless
+  server: 15.204.97.219
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  network: tcp
+  tls: true
+  servername: fuck.rkn
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+- name: US | US 🇺🇸 | @Raydikalx | A042B1
   type: vless
   server: 38.145.220.193
   port: 443
@@ -525,21 +1150,11 @@ proxies:
   tls: true
   servername: www.cloudflare.com
   flow: xtls-rprx-vision
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   reality-opts:
     public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
     short-id: 446efed1ff571486
-- name: US | US 🇺🇸 | @Raydikalx | 723EDE
-  type: vmess
-  server: 67.220.74.188
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: US | 🇺🇸 美国 (United States) 16 R50
+- name: US | 🇺🇸 美国 (United States) 01 R50
   server: 15.204.97.216
   port: 23576
   udp: true
@@ -549,9 +1164,8 @@ proxies:
   tls: true
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
   servername: fuck.rkn
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: US | 🇺🇸US_1|2.1MB/s
   port: 9002
   server: 138.199.35.198
@@ -559,20 +1173,16 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: NL | 🇺🇸 美国 (United States) 19 R44
-  server: 188.164.248.143
-  port: 443
-  udp: true
-  type: vless
-  uuid: 49788819-8727-41dc-8b9d-221e45e8ef3c
+- name: US | US 🇺🇸 | @Raydikalx | A46964
+  type: vmess
+  server: 169.197.142.68
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
   tls: true
-  servername: youtube-user1980ai.894565.xyz
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /youtube-user1980ai
-    headers:
-      Host: youtube-user1980ai.894565.xyz
+  servername: xmfhlpy.com
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: GB | vless-2072377524
@@ -587,17 +1197,45 @@ proxies:
   type: vless
   udp: true
   uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+- alterId: 0
+  cipher: auto
+  name: LV | vmess-2169787312
+  network: tcp
+  port: 1270
+  server: 87.82.206.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: LV | vmess-2169787319
+  network: tcp
+  port: 11371
+  server: 87.82.206.15
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: US | vmess-2075891893
+  network: tcp
+  port: 1270
+  server: 216.106.182.225
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: NL | 🇳🇱NL_7|860KB/s
   port: 9002
   server: 84.17.47.149
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: NL | 🇳🇱NL_2|1.3MB/s
-  password: None
-  port: 9002
-  server: 84.17.47.125
   skip-cert-verify: true
   tls: true
   type: http
@@ -609,9 +1247,9 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: NL | 🇳🇱NL_4|1.7MB/s
+- name: NL | 🇳🇱NL_6|1.2MB/s
   port: 9002
-  server: 84.17.47.148
+  server: 84.17.47.146
   skip-cert-verify: true
   tls: true
   type: http
@@ -631,9 +1269,17 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: NL | 🇳🇱NL_6|1.2MB/s
+- name: NL | 🇳🇱NL_2|1.3MB/s
+  password: None
   port: 9002
-  server: 84.17.47.146
+  server: 84.17.47.125
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: NL | 🇳🇱NL_4|1.7MB/s
+  port: 9002
+  server: 84.17.47.148
   skip-cert-verify: true
   tls: true
   type: http
@@ -644,13 +1290,27 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- name: RO | 🇷🇴RO_6|2.1MB/s
-  password: None
+- name: RO | 🇷🇴RO_4|1.4MB/s
   port: 9002
-  server: 193.176.84.23
+  server: 193.176.84.20
   skip-cert-verify: true
   tls: true
   type: http
+  udp: true
+- name: RO | 🇷🇴RO_2|661KB/s
+  port: 9002
+  server: 193.176.84.17
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US | [2133ms] 🇺🇸US_17|303KB/s|B007-260618 [01d0e53e85
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+  port: 8882
+  server: 15.204.233.41
+  sub_tag: B007-260618
+  type: ss
   udp: true
 - name: RO | 🇷🇴RO_7|1.2MB/s
   port: 9002
@@ -659,16 +1319,17 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: RO | 🇷🇴RO_8|556KB/s
+- name: RO | 🇷🇴RO_6|2.1MB/s
+  password: None
   port: 9002
-  server: 193.176.84.32
+  server: 193.176.84.23
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: RO | 🇷🇴RO_2|661KB/s
+- name: RO | 🇷🇴RO_1|687KB/s
   port: 9002
-  server: 193.176.84.17
+  server: 193.176.84.35
   skip-cert-verify: true
   tls: true
   type: http
@@ -681,6 +1342,13 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: RO | 🇷🇴RO_8|556KB/s
+  port: 9002
+  server: 193.176.84.32
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: RO | 🇷🇴RO_9|1.5MB/s
   port: 9002
   server: 193.176.84.39
@@ -688,33 +1356,22 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: RO | 🇷🇴RO_1|687KB/s
-  port: 9002
-  server: 193.176.84.35
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: RO | 🇷🇴RO_3|2.0MB/s
-  port: 9002
-  server: 193.176.84.25
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: RO | 🇷🇴RO_4|1.4MB/s
-  port: 9002
-  server: 193.176.84.20
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US | 🇺🇸US_119|151KB/s|B007-260618 [928536ce25d0]
+- name: US | US 🇺🇸 | @Raydikalx | 90D4F2
   type: ss
-  server: 15.204.247.206
-  port: 4444
-  cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
+  server: 67.220.73.247
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: DGjtV63aPW3E
+- name: US | [OpenRay] 🌐XX-625
+  type: vless
+  server: support.zoom.us
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
 - name: US | 🇹🇭TH_16|227KB/s|M003-260806 [129c23e0430d]
   type: vless
   server: 13.227.65.121
@@ -726,14 +1383,120 @@ proxies:
     path: /zaya
     headers:
       Host: d18hybc8il36ui.cloudfront.net
-- name: CA | CA 🇨🇦 | @Raydikalx | 4BA3A6
+- name: RO | 🇷🇴RO_3|2.0MB/s
+  port: 9002
+  server: 193.176.84.25
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US | 🇺🇸US_198|852KB/s|A004-260618 [a7437def4eee]
+  type: ss
+  server: 15.204.246.111
+  port: 5498
+  cipher: aes-256-gcm
+  password: lGqs95QkFHo2NV
+- name: US | 🇺🇸 United States 150
+  type: ss
+  server: 15.204.246.107
+  port: 8888
+  cipher: aes-256-gcm
+  password: Y6R9pAtvxxzmGC
+  udp: true
+- name: CA | 🇨🇦[www.v2nodes.com] ss-CA-1559...
+  type: ss
+  server: 51.222.141.125
+  port: 445
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+- name: US | [OpenRay] 🇬🇧GB-11
+  type: ss
+  server: 136.148.77.250
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: 'CA | 🇺🇸 United States, Redwood City | [BL] #27'
   type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.105
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- client-fingerprint: firefox
+  name: NL | vless-2063299281
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY
+    short-id: ba2a3dce62b99092
+  server: 13.141.51.2
+  servername: 04535dt.us8.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- cipher: aes-256-gcm
+  name: US | [1069ms] shadowsocks-1827146718
+  password: FoOiGlkAA9yPEGP
+  port: 7307
+  server: 15.204.246.132
+  type: ss
+  udp: true
+- name: US | US 🇺🇸 | @Raydikalx | 0EC4B2
+  type: ss
+  server: 38.128.66.32
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | US 🇺🇸 | @Raydikalx | 245362
+  type: ss
+  server: 38.121.43.231
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: US | vless-2159042318
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  server: 45.144.112.55
+  servername: yahoo.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+- name: US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
+  type: vless
+  server: 159.112.235.52
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  network: ws
+  tls: true
+  servername: site.check-looks.space
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: US | 🇺🇸 美国 (United States) 19 R55
+  server: 5.34.178.120
+  port: 443
+  udp: true
+  type: vless
+  uuid: 23b848b7-93e5-4d96-b36d-ed704912e5b7
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 4RaNuv9yehmcfpdzvRxCWWzEWERWzZSIHqcgg3l35Cw
+    short-id: e16bbf1a5bee2321
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 - name: IR | 🇩🇪DE_148|354KB/s|B007-260618 [58491b3a82cd]
   type: vless
   server: 45.131.4.255
@@ -747,155 +1510,233 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: NL | [OpenRay] 🇱🇺LU-1
+- name: US | US 🇺🇸 | @Raydikalx | 73736F
+  type: ss
+  server: 172.111.38.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: US | vless-2078010062
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 38.91.101.196
+  servername: cloudflare.com
+  tls: true
   type: vless
-  server: 188.42.145.7
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: US | US 🇺🇸 | @Raydikalx | 166808
+  type: vmess
+  server: 84.17.41.2
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  network: tcp
+  servername: www.91334565.xyz
+- name: CA | shadowsocks-1827147869
+  type: ss
+  server: 51.79.64.198
+  port: 8119
+  cipher: aes-256-gcm
+  password: cdBIDV42DCwnfIN
+- name: IR | 🇺🇸 United States, St Louis (Downtown) | [BL]
+  type: vmess
+  server: 45.131.4.255
   port: 8443
-  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
   network: ws
   tls: true
-  servername: speed.dulacloud.store
-  client-fingerprint: chrome
+  servername: v2ray1.dozapp.xyz
   ws-opts:
-    path: /dula?Telegram-WangCai2
+    path: /lMnsZUN4/?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
-      Host: speed.dulacloud.store
-- name: US | 🇸🇬 Singapore, Singapore (Somapah) | 🌐 | [BL]
-  type: vless
-  server: 141.193.213.20
-  port: 8443
-  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
-  network: ws
-  tls: true
-  servername: speed.dulacloud.store
-  client-fingerprint: ios
-  ws-opts:
-    path: /dula
-    headers:
-      Host: speed.dulacloud.store
-- name: DE | 🇩🇪 德国 | DEU
-  type: vless
-  server: 5.175.141.7
-  port: 8443
-  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
-  network: ws
-  tls: true
-  servername: speed.dulacloud.store
-  client-fingerprint: chrome
-  ws-opts:
-    path: /dula?Telegram-WangCai2
-    headers:
-      Host: speed.dulacloud.store
-- name: GB | 🇸🇬SG_60|205KB/s|M003-260806 [9d4ded97aff5]
-  type: vless
-  server: 164.38.155.7
-  port: 8443
-  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
-  network: ws
-  tls: true
-  servername: speed.dulacloud.store
-  client-fingerprint: chrome
-  ws-opts:
-    path: /dula?Telegram-WangCai2
-    headers:
-      Host: speed.dulacloud.store
+      Host: v2ray1.dozapp.xyz
 proxy-groups:
 - name: 1D 普通兜底
   type: select
   proxies:
-  - US | 🇺🇸 United States 004
-  - US | US 🇺🇸 | @Raydikalx | BBBCFF
-  - US | US 🇺🇸 | @Raydikalx | 96E9C3
+  - US | 🇺🇸 United States 002
   - US | US 🇺🇸 | @Raydikalx | D9415D
-  - US | US 🇺🇸 | @Raydikalx | 9E759D
+  - US | US 🇺🇸 | @Raydikalx | 26A368
   - US | US 🇺🇸 | @Raydikalx | AD3647
-  - US | US 🇺🇸 | @Raydikalx | 943FAE
-  - US | US 🇺🇸 | @Raydikalx | 4A4A80
-  - US | US 🇺🇸 | @Raydikalx | 2314F7
-  - CA | CA 🇨🇦 | @Raydikalx | 810F88
-  - CA | CA 🇨🇦 | @Raydikalx | A7D452
-  - US | US 🇺🇸 | @Raydikalx | 245362
-  - US | US 🇺🇸 | @Raydikalx | A7F09C
-  - US | US 🇺🇸 | @Raydikalx | 6AB77E
-  - US | US 🇺🇸 | @Raydikalx | C6B1E2
-  - US | US 🇺🇸 | @Raydikalx | BA43A3
-  - US | US 🇺🇸 | @Raydikalx | AFF520
-  - US | 🇺🇸 美国 (United States) 02 R50
-  - US | US 🇺🇸 | @Raydikalx | 90D4F2
-  - US | 🇺🇸 美国 (United States) 01 R49
-  - US | US 🇺🇸 | @Raydikalx | A5832D
-  - US | US 🇺🇸 | @Raydikalx | B9D01B
-  - US | US 🇺🇸 | @Raydikalx | 3492A7
-  - US | US 🇺🇸 | @Raydikalx | 572B79
-  - US | US 🇺🇸 | @Raydikalx | 0EC4B2
+  - US | vmess-2073981813
+  - US | US 🇺🇸 | @Raydikalx | 9E759D
+  - US | US 🇺🇸 | @Raydikalx | BBBCFF
+  - US | shadowsocks-1827146529
+  - US | US 🇺🇸 | @Raydikalx | 96E9C3
+  - US | 🇺🇸 美国 (United States) 10 R49
+  - US | vmess-1958678637
+  - US | [OpenRay] 🇺🇸US-513
+  - US | shadowsocks-2072374957
+  - US | 🇺🇸 United States 088
+  - US | shadowsocks-1827147700
+  - US | 🇺🇸 United States 009
+  - US | [372ms] 🇺🇸US_22|126KB/s|M003-260806 [22a28303568
+  - CA | [459ms] shadowsocks-2049963431
+  - US | shadowsocks-1959021490
+  - US | shadowsocks-1875022992
+  - US | [321ms] shadowsocks-1959022485
   - US | US 🇺🇸 | @Raydikalx | 089D0B
+  - US | US 🇺🇸 | @Raydikalx | 29E163
+  - US | US 🇺🇸 | @Raydikalx | A7F09C
   - US | US 🇺🇸 | @Raydikalx | 82C99B
-  - ES | 🇫🇷FR_99|3.6MB/s|M003-260806 [89b31f8adf77]
-  - ES | 🇫🇷FR_90|2.4MB/s|B006-260618 [6df4e248b9c2]
-  - US | US 🇺🇸 | @Raydikalx | 7BB59B
   - US | US 🇺🇸 | @Raydikalx | 8E071B
-  - US | US 🇺🇸 | @Raydikalx | 68C2B0
-  - US | US 🇺🇸 | @Raydikalx | 5312D2
+  - US | US 🇺🇸 | @Raydikalx | C441ED
+  - US | 🇺🇸US_89|953KB/s|B007-260618 [94a4682d5bc1]
+  - US | vmess-1977007549
+  - US | vmess-2070763240
+  - US | vmess-2005609812
+  - US | vmess-2005631492
+  - CA | shadowsocks-1827964140
+  - US | vmess-2070763241
+  - US | US 🇺🇸 | @Raydikalx | 31EAE9
+  - US | vmess-2075847946
+  - US | vmess-1973548005
+  - US | shadowsocks-1875022941
+  - US | [418ms] vmess-2078096805
+  - CA | CA 🇨🇦 | @Raydikalx | 0EC88D
+  - US | US 🇺🇸 | @Raydikalx | DED924
+  - CA | 🇺🇸 United States, Redwood City | [BL]
+  - 'CA | 🇺🇸 United States, Redwood City | [BL] #2'
+  - CA | CA 🇨🇦 | @Raydikalx | 5A302E
+  - US | shadowsocks-1959070401
+  - US | vmess-1977007535
+  - US | vmess-1973547984
+  - 'CA | 🇺🇸 United States, Redwood City | [BL] #3'
+  - 'CA | 🇺🇸 United States, Redwood City | [BL] #4'
+  - US | 🇺🇸US_33|105KB/s|R002-260618 [2043b2569216]
+  - CA | shadowsocks-1827147479
+  - 'CA | 🇺🇸 United States, Redwood City | [BL] #5'
+  - US | US 🇺🇸 | @Raydikalx | 6AB77E
+  - 'CA | 🇺🇸 United States, Redwood City | [BL] #6'
+  - 'CA | 🇺🇸 United States, Redwood City | [BL] #7'
+  - 'CA | 🇺🇸 United States, Redwood City | [BL] #8'
+  - 'CA | 🇺🇸 United States, Redwood City | [BL] #9'
+  - CA | vless-2070516893
+  - 'CA | 🇺🇸 United States, Redwood City | [BL] #10'
+  - 'CA | 🇺🇸 United States, Redwood City | [BL] #11'
+  - 'CA | 🇺🇸 United States, Redwood City | [BL] #12'
+  - 'CA | 🇺🇸 United States, Redwood City | [BL] #13'
+  - 'CA | 🇺🇸 United States, Redwood City | [BL] #14'
+  - US | vmess-2098490645
+  - US | vmess-2052945873
+  - US | shadowsocks-1959048522
+  - US | vmess-1973547999
+  - 'CA | 🇺🇸 United States, Redwood City | [BL] #15'
+  - US | US 🇺🇸 | @Raydikalx | 8E1F6F
+  - 'CA | 🇺🇸 United States, Redwood City | [BL] #16'
+  - US | US 🇺🇸 | @Raydikalx | 3AFA33
+  - US | vmess-1975435110
+  - US | vmess-2016396564
+  - 'CA | 🇺🇸 United States, Redwood City | [BL] #17'
+  - US | US 🇺🇸 | @Raydikalx | 9A2303
+  - 'CA | 🇺🇸 United States, Redwood City | [BL] #18'
+  - CA | vless-2074188243
+  - 'CA | 🇺🇸 United States, Redwood City | [BL] #19'
+  - 'CA | 🇺🇸 United States, Redwood City | [BL] #20'
+  - US | US 🇺🇸 | @Raydikalx | 3C790D
+  - US | vmess-1973548000
+  - 'CA | 🇺🇸 United States, Redwood City | [BL] #21'
+  - US | vmess-2150011993
+  - 'CA | 🇺🇸 United States, Redwood City | [BL] #22'
+  - CA | [977ms] shadowsocks-1827147187
+  - 'CA | 🇺🇸 United States, Redwood City | [BL] #23'
+  - 'CA | 🇺🇸 United States, Redwood City | [BL] #24'
+  - US | US 🇺🇸 | @Raydikalx | 3492A7
+  - US | US 🇺🇸 | @Raydikalx | 6425CE
+  - US | vless-2155584816
+  - US | US 🇺🇸 | @Raydikalx | 7BB59B
+  - US | shadowsocks-1959071399
+  - US | US 🇺🇸 | @Raydikalx | C9207D
+  - US | US 🇺🇸 | @Raydikalx | 64D2F8
+  - 'CA | 🇺🇸 United States, Redwood City | [BL] #25'
+  - US | US 🇺🇸 | @Raydikalx | 1B1316
+  - US | US 🇺🇸 | @Raydikalx | FC978E
   - US | US 🇺🇸 | @Raydikalx | FA8862
-  - US | US 🇺🇸 | @Raydikalx | 2B9AEB
-  - US | US 🇺🇸 | @Raydikalx | 072F29
-  - ES | 🇫🇷FR_102|691KB/s|M003-260806 [3fd9ac13ed2b]
-  - US | US 🇺🇸 | @Raydikalx | A8D213
-  - US | US 🇺🇸 | @Raydikalx | 902E01
-  - US | US 🇺🇸 | @Raydikalx | DB6C8A
-  - US | US 🇺🇸 | @Raydikalx | 882A7F
-  - US | US 🇺🇸 | @Raydikalx | 457A0D
-  - US | US 🇺🇸 | @Raydikalx | 674F39
-  - US | US 🇺🇸 | @Raydikalx | 6F0B17
-  - US | US 🇺🇸 | @Raydikalx | AD2F7C
-  - US | 🇺🇸 美国 (United States) 06
-  - US | US 🇺🇸 | @Raydikalx | B4FC38
-  - US | US 🇺🇸 | @Raydikalx | DFD1D5
-  - US | US 🇺🇸 | @Raydikalx | 700118
-  - US | US 🇺🇸 | @Raydikalx | A9A7A4
-  - US | 🇺🇸 美国 (United States) 12
-  - US | 🇺🇸 美国 (United States) 26 R46
-  - US | US 🇺🇸 | @Raydikalx | 6DB3A4
+  - US | vless-2008695006
+  - 'CA | 🇺🇸 United States, Redwood City | [BL] #26'
+  - US | US 🇺🇸 | @Raydikalx | 572B79
+  - US | vless-2008695914
+  - US | US 🇺🇸 | @Raydikalx | B9D01B
+  - US | vmess-1975435102
+  - US | US 🇺🇸 | @Raydikalx | 1541BE
+  - US | US 🇺🇸 | @Raydikalx | 638286
+  - US | 🇺🇸 United States 180
+  - US | vmess-2101639674
+  - US | [OpenRay] 🇺🇸US-82
+  - US | vmess-1973560021
+  - US | vless-2076314118
+  - US | US 🇺🇸 | @Raydikalx | 275DD2
   - US | US 🇺🇸 | @Raydikalx | 983667
+  - US | vmess-2155456350
+  - US | vmess-1985689480
+  - US | US 🇺🇸 | @Raydikalx | 66526B
+  - US | US 🇺🇸 | @Raydikalx | DFD1D5
   - US | US 🇺🇸 | @Raydikalx | 826BF5
-  - US | US 🇺🇸 | @Raydikalx | 867ED3
+  - US | 🇺🇸 美国 (United States) 03
+  - US | 🇺🇸 美国 (United States) 12 R44
   - US | US 🇺🇸 | @Raydikalx | E2EDF3
-  - US | US 🇺🇸 | @Raydikalx | 2A207C
+  - US | 🇺🇸 United States 210
   - US | US 🇺🇸 | @Raydikalx | C86ABA
-  - US | 🇺🇸 United States 204
-  - US | US 🇺🇸 | @Raydikalx | D3ABDB
-  - US | US 🇺🇸 | @Raydikalx | 42BF00
+  - EG | shadowsocks-2169828292
+  - CA | 🇨🇦[www.v2nodes.com] ss-CA-1546...
+  - US | US 🇺🇸 | @Raydikalx | 4D6F71
   - US | US 🇺🇸 | @Raydikalx | 481678
-  - US | US 🇺🇸 | @Raydikalx | 043EA8
-  - US | US 🇺🇸 | @Raydikalx | 723EDE
-  - US | 🇺🇸 美国 (United States) 16 R50
+  - US | US 🇺🇸 | @Raydikalx | B5E24A
+  - US | US 🇺🇸 | @Raydikalx | A042B1
+  - US | 🇺🇸 美国 (United States) 01 R50
   - US | 🇺🇸US_1|2.1MB/s
-  - NL | 🇺🇸 美国 (United States) 19 R44
+  - US | US 🇺🇸 | @Raydikalx | A46964
   - GB | vless-2072377524
+  - LV | vmess-2169787312
+  - LV | vmess-2169787319
+  - US | vmess-2075891893
   - NL | 🇳🇱NL_7|860KB/s
-  - NL | 🇳🇱NL_2|1.3MB/s
   - NL | 🇳🇱NL_1|1.1MB/s
-  - NL | 🇳🇱NL_4|1.7MB/s
+  - NL | 🇳🇱NL_6|1.2MB/s
   - NL | 🇳🇱NL_3|748KB/s
   - NL | 🇳🇱NL_5|1.1MB/s
-  - NL | 🇳🇱NL_6|1.2MB/s
+  - NL | 🇳🇱NL_2|1.3MB/s
+  - NL | 🇳🇱NL_4|1.7MB/s
   - PT | 🇵🇹PT_1|2.2MB/s
-  - RO | 🇷🇴RO_6|2.1MB/s
-  - RO | 🇷🇴RO_7|1.2MB/s
-  - RO | 🇷🇴RO_8|556KB/s
-  - RO | 🇷🇴RO_2|661KB/s
-  - RO | 🇷🇴RO_5|733KB/s
-  - RO | 🇷🇴RO_9|1.5MB/s
-  - RO | 🇷🇴RO_1|687KB/s
-  - RO | 🇷🇴RO_3|2.0MB/s
   - RO | 🇷🇴RO_4|1.4MB/s
-  - US | 🇺🇸US_119|151KB/s|B007-260618 [928536ce25d0]
+  - RO | 🇷🇴RO_2|661KB/s
+  - US | [2133ms] 🇺🇸US_17|303KB/s|B007-260618 [01d0e53e85
+  - RO | 🇷🇴RO_7|1.2MB/s
+  - RO | 🇷🇴RO_6|2.1MB/s
+  - RO | 🇷🇴RO_1|687KB/s
+  - RO | 🇷🇴RO_5|733KB/s
+  - RO | 🇷🇴RO_8|556KB/s
+  - RO | 🇷🇴RO_9|1.5MB/s
+  - US | US 🇺🇸 | @Raydikalx | 90D4F2
+  - US | [OpenRay] 🌐XX-625
   - US | 🇹🇭TH_16|227KB/s|M003-260806 [129c23e0430d]
-  - CA | CA 🇨🇦 | @Raydikalx | 4BA3A6
+  - RO | 🇷🇴RO_3|2.0MB/s
+  - US | 🇺🇸US_198|852KB/s|A004-260618 [a7437def4eee]
+  - US | 🇺🇸 United States 150
+  - CA | 🇨🇦[www.v2nodes.com] ss-CA-1559...
+  - US | [OpenRay] 🇬🇧GB-11
+  - 'CA | 🇺🇸 United States, Redwood City | [BL] #27'
+  - NL | vless-2063299281
+  - US | [1069ms] shadowsocks-1827146718
+  - US | US 🇺🇸 | @Raydikalx | 0EC4B2
+  - US | US 🇺🇸 | @Raydikalx | 245362
+  - US | vless-2159042318
+  - US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
+  - US | 🇺🇸 美国 (United States) 19 R55
   - IR | 🇩🇪DE_148|354KB/s|B007-260618 [58491b3a82cd]
-  - NL | [OpenRay] 🇱🇺LU-1
-  - US | 🇸🇬 Singapore, Singapore (Somapah) | 🌐 | [BL]
-  - DE | 🇩🇪 德国 | DEU
-  - GB | 🇸🇬SG_60|205KB/s|M003-260806 [9d4ded97aff5]
+  - US | US 🇺🇸 | @Raydikalx | 73736F
+  - US | vless-2078010062
+  - US | US 🇺🇸 | @Raydikalx | 166808
+  - CA | shadowsocks-1827147869
+  - IR | 🇺🇸 United States, St Louis (Downtown) | [BL]
 rules:
 - MATCH,1D 普通兜底

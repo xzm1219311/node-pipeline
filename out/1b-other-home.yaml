@@ -12,24 +12,10 @@ proxies:
   type: vless
   udp: true
   uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
-- name: AE | [OpenRay] 🇦🇪AE-5
-  type: vless
-  server: 185.225.195.7
-  port: 8443
-  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
-  network: ws
-  tls: true
-  servername: speed.dulacloud.store
-  client-fingerprint: chrome
-  ws-opts:
-    path: /dula?Telegram-WangCai2
-    headers:
-      Host: speed.dulacloud.store
 proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
   proxies:
   - HK | vless-2167232309
-  - AE | [OpenRay] 🇦🇪AE-5
 rules:
 - MATCH,1B 其他国家家宽+原生

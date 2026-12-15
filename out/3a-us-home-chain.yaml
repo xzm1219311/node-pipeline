@@ -36,29 +36,22 @@ proxies:
   type: vless
   udp: true
   uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
-- name: US | 🇫🇷FR_120|686KB/s|B004-260618 [01411208eccf]
-  type: vless
-  server: www.hcaptcha.com
-  port: 80
-  uuid: d2a90ced-5cca-485a-8d25-f3ae38049151
-  network: ws
-  ws-opts:
-    path: /PRqCczzbfWhvkKK6
-    headers:
-      Host: worker3.xoxid22463.workers.dev
-- name: US | US 🇺🇸 | @Raydikalx | C4BF9B
-  type: vmess
-  server: 216.122.186.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
+- client-fingerprint: firefox
+  name: US | vless-2169260287
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4
+    short-id: bec997b2f7
+  server: 5.161.16.83
+  servername: www.oracle.com
   tls: true
-  servername: xmfhlpy.com
-- name: US | US 🇺🇸 | @Raydikalx | AB8442
+  type: vless
+  udp: true
+  uuid: d2147855-9cea-445e-9e04-16e29f5cdbdb
+- name: US | 🇺🇸 United States, Los Angeles | [BL]
   type: vmess
-  server: 216.122.186.24
+  server: 216.122.186.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -66,32 +59,36 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: US | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 8.6.112.0
-  port: 443
-  uuid: 320d3e8e-59d7-4389-90cf-da4a9be248bf
-  network: ws
-  tls: true
-  client-fingerprint: firefox
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.gogimi1942.workers.dev
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: US | vless-2115983736
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #2'
+  type: vmess
+  server: 68.67.199.150
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   network: tcp
-  port: 443
-  reality-opts: &id001
-    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
-    short-id: 472c65f5eb2cec18
-  server: 38.125.120.177
-  servername: www.apple.com
   tls: true
-  type: vless
-  udp: true
-  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
+  servername: xmfhlpy.com
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #3'
+  type: vmess
+  server: 68.67.199.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #4'
+  type: vmess
+  server: 216.122.186.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
 - client-fingerprint: safari
   flow: xtls-rprx-vision
   name: US | vless-2115983729
@@ -109,10 +106,12 @@ proxies:
   dialer-proxy: FRONT
 - client-fingerprint: safari
   flow: xtls-rprx-vision
-  name: 'US | vless-2115983736 #2'
+  name: US | vless-2115983736
   network: tcp
   port: 443
-  reality-opts: *id001
+  reality-opts:
+    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
+    short-id: 472c65f5eb2cec18
   server: 38.125.120.177
   servername: www.apple.com
   tls: true
@@ -120,7 +119,7 @@ proxies:
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
   dialer-proxy: FRONT
-- name: US | vless-2136521324
+- name: US | vless-2135168959
   network: tcp
   port: 443
   server: 154.36.141.5
@@ -154,49 +153,7 @@ proxies:
   type: trojan
   udp: true
   dialer-proxy: FRONT
-- name: US | 🇺🇸 美国 (United States) 07
-  server: 82.148.230.250
-  port: 443
-  udp: true
-  type: vless
-  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
-    short-id: 34d522eb873ccc55
-  servername: www.apple.com
-  client-fingerprint: firefox
-  dialer-proxy: FRONT
-- name: US | 🇺🇸 美国 (United States) 09
-  server: 82.148.230.249
-  port: 443
-  udp: true
-  type: vless
-  uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
-    short-id: ae003b493b7cb759
-  servername: www.apple.com
-  client-fingerprint: safari
-  dialer-proxy: FRONT
-- name: US | 🇺🇸 美国 (United States) 11
-  server: 38.76.150.25
-  port: 443
-  udp: true
-  type: vless
-  uuid: 8d87ed9f-5bca-4414-ad98-34ed9ffc7c21
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA
-    short-id: b55cf7eaff554a3d
-  servername: gateway.icloud.com
-  client-fingerprint: chrome
-  dialer-proxy: FRONT
-- name: US | 🇺🇸 美国 (United States) 17
+- name: US | 🇺🇸 美国 (United States) 04
   server: 154.9.249.77
   port: 20244
   udp: true
@@ -210,6 +167,41 @@ proxies:
     headers:
       Host: 154.9.249.77
   dialer-proxy: FRONT
+- name: US | 🇺🇸 美国 (United States) 05 R40
+  server: 173.249.207.201
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5d35fcae-4237-4793-a486-9d10288e2e88
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 0W0qZu1-eOksQDK3kM8pcea-UzJNR4hRBY0XkPLNy2E
+    short-id: d1c51c91c8878dc1
+  servername: aws.amazon.com
+  client-fingerprint: chrome
+  dialer-proxy: FRONT
+- name: US | 🇺🇸 美国 (United States) 16
+  server: 38.76.150.25
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8d87ed9f-5bca-4414-ad98-34ed9ffc7c21
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA
+    short-id: b55cf7eaff554a3d
+  servername: gateway.icloud.com
+  client-fingerprint: chrome
+  dialer-proxy: FRONT
+- name: US | US 🇺🇸 | @Raydikalx | 91CB74
+  type: ss
+  server: 142.214.215.218
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  dialer-proxy: FRONT
 proxy-groups:
 - name: FRONT
   type: url-test
@@ -219,22 +211,22 @@ proxy-groups:
   - HK | vmess-2168967990
   - HK | vmess-2168967984
   - HK | vless-2167232309
-  - US | 🇫🇷FR_120|686KB/s|B004-260618 [01411208eccf]
-  - US | US 🇺🇸 | @Raydikalx | C4BF9B
-  - US | US 🇺🇸 | @Raydikalx | AB8442
-  - US | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  - US | vless-2115983736
+  - US | vless-2169260287
+  - US | 🇺🇸 United States, Los Angeles | [BL]
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #2'
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #3'
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #4'
 - name: 3A 美国家宽硬骨头(链式)
   type: select
   proxies:
   - US | vless-2115983729
-  - 'US | vless-2115983736 #2'
-  - US | vless-2136521324
+  - US | vless-2115983736
+  - US | vless-2135168959
   - US | vless-2165841727
   - US | trojan-2166432537
-  - US | 🇺🇸 美国 (United States) 07
-  - US | 🇺🇸 美国 (United States) 09
-  - US | 🇺🇸 美国 (United States) 11
-  - US | 🇺🇸 美国 (United States) 17
+  - US | 🇺🇸 美国 (United States) 04
+  - US | 🇺🇸 美国 (United States) 05 R40
+  - US | 🇺🇸 美国 (United States) 16
+  - US | US 🇺🇸 | @Raydikalx | 91CB74
 rules:
 - MATCH,3A 美国家宽硬骨头(链式)

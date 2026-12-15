@@ -1,27 +1,20 @@
 proxies:
-- name: US | 🇫🇷FR_120|686KB/s|B004-260618 [01411208eccf]
-  type: vless
-  server: www.hcaptcha.com
-  port: 80
-  uuid: d2a90ced-5cca-485a-8d25-f3ae38049151
-  network: ws
-  ws-opts:
-    path: /PRqCczzbfWhvkKK6
-    headers:
-      Host: worker3.xoxid22463.workers.dev
-- name: US | US 🇺🇸 | @Raydikalx | C4BF9B
-  type: vmess
-  server: 216.122.186.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
+- client-fingerprint: firefox
+  name: US | vless-2169260287
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4
+    short-id: bec997b2f7
+  server: 5.161.16.83
+  servername: www.oracle.com
   tls: true
-  servername: xmfhlpy.com
-- name: US | US 🇺🇸 | @Raydikalx | AB8442
+  type: vless
+  udp: true
+  uuid: d2147855-9cea-445e-9e04-16e29f5cdbdb
+- name: US | 🇺🇸 United States, Los Angeles | [BL]
   type: vmess
-  server: 216.122.186.24
+  server: 216.122.186.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -29,18 +22,242 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: US | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 8.6.112.0
-  port: 443
-  uuid: 320d3e8e-59d7-4389-90cf-da4a9be248bf
-  network: ws
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #2'
+  type: vmess
+  server: 68.67.199.150
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
   tls: true
-  client-fingerprint: firefox
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.gogimi1942.workers.dev
+  servername: xmfhlpy.com
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #3'
+  type: vmess
+  server: 68.67.199.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #4'
+  type: vmess
+  server: 216.122.186.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #5'
+  type: vmess
+  server: 216.122.186.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #6'
+  type: vmess
+  server: 68.67.199.105
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #7'
+  type: vmess
+  server: 68.67.199.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #8'
+  type: vmess
+  server: 68.67.199.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #9'
+  type: vmess
+  server: 68.67.199.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #10'
+  type: vmess
+  server: 68.67.199.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: US | 🇺🇸 United States, Los Angeles | 🌐 | [BL]
+  type: vmess
+  server: 68.67.199.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #11'
+  type: vmess
+  server: 68.67.199.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #12'
+  type: vmess
+  server: 68.67.199.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #13'
+  type: vmess
+  server: 216.122.186.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #14'
+  type: vmess
+  server: 68.67.199.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #15'
+  type: vmess
+  server: 68.67.199.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #16'
+  type: vmess
+  server: 68.67.199.134
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #17'
+  type: vmess
+  server: 68.67.199.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #18'
+  type: vmess
+  server: 216.122.186.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #19'
+  type: vmess
+  server: 216.122.186.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #20'
+  type: vmess
+  server: 68.67.199.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #21'
+  type: vmess
+  server: 68.67.199.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #22'
+  type: vmess
+  server: 68.67.199.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #23'
+  type: vmess
+  server: 68.67.199.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: US | US 🇺🇸 | @Raydikalx | 91CB74
+  type: ss
+  server: 142.214.215.218
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - client-fingerprint: safari
   flow: xtls-rprx-vision
   name: US | vless-2115983736
@@ -55,59 +272,54 @@ proxies:
   type: vless
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-- name: US | 🇺🇸 美国 (United States) 09
-  server: 82.148.230.249
-  port: 443
+- name: US | 🇺🇸 美国 (United States) 11 R52
+  server: 216.122.186.44
+  port: 1270
   udp: true
-  type: vless
-  uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
-    short-id: ae003b493b7cb759
-  servername: www.apple.com
-  client-fingerprint: safari
-- name: US | 🇺🇸 美国 (United States) 08
-  server: 198.46.187.31
-  port: 52001
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: CA | 🇺🇸 美国 (United States) 20
+  server: sync.lvregina.top
+  port: 34433
   udp: true
-  type: vless
-  uuid: 408f08d0-898a-43ab-80b8-574c739ecfb1
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: BlGA_6mnhd_yhrrlaD48mnFsp4oZaI-TCC1RNoYSuis
-    short-id: ef48b69e71f89afb
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: US | 🇺🇸 美国 (United States) 07
-  server: 82.148.230.250
-  port: 443
+  type: hysteria2
+  password: ZdckBHkteo9SFxcbcz7dVPw1
+  sni: sync.lvregina.top
+  skip-cert-verify: false
+- name: US | 🇺🇸 美国 (United States) 15
+  server: 107.172.3.234
+  port: 8443
   udp: true
-  type: vless
-  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
-    short-id: 34d522eb873ccc55
-  servername: www.apple.com
-  client-fingerprint: firefox
-- name: US | US 🇺🇸 | @Raydikalx | 0EDE11
-  type: vless
-  server: 23.238.110.6
-  port: 443
-  uuid: 052ff513-0ecd-42cd-b724-190fb42c67b4
-  network: tcp
-  tls: true
-  servername: apple.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1_CSS7nA3U8kSSv58ByLZ00QiWviEabgHdH6KpjwBTs
-    short-id: b53f8b8c
-- name: US | 🇺🇸 美国 (United States) 11
+  type: vmess
+  uuid: f05aa8f7-2dea-41d8-abbe-425de0eca7dd
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /609f98eb5e487534
+    headers:
+      Host: 'null'
+- name: US | US 🇺🇸 | @Raydikalx | 5BEBFA
+  type: ss
+  server: 67.220.70.102
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: CA | [773ms] D🔴🇺🇸hos[🎮✈️]_dokng.com_f8b63979
+  password: Elysia20009=
+  port: 8001
+  server: disp.oxylabs.io
+  sub_tag: R002-260618
+  type: socks5
+  udp: true
+  username: user-disp_7bfce1e5
+  x-toolall-mihomo: true
+- name: US | 🇺🇸 美国 (United States) 16
   server: 38.76.150.25
   port: 443
   udp: true
@@ -120,28 +332,30 @@ proxies:
     short-id: b55cf7eaff554a3d
   servername: gateway.icloud.com
   client-fingerprint: chrome
-- client-fingerprint: firefox
-  name: US | vless-2165841727
-  network: tcp
-  port: 8443
+- name: US | 🇺🇸 美国 (United States) 14
+  server: 198.46.187.31
+  port: 52001
+  udp: true
+  type: vless
+  uuid: 408f08d0-898a-43ab-80b8-574c739ecfb1
+  flow: xtls-rprx-vision
+  tls: true
   reality-opts:
-    public-key: tpkG9f00gC7PB6wsxkFobYtbEN3bUpR5PQSxEUiTsgE
-    short-id: 304a7877c2a41265
-  server: 38.80.191.149
-  servername: www.tesla.com
+    public-key: BlGA_6mnhd_yhrrlaD48mnFsp4oZaI-TCC1RNoYSuis
+    short-id: ef48b69e71f89afb
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: US | vless-2135168959
+  network: tcp
+  port: 443
+  server: 154.36.141.5
+  servername: tt.hysenvedio.top
+  skip-cert-verify: false
   tls: true
   type: vless
   udp: true
-  uuid: f448f3c8-65c9-47eb-acbb-b4ab47efd5f3
-- name: US | trojan-2166432537
-  password: GangUs2026Tr0jan
-  port: 8444
-  server: 38.80.191.149
-  skip-cert-verify: true
-  sni: www.tesla.com
-  type: trojan
-  udp: true
-- name: US | 🇺🇸 美国 (United States) 17
+  uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
+- name: US | 🇺🇸 美国 (United States) 04
   server: 154.9.249.77
   port: 20244
   udp: true
@@ -154,6 +368,46 @@ proxies:
     path: /b085d8e6
     headers:
       Host: 154.9.249.77
+- name: US | 🇺🇸 美国 (United States) 02
+  server: 23.238.110.6
+  port: 443
+  udp: true
+  type: vless
+  uuid: 052ff513-0ecd-42cd-b724-190fb42c67b4
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 1_CSS7nA3U8kSSv58ByLZ00QiWviEabgHdH6KpjwBTs
+    short-id: b53f8b8c
+  servername: apple.com
+  client-fingerprint: chrome
+- name: US | trojan-2166432537
+  password: GangUs2026Tr0jan
+  port: 8444
+  server: 38.80.191.149
+  skip-cert-verify: true
+  sni: www.tesla.com
+  type: trojan
+  udp: true
+- name: US | 🇺🇸 美国 (United States) 05 R40
+  server: 173.249.207.201
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5d35fcae-4237-4793-a486-9d10288e2e88
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 0W0qZu1-eOksQDK3kM8pcea-UzJNR4hRBY0XkPLNy2E
+    short-id: d1c51c91c8878dc1
+  servername: aws.amazon.com
+  client-fingerprint: chrome
+- name: US | US 🇺🇸 | @Raydikalx | FFDA26
+  type: trojan
+  server: 107.174.218.92
+  port: 8443
+  password: dHv013vydkcElOjBP24jhj
+  sni: 107.174.218.92
 - alterId: 0
   cipher: auto
   name: US | vmess-2169236205
@@ -166,91 +420,32 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: random
-  name: NL | vless-2128912153
-  network: tcp
+- name: US | 🇺🇸 美国 (United States) 23 R44
+  server: xray-fqer2v7f-workspace-v5kuc1.cloady.io
   port: 443
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
-  server: 13.141.51.162
-  servername: 55661dt.nl9.hopnode.icu
-  tls: true
+  udp: true
   type: vless
-  udp: true
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: US | vless-2115983729
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
-    short-id: 93923204863bd5bd
-  server: 154.40.137.87
-  servername: www.apple.com
+  uuid: 04716e85-9051-f320-8d18-a6e4396b80ac
   tls: true
-  type: vless
-  udp: true
-  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
-- name: US | 🇺🇸 美国 (United States) 28
-  server: guanwang.awsno.com
-  port: 443
-  udp: true
-  type: vmess
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: guanwang.awsno.com
+  servername: xray-fqer2v7f-workspace-v5kuc1.cloady.io
   skip-cert-verify: false
+  client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: TR | vless-2157337722
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
-  server: 188.132.174.106
-  servername: 6eceedt.tr2.safetunn.shop
-  tls: true
+    path: /ffeb22b7540ede98
+- name: US | 🇩🇪 Germany, Nuremberg (West) | [BL]
   type: vless
-  udp: true
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-- name: US | 🇺🇸US_307|145KB/s|K001-260618 [10c902201208]
-  type: vmess
-  server: 104.24.200.94
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
+  server: lay-prairie-corporation-lines.trycloudflare.com
+  port: 443
+  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
   network: ws
   tls: true
-  servername: v2ray1.dozapp.xyz
+  servername: lay-prairie-corporation-lines.trycloudflare.com
+  client-fingerprint: chrome
   ws-opts:
-    path: /lMnsZUN4/
+    path: /AXiiovrXQp
     headers:
-      Host: v2ray1.dozapp.xyz
-- name: US | 🇺🇸US_291|85KB/s|M003-260806 [ae7cc747b804]
-  type: vmess
-  server: 188.114.99.137
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
+      Host: ''
 - alterId: 0
   cipher: auto
   name: HK | vmess-2168967990
@@ -263,16 +458,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: US | vless-2136521324
-  network: tcp
-  port: 443
-  server: 154.36.141.5
-  servername: tt.hysenvedio.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
 - alterId: 0
   cipher: auto
   name: HK | vmess-2168967984
@@ -285,29 +470,9 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: US | 🇺🇸 美国 (United States) 27
-  server: 184.174.69.147
-  port: 48048
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: FDKQkKoUQwkcm4V4ysPLL894ZVevZujsBSw8iTzyRpdngc86FMNbWH18knxqgUJfRCTYMVZSSutTYYKTzjgfxttmLiACttBy
-- name: US | [OpenRay] 🌐XX-105
+- name: US | [OpenRay] 🌐XX-90
   type: vless
-  server: 104.17.169.13
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: unsafe
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: CA | 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  type: vless
-  server: 188.114.97.6
+  server: 104.16.0.1
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
@@ -318,19 +483,27 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: US | [OpenRay] 🌐XX-475
+- name: US | [OpenRay] 🌐XX-46
   type: vless
-  server: 104.16.10.63
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  server: 172.67.66.177
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   network: ws
-  tls: true
-  servername: jp3.yohototo.top
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | [OpenRay] 🇺🇸US-263
+  type: vless
+  server: 199.181.197.1
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
   client-fingerprint: chrome
   ws-opts:
-    path: /tyxyws
+    path: /
     headers:
-      Host: jp3.yohototo.top
+      Host: free.nadun.store
 - name: US | [OpenRay] 🌐XX-476
   type: vless
   server: 104.26.12.31
@@ -341,22 +514,29 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: US | 🇺🇸 美国 (United States) 30
-  server: 182.255.94.9
-  port: 443
-  udp: true
+- name: US | [OpenRay] 🌐XX-857
   type: vless
-  uuid: c9b3f02b-3d7f-4b69-b00f-7872c9608d5b
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 3cVOaCX8vwQzAlIy1L8-lwc01WCx2oaWvi06zI6gIiU
-    short-id: 19d8c94b5d362b3c
-  servername: gateway.icloud.com
-  client-fingerprint: random
-- name: US | [OpenRay] 🌐XX-222
+  server: 104.17.21.111
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | [OpenRay] 🌐XX-908
   type: vless
-  server: 172.64.154.211
+  server: 104.16.118.43
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | vless-2155243311
+  type: vless
+  server: 104.24.196.20
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   network: ws
@@ -384,23 +564,32 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: US | [OpenRay] 🇺🇸US-263
+- name: US | [OpenRay] 🌐XX-74
   type: vless
-  server: 199.181.197.1
+  server: 8.6.112.86
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   network: ws
-  client-fingerprint: chrome
   ws-opts:
     path: /
     headers:
       Host: free.nadun.store
-- name: US | [OpenRay] 🌐XX-953
+- name: DE | [OpenRay] 🌐XX-438
   type: vless
-  server: 172.67.68.157
+  server: miva.netvia.ir
+  port: 443
+  uuid: 4c687ae5-3a56-4269-950c-ea7306db566d
+  network: xhttp
+  tls: true
+  servername: nevra.netvia.ir
+  client-fingerprint: chrome
+- name: US | [OpenRay] 🌐XX-453
+  type: vless
+  server: 104.16.6.70
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   network: ws
+  client-fingerprint: chrome
   ws-opts:
     path: /
     headers:
@@ -415,9 +604,20 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: US | [OpenRay] 🌐XX-74
+- name: US | [OpenRay] 🌐XX-165
   type: vless
-  server: 8.6.112.86
+  server: 104.16.80.73
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | [OpenRay] 🌐XX-222
+  type: vless
+  server: 172.64.154.211
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   network: ws
@@ -425,34 +625,9 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: US | [OpenRay] 🌐XX-277
+- name: US | [OpenRay] 🌐XX-953
   type: vless
-  server: 104.27.0.1
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: firefox
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: US | [OpenRay] 🌐XX-62
-  type: vless
-  server: 104.24.0.1
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: US | [OpenRay] 🌐XX-46
-  type: vless
-  server: 172.67.66.177
+  server: 172.67.68.157
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   network: ws
@@ -460,15 +635,38 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: US | [OpenRay] 🌐XX-481
+- client-fingerprint: random
+  name: NL | vless-2128912153
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+  server: 13.141.51.162
+  servername: 55661dt.nl9.hopnode.icu
+  tls: true
   type: vless
-  server: 104.21.219.160
+  udp: true
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+- name: US | 🇱🇰[www.v2nodes.com] vless-LK-7...
+  type: vless
+  server: 104.16.148.244
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | 🇯🇵 Japan, Inzai (Otsuka) | [BL]
+  type: vless
+  server: 104.16.10.104
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
   tls: true
   servername: jp3.yohototo.top
-  client-fingerprint: unsafe
+  client-fingerprint: chrome
   ws-opts:
     path: /tyxyws
     headers:
@@ -486,89 +684,89 @@ proxies:
   type: vless
   udp: true
   uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
-- name: US | [OpenRay] 🌐XX-246
-  type: vless
-  server: 104.18.37.127
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: US | [1317ms] vless-2165089748
+  network: tcp
+  port: 23103
+  reality-opts:
+    public-key: 8DXCULqdASe-VnpQUvrlqiHUg6O272H0Xj3NUxmk1Qw
+    short-id: 68fe8b46be07cec2
+  server: 216.144.233.50
+  servername: www.bing.com
   tls: true
-  servername: jp3.yohototo.top
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: US | [OpenRay] 🌐XX-918
   type: vless
-  server: 104.19.33.25
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: unsafe
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: US | 🇹🇭TH_18|229KB/s|M003-260806 [9c3faf94b16d]
-  type: vless
-  server: 13.227.65.73
-  port: 80
-  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
-  network: ws
-  servername: d18hybc8il36ui.cloudfront.net
-  ws-opts:
-    path: /zaya
-    headers:
-      Host: d18hybc8il36ui.cloudfront.net
+  udp: true
+  uuid: 1b777abb-e104-408e-b2a0-db3a38f433e4
 proxy-groups:
 - name: 2 高速稳定
   type: select
   proxies:
-  - US | 🇫🇷FR_120|686KB/s|B004-260618 [01411208eccf]
-  - US | US 🇺🇸 | @Raydikalx | C4BF9B
-  - US | US 🇺🇸 | @Raydikalx | AB8442
-  - US | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
+  - US | vless-2169260287
+  - US | 🇺🇸 United States, Los Angeles | [BL]
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #2'
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #3'
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #4'
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #5'
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #6'
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #7'
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #8'
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #9'
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #10'
+  - US | 🇺🇸 United States, Los Angeles | 🌐 | [BL]
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #11'
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #12'
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #13'
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #14'
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #15'
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #16'
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #17'
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #18'
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #19'
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #20'
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #21'
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #22'
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #23'
+  - US | US 🇺🇸 | @Raydikalx | 91CB74
   - US | vless-2115983736
-  - US | 🇺🇸 美国 (United States) 09
-  - US | 🇺🇸 美国 (United States) 08
-  - US | 🇺🇸 美国 (United States) 07
-  - US | US 🇺🇸 | @Raydikalx | 0EDE11
-  - US | 🇺🇸 美国 (United States) 11
-  - US | vless-2165841727
+  - US | 🇺🇸 美国 (United States) 11 R52
+  - CA | 🇺🇸 美国 (United States) 20
+  - US | 🇺🇸 美国 (United States) 15
+  - US | US 🇺🇸 | @Raydikalx | 5BEBFA
+  - CA | [773ms] D🔴🇺🇸hos[🎮✈️]_dokng.com_f8b63979
+  - US | 🇺🇸 美国 (United States) 16
+  - US | 🇺🇸 美国 (United States) 14
+  - US | vless-2135168959
+  - US | 🇺🇸 美国 (United States) 04
+  - US | 🇺🇸 美国 (United States) 02
   - US | trojan-2166432537
-  - US | 🇺🇸 美国 (United States) 17
+  - US | 🇺🇸 美国 (United States) 05 R40
+  - US | US 🇺🇸 | @Raydikalx | FFDA26
   - US | vmess-2169236205
-  - NL | vless-2128912153
-  - US | vless-2115983729
-  - US | 🇺🇸 美国 (United States) 28
-  - TR | vless-2157337722
-  - US | 🇺🇸US_307|145KB/s|K001-260618 [10c902201208]
-  - US | 🇺🇸US_291|85KB/s|M003-260806 [ae7cc747b804]
+  - US | 🇺🇸 美国 (United States) 23 R44
+  - US | 🇩🇪 Germany, Nuremberg (West) | [BL]
   - HK | vmess-2168967990
-  - US | vless-2136521324
   - HK | vmess-2168967984
-  - US | 🇺🇸 美国 (United States) 27
-  - US | [OpenRay] 🌐XX-105
-  - CA | 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  - US | [OpenRay] 🌐XX-475
+  - US | [OpenRay] 🌐XX-90
+  - US | [OpenRay] 🌐XX-46
+  - US | [OpenRay] 🇺🇸US-263
   - US | [OpenRay] 🌐XX-476
-  - US | 🇺🇸 美国 (United States) 30
-  - US | [OpenRay] 🌐XX-222
+  - US | [OpenRay] 🌐XX-857
+  - US | [OpenRay] 🌐XX-908
+  - US | vless-2155243311
   - US | [OpenRay] 🌐XX-466
   - US | [OpenRay] 🌐XX-514
-  - US | [OpenRay] 🇺🇸US-263
-  - US | [OpenRay] 🌐XX-953
-  - US | [OpenRay] 🌐XX-545
   - US | [OpenRay] 🌐XX-74
-  - US | [OpenRay] 🌐XX-277
-  - US | [OpenRay] 🌐XX-62
-  - US | [OpenRay] 🌐XX-46
-  - US | [OpenRay] 🌐XX-481
+  - DE | [OpenRay] 🌐XX-438
+  - US | [OpenRay] 🌐XX-453
+  - US | [OpenRay] 🌐XX-545
+  - US | [OpenRay] 🌐XX-165
+  - US | [OpenRay] 🌐XX-222
+  - US | [OpenRay] 🌐XX-953
+  - NL | vless-2128912153
+  - US | 🇱🇰[www.v2nodes.com] vless-LK-7...
+  - US | 🇯🇵 Japan, Inzai (Otsuka) | [BL]
   - HK | vless-2167232309
-  - US | [OpenRay] 🌐XX-246
-  - US | [OpenRay] 🌐XX-918
-  - US | 🇹🇭TH_18|229KB/s|M003-260806 [9c3faf94b16d]
+  - US | [1317ms] vless-2165089748
 rules:
 - MATCH,2 高速稳定

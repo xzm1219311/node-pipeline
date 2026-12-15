@@ -36,29 +36,22 @@ proxies:
   type: vless
   udp: true
   uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
-- name: US | 🇫🇷FR_120|686KB/s|B004-260618 [01411208eccf]
-  type: vless
-  server: www.hcaptcha.com
-  port: 80
-  uuid: d2a90ced-5cca-485a-8d25-f3ae38049151
-  network: ws
-  ws-opts:
-    path: /PRqCczzbfWhvkKK6
-    headers:
-      Host: worker3.xoxid22463.workers.dev
-- name: US | US 🇺🇸 | @Raydikalx | C4BF9B
-  type: vmess
-  server: 216.122.186.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
+- client-fingerprint: firefox
+  name: US | vless-2169260287
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4
+    short-id: bec997b2f7
+  server: 5.161.16.83
+  servername: www.oracle.com
   tls: true
-  servername: xmfhlpy.com
-- name: US | US 🇺🇸 | @Raydikalx | AB8442
+  type: vless
+  udp: true
+  uuid: d2147855-9cea-445e-9e04-16e29f5cdbdb
+- name: US | 🇺🇸 United States, Los Angeles | [BL]
   type: vmess
-  server: 216.122.186.24
+  server: 216.122.186.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -66,32 +59,36 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: US | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 8.6.112.0
-  port: 443
-  uuid: 320d3e8e-59d7-4389-90cf-da4a9be248bf
-  network: ws
-  tls: true
-  client-fingerprint: firefox
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.gogimi1942.workers.dev
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: US | vless-2115983736
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #2'
+  type: vmess
+  server: 68.67.199.150
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   network: tcp
-  port: 443
-  reality-opts:
-    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
-    short-id: 472c65f5eb2cec18
-  server: 38.125.120.177
-  servername: www.apple.com
   tls: true
-  type: vless
-  udp: true
-  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
+  servername: xmfhlpy.com
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #3'
+  type: vmess
+  server: 68.67.199.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #4'
+  type: vmess
+  server: 216.122.186.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
 - client-fingerprint: firefox
   name: 'HK | vless-2167232309 #2'
   network: tcp
@@ -104,20 +101,6 @@ proxies:
   udp: true
   uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
   dialer-proxy: FRONT
-- name: AE | [OpenRay] 🇦🇪AE-5
-  type: vless
-  server: 185.225.195.7
-  port: 8443
-  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
-  network: ws
-  tls: true
-  servername: speed.dulacloud.store
-  client-fingerprint: chrome
-  ws-opts:
-    path: /dula?Telegram-WangCai2
-    headers:
-      Host: speed.dulacloud.store
-  dialer-proxy: FRONT
 proxy-groups:
 - name: FRONT
   type: url-test
@@ -127,15 +110,14 @@ proxy-groups:
   - HK | vmess-2168967990
   - HK | vmess-2168967984
   - HK | vless-2167232309
-  - US | 🇫🇷FR_120|686KB/s|B004-260618 [01411208eccf]
-  - US | US 🇺🇸 | @Raydikalx | C4BF9B
-  - US | US 🇺🇸 | @Raydikalx | AB8442
-  - US | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  - US | vless-2115983736
+  - US | vless-2169260287
+  - US | 🇺🇸 United States, Los Angeles | [BL]
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #2'
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #3'
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #4'
 - name: 3B 其他家宽硬骨头(链式)
   type: select
   proxies:
   - 'HK | vless-2167232309 #2'
-  - AE | [OpenRay] 🇦🇪AE-5
 rules:
 - MATCH,3B 其他家宽硬骨头(链式)
