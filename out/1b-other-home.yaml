@@ -33,20 +33,21 @@ proxies:
   type: vless
   udp: true
   uuid: 45e66283-51ea-4184-8104-bef27b73b989
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: RU | vless-2170759776
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-  server: 45.128.131.10
-  servername: rail-data.top
-  tls: true
-  type: vless
+- name: HK | 🇺🇸 美国 (United States) 57
+  server: us10.h1cloud.net
+  port: 25336
   udp: true
-  uuid: dc45b818-f610-40d2-8705-b719e37e0913
+  type: vless
+  uuid: eb49d7c0-b97f-470a-86eb-323587467980
+  tls: true
+  reality-opts:
+    public-key: thpva6AKawoGN-yTuPIf4X2coLyJgUFNEc68wVPhCE0
+    short-id: d5f229ca5b84385c
+  servername: cdn-us.floweb.club
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: assets
 proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
@@ -54,6 +55,6 @@ proxy-groups:
   - HK | vless-2167232309
   - VN | shadowsocks-2169848529
   - TR | vless-2169903545
-  - RU | vless-2170759776
+  - HK | 🇺🇸 美国 (United States) 57
 rules:
 - MATCH,1B 其他国家家宽+原生

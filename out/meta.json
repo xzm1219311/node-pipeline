@@ -1,23 +1,23 @@
 {
- "updated_utc": "2026-12-16T06:26:15Z",
- "updated_cst": "2026-12-16 14:26 CST",
+ "updated_utc": "2026-12-16T12:26:15Z",
+ "updated_cst": "2026-12-16 20:26 CST",
  "mode": "verify",
  "chain_enabled": true,
  "verify_ran": true,
  "funnel": {
-  "raw": 16425,
+  "raw": 19729,
   "deduped": 4000,
-  "tcp_alive": 3592,
-  "verified_alive": 343,
-  "published_total": 508
+  "tcp_alive": 3768,
+  "verified_alive": 221,
+  "published_total": 299
  },
  "counts": {
-  "1a-us-home": 11,
+  "1a-us-home": 5,
   "1b-other-home": 4,
-  "1c-dc": 203,
-  "1d-general": 125,
-  "2-fast": 150,
-  "3a-us-home-chain": 11,
+  "1c-dc": 133,
+  "1d-general": 79,
+  "2-fast": 69,
+  "3a-us-home-chain": 5,
   "3b-other-home-chain": 4
  },
  "txt_skipped_no_uri": 0,
@@ -25,12 +25,12 @@
   {
    "name": "Au1rxx-isp",
    "ok": true,
-   "parsed": 137
+   "parsed": 155
   },
   {
    "name": "OgdenThomas-us-resi",
    "ok": true,
-   "parsed": 23
+   "parsed": 57
   },
   {
    "name": "oversizexl-FreeSubsCheck",
@@ -45,12 +45,12 @@
   {
    "name": "Au1rxx-full",
    "ok": true,
-   "parsed": 1789
+   "parsed": 1877
   },
   {
    "name": "wzmwayne-aio",
    "ok": true,
-   "parsed": 1102
+   "parsed": 1477
   },
   {
    "name": "nodesradar",
@@ -60,7 +60,7 @@
   {
    "name": "node-sub-zixf",
    "ok": true,
-   "parsed": 825
+   "parsed": 949
   },
   {
    "name": "Barabama-clash",
@@ -75,17 +75,17 @@
   {
    "name": "igareck-vless-black",
    "ok": true,
-   "parsed": 1202
+   "parsed": 3570
   },
   {
    "name": "igareck-ss-black",
    "ok": true,
-   "parsed": 922
+   "parsed": 1060
   },
   {
    "name": "goida-mirror-1",
    "ok": true,
-   "parsed": 4884
+   "parsed": 5043
   },
   {
    "name": "goida-mirror-7",
