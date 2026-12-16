@@ -53,19 +53,12 @@ proxies:
     short-id: d1c51c91c8878dc1
   servername: aws.amazon.com
   client-fingerprint: chrome
-- name: US | US 🇺🇸 | @Raydikalx | 7BA885
-  type: vmess
-  server: 154.9.249.77
-  port: 20244
-  uuid: b085d8e6-42c1-4d24-9d88-f55ec5b68842
-  alterId: 0
-  cipher: auto
-  network: ws
-  servername: 154.9.249.77
-  ws-opts:
-    path: /b085d8e6
-    headers:
-      Host: 154.9.249.77
+- name: US | US 🇺🇸 | @Raydikalx | 91CB74
+  type: ss
+  server: 142.214.215.218
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: 1A 美国家宽+原生
   type: select
@@ -74,6 +67,6 @@ proxy-groups:
   - US | vless-2115983736
   - US | 🇺🇸 美国 (United States) 34
   - US | 🇺🇸 美国 (United States) 44 R40
-  - US | US 🇺🇸 | @Raydikalx | 7BA885
+  - US | US 🇺🇸 | @Raydikalx | 91CB74
 rules:
 - MATCH,1A 美国家宽+原生
