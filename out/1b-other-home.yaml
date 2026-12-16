@@ -12,10 +12,33 @@ proxies:
   type: vless
   udp: true
   uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
+- cipher: aes-256-gcm
+  name: VN | shadowsocks-2169848529
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 123.31.38.177
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: TR | vless-2169903545
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+  server: 38.17.64.196
+  servername: 6eceedt.tr2.safetunn.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
 proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
   proxies:
   - HK | vless-2167232309
+  - VN | shadowsocks-2169848529
+  - TR | vless-2169903545
 rules:
 - MATCH,1B 其他国家家宽+原生

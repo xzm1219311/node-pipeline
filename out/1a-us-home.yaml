@@ -27,7 +27,7 @@ proxies:
   type: vless
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-- name: US | vless-2135168959
+- name: US | vless-2136521324
   network: tcp
   port: 443
   server: 154.36.141.5
@@ -109,7 +109,7 @@ proxy-groups:
   proxies:
   - US | vless-2115983729
   - US | vless-2115983736
-  - US | vless-2135168959
+  - US | vless-2136521324
   - US | vless-2165841727
   - US | trojan-2166432537
   - US | 🇺🇸 美国 (United States) 04
