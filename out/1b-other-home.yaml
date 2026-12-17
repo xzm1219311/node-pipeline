@@ -47,6 +47,55 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: GB | vless-2174437922
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 87.82.61.97
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2174518156
+  network: tcp
+  port: 11371
+  server: 87.82.61.24
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2175334250
+  network: tcp
+  port: 11371
+  server: 87.82.61.69
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: SG | 🇺🇸 美国 (United States) 106 R43
+  server: 155.117.215.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
@@ -55,5 +104,9 @@ proxy-groups:
   - VN | shadowsocks-2169848529
   - TR | vless-2169903545
   - GB | vless-2172650360
+  - GB | vless-2174437922
+  - GB | vmess-2174518156
+  - GB | vmess-2175334250
+  - SG | 🇺🇸 美国 (United States) 106 R43
 rules:
 - MATCH,1B 其他国家家宽+原生
