@@ -1,17 +1,4 @@
 proxies:
-- name: HK | 🇫🇷FR_94|375KB/s|B004-260618 [24cff8eac474]
-  type: vless
-  server: 27.50.48.8
-  port: 443
-  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
-  network: ws
-  tls: true
-  servername: vless2-8vx.pages.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: vless2-8vx.pages.dev
 - cipher: aes-256-gcm
   name: HK | shadowsocks-2170448619
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -19,6 +6,81 @@ proxies:
   server: 151.247.44.9
   type: ss
   udp: true
+- alterId: 0
+  cipher: auto
+  name: HK | vmess-2170064714
+  network: tcp
+  port: 1270
+  server: 151.247.44.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: SG | 🇺🇸 美国 (United States) 106 R43
+  server: 155.117.215.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- alterId: 0
+  cipher: auto
+  name: HK | vmess-2168967984
+  network: tcp
+  port: 1270
+  server: 151.247.44.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: HK | vless-2170321898
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 151.247.44.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: HK | vless-2174470764
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 151.247.44.16
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: HK | vmess-2168967990
+  network: tcp
+  port: 11371
+  server: 151.247.44.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: US | 🇺🇸 美国 (United States) 27
   server: 172.111.38.69
   port: 19999
@@ -26,50 +88,21 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | C5FDA3
-  type: ss
-  server: 216.106.176.109
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | 60798F
-  type: ss
-  server: 23.154.136.130
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 52
-  server: 38.107.226.37
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | D0250E
-  type: vless
-  server: 5.161.29.23
-  port: 443
-  uuid: cdb5ab76-8610-45d9-b22d-dbb351e2b135
-  network: raw
-  tls: true
-  servername: www.python.org
+- client-fingerprint: safari
   flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk
-    short-id: f79125b987dc2e81
-- name: US | US 🇺🇸 | @Raydikalx | DFE459
-  type: vless
-  server: 5.161.16.83
-  port: 443
-  uuid: d2147855-9cea-445e-9e04-16e29f5cdbdb
+  name: GB | vless-2163660267
   network: tcp
-  tls: true
-  servername: www.oracle.com
-  client-fingerprint: chrome
+  port: 8443
   reality-opts:
-    public-key: LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4
-    short-id: bec997b2f7
+    public-key: CuZT-xRS29IIEmZieEulZroAP8-_c_0fEyZqk253QTM
+    short-id: c9aeca4f
+  server: 46.202.82.139
+  servername: v1-dy.ixigua.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
+  dialer-proxy: FRONT
 - client-fingerprint: firefox
   name: HK | vless-2167232309
   network: tcp
@@ -163,7 +196,23 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   dialer-proxy: FRONT
-- name: SG | 🇺🇸 美国 (United States) 106 R43
+- cipher: aes-256-gcm
+  name: GB | shadowsocks-2175423031
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.82.61.36
+  type: ss
+  udp: true
+  dialer-proxy: FRONT
+- cipher: aes-256-gcm
+  name: GB | shadowsocks-2175423697
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.82.61.27
+  type: ss
+  udp: true
+  dialer-proxy: FRONT
+- name: 'SG | 🇺🇸 美国 (United States) 106 R43 #2'
   server: 155.117.215.15
   port: 11371
   udp: true
@@ -181,17 +230,18 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - HK | 🇫🇷FR_94|375KB/s|B004-260618 [24cff8eac474]
   - HK | shadowsocks-2170448619
+  - HK | vmess-2170064714
+  - SG | 🇺🇸 美国 (United States) 106 R43
+  - HK | vmess-2168967984
+  - HK | vless-2170321898
+  - HK | vless-2174470764
+  - HK | vmess-2168967990
   - US | 🇺🇸 美国 (United States) 27
-  - US | US 🇺🇸 | @Raydikalx | C5FDA3
-  - US | US 🇺🇸 | @Raydikalx | 60798F
-  - US | 🇺🇸 美国 (United States) 52
-  - US | US 🇺🇸 | @Raydikalx | D0250E
-  - US | US 🇺🇸 | @Raydikalx | DFE459
 - name: 3B 其他家宽硬骨头(链式)
   type: select
   proxies:
+  - GB | vless-2163660267
   - HK | vless-2167232309
   - VN | shadowsocks-2169848529
   - TR | vless-2169903545
@@ -199,6 +249,8 @@ proxy-groups:
   - GB | vless-2174437922
   - GB | vmess-2174518156
   - GB | vmess-2175334250
-  - SG | 🇺🇸 美国 (United States) 106 R43
+  - GB | shadowsocks-2175423031
+  - GB | shadowsocks-2175423697
+  - 'SG | 🇺🇸 美国 (United States) 106 R43 #2'
 rules:
 - MATCH,3B 其他家宽硬骨头(链式)

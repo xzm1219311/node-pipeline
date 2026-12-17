@@ -1,4 +1,18 @@
 proxies:
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: GB | vless-2163660267
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: CuZT-xRS29IIEmZieEulZroAP8-_c_0fEyZqk253QTM
+    short-id: c9aeca4f
+  server: 46.202.82.139
+  servername: v1-dy.ixigua.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
 - client-fingerprint: firefox
   name: HK | vless-2167232309
   network: tcp
@@ -85,6 +99,20 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: GB | shadowsocks-2175423031
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.82.61.36
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: GB | shadowsocks-2175423697
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.82.61.27
+  type: ss
+  udp: true
 - name: SG | 🇺🇸 美国 (United States) 106 R43
   server: 155.117.215.15
   port: 11371
@@ -100,6 +128,7 @@ proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
   proxies:
+  - GB | vless-2163660267
   - HK | vless-2167232309
   - VN | shadowsocks-2169848529
   - TR | vless-2169903545
@@ -107,6 +136,8 @@ proxy-groups:
   - GB | vless-2174437922
   - GB | vmess-2174518156
   - GB | vmess-2175334250
+  - GB | shadowsocks-2175423031
+  - GB | shadowsocks-2175423697
   - SG | 🇺🇸 美国 (United States) 106 R43
 rules:
 - MATCH,1B 其他国家家宽+原生
