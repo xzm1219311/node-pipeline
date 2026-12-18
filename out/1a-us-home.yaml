@@ -27,8 +27,22 @@ proxies:
   type: vless
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-- name: US | 🇺🇸 美国 (United States) 17 R69
-  server: 151.245.168.2
+- name: US | 🇺🇸 美国 (United States) 38 R44
+  server: 140.150.199.50
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 75 R44
+  server: 140.150.199.42
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 93 R44
+  server: 142.214.215.218
   port: 52014
   udp: true
   type: vless
@@ -40,41 +54,27 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: US | 🇺🇸 美国 (United States) 56 R44
-  server: 142.214.215.218
+- name: US | 🇺🇸 美国 (United States) 129
+  server: 109.104.152.242
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 61 R44
-  server: 140.150.199.42
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 139 R44
-  server: 140.150.199.50
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 158 R44
-  server: 142.214.215.218
-  port: 52014
+- name: US | 🇺🇸 美国 (United States) 218
+  server: 38.76.150.25
+  port: 443
   udp: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 8d87ed9f-5bca-4414-ad98-34ed9ffc7c21
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: US | 🇺🇸 美国 (United States) 184 R40
+    public-key: R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA
+    short-id: b55cf7eaff554a3d
+  servername: gateway.icloud.com
+  client-fingerprint: firefox
+- name: US | 🇺🇸 美国 (United States) 241 R40
   server: 173.249.207.201
   port: 443
   udp: true
@@ -87,7 +87,42 @@ proxies:
     short-id: d1c51c91c8878dc1
   servername: aws.amazon.com
   client-fingerprint: chrome
-- name: US | 🇺🇸 美国 (United States) 192
+- name: US | 🇺🇸 美国 (United States) 260 R44
+  server: 140.150.199.18
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: US | 🇺🇸 美国 (United States) 262 ⚠R
+  server: 151.245.168.3
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: US | 🇺🇸 美国 (United States) 292
+  server: 82.148.230.249
+  port: 443
+  udp: true
+  type: vless
+  uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
+    short-id: ae003b493b7cb759
+  servername: www.apple.com
+  client-fingerprint: random
+- name: US | 🇺🇸 美国 (United States) 296
   server: 82.148.230.250
   port: 443
   udp: true
@@ -99,32 +134,6 @@ proxies:
     public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
     short-id: 34d522eb873ccc55
   servername: www.apple.com
-  client-fingerprint: firefox
-- name: US | 🇺🇸 美国 (United States) 193
-  server: 154.9.249.77
-  port: 20244
-  udp: true
-  type: vmess
-  uuid: b085d8e6-42c1-4d24-9d88-f55ec5b68842
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /b085d8e6
-    headers:
-      Host: 154.9.249.77
-- name: US | 🇺🇸 美国 (United States) 214
-  server: 38.76.150.25
-  port: 443
-  udp: true
-  type: vless
-  uuid: 8d87ed9f-5bca-4414-ad98-34ed9ffc7c21
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA
-    short-id: b55cf7eaff554a3d
-  servername: gateway.icloud.com
   client-fingerprint: chrome
 proxy-groups:
 - name: 1A 美国家宽+原生
@@ -132,14 +141,15 @@ proxy-groups:
   proxies:
   - US | vless-2115983729
   - US | vless-2115983736
-  - US | 🇺🇸 美国 (United States) 17 R69
-  - US | 🇺🇸 美国 (United States) 56 R44
-  - US | 🇺🇸 美国 (United States) 61 R44
-  - US | 🇺🇸 美国 (United States) 139 R44
-  - US | 🇺🇸 美国 (United States) 158 R44
-  - US | 🇺🇸 美国 (United States) 184 R40
-  - US | 🇺🇸 美国 (United States) 192
-  - US | 🇺🇸 美国 (United States) 193
-  - US | 🇺🇸 美国 (United States) 214
+  - US | 🇺🇸 美国 (United States) 38 R44
+  - US | 🇺🇸 美国 (United States) 75 R44
+  - US | 🇺🇸 美国 (United States) 93 R44
+  - US | 🇺🇸 美国 (United States) 129
+  - US | 🇺🇸 美国 (United States) 218
+  - US | 🇺🇸 美国 (United States) 241 R40
+  - US | 🇺🇸 美国 (United States) 260 R44
+  - US | 🇺🇸 美国 (United States) 262 ⚠R
+  - US | 🇺🇸 美国 (United States) 292
+  - US | 🇺🇸 美国 (United States) 296
 rules:
 - MATCH,1A 美国家宽+原生

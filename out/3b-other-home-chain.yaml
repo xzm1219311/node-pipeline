@@ -1,68 +1,70 @@
 proxies:
-- name: US | 🇺🇸 美国 (United States) 02 R64
-  server: 216.106.176.197
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | ADDC5A
-  type: ss
-  server: 172.111.38.151
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 33
-  server: 38.107.226.37
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | 5CF576
-  type: ss
-  server: 172.111.38.103
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | F5DEAB
-  type: ss
-  server: 172.111.38.161
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | 6AD0D3
-  type: ss
-  server: 23.154.136.22
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | CFAE89
-  type: ss
-  server: 172.111.38.130
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | 60798F
+- name: US | 🇺🇸US-23.154.136.130-0273
   type: ss
   server: 23.154.136.130
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: GB | vless-2163660267
+- name: US | 🇺🇸 美国 (United States) 29 ⚠R
+  server: 23.154.136.22
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 美国(yudou99.com 玉豆分享)
+  type: ss
+  server: 172.111.38.112
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 68
+  server: 172.111.38.69
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 US美国(mibei77.com 米贝节点分享)
+  type: ss
+  server: 216.106.176.109
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 94 R56
+  server: 38.107.226.124
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 28 ⚠R
+  server: 172.111.38.241
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 118 R66
+  server: 172.111.38.114
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- client-fingerprint: firefox
+  name: HK | vless-2167232309
   network: tcp
-  port: 8443
+  port: 443
   reality-opts:
-    public-key: CuZT-xRS29IIEmZieEulZroAP8-_c_0fEyZqk253QTM
-    short-id: c9aeca4f
-  server: 46.202.82.139
-  servername: v1-dy.ixigua.com
+    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
+    short-id: ca82ffe0b09674f2
+  server: 210.0.244.253
+  servername: cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
+  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
   dialer-proxy: FRONT
 - cipher: aes-256-gcm
   name: VN | shadowsocks-2169848529
@@ -320,7 +322,52 @@ proxies:
   type: ss
   udp: true
   dialer-proxy: FRONT
-- name: SG | 🇺🇸 美国 (United States) 256 R43
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: GB | vless-2184104641
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 87.82.61.34
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  dialer-proxy: FRONT
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: GB | vless-2184104667
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 87.82.61.115
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  dialer-proxy: FRONT
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: GB | vless-2184104668
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 87.82.61.25
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  dialer-proxy: FRONT
+- name: SG | 🇺🇸 美国 (United States) 323 R43
   server: 155.117.215.9
   port: 19999
   udp: true
@@ -328,7 +375,15 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   dialer-proxy: FRONT
-- name: SG | 🇺🇸 美国 (United States) 260 R43
+- name: SG | 🇺🇸 美国 (United States) 325 R43
+  server: 155.117.215.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  dialer-proxy: FRONT
+- name: SG | 🇺🇸 美国 (United States) 327 R43
   server: 155.117.215.15
   port: 11371
   udp: true
@@ -340,7 +395,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
   dialer-proxy: FRONT
-- name: SG | 🇺🇸 美国 (United States) 261 R43
+- name: SG | 🇺🇸 美国 (United States) 328 R43
   server: 155.117.215.8
   port: 1270
   udp: true
@@ -358,18 +413,18 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - US | 🇺🇸 美国 (United States) 02 R64
-  - US | US 🇺🇸 | @Raydikalx | ADDC5A
-  - US | 🇺🇸 美国 (United States) 33
-  - US | US 🇺🇸 | @Raydikalx | 5CF576
-  - US | US 🇺🇸 | @Raydikalx | F5DEAB
-  - US | US 🇺🇸 | @Raydikalx | 6AD0D3
-  - US | US 🇺🇸 | @Raydikalx | CFAE89
-  - US | US 🇺🇸 | @Raydikalx | 60798F
+  - US | 🇺🇸US-23.154.136.130-0273
+  - US | 🇺🇸 美国 (United States) 29 ⚠R
+  - US | 美国(yudou99.com 玉豆分享)
+  - US | 🇺🇸 美国 (United States) 68
+  - US | 🇺🇸 US美国(mibei77.com 米贝节点分享)
+  - US | 🇺🇸 美国 (United States) 94 R56
+  - US | 🇺🇸 美国 (United States) 28 ⚠R
+  - US | 🇺🇸 美国 (United States) 118 R66
 - name: 3B 其他家宽硬骨头(链式)
   type: select
   proxies:
-  - GB | vless-2163660267
+  - HK | vless-2167232309
   - VN | shadowsocks-2169848529
   - TR | vless-2169903545
   - GB | vless-2172650360
@@ -391,8 +446,12 @@ proxy-groups:
   - GB | vmess-2181958719
   - GB | vmess-2181958720
   - TR | shadowsocks-2182505741
-  - SG | 🇺🇸 美国 (United States) 256 R43
-  - SG | 🇺🇸 美国 (United States) 260 R43
-  - SG | 🇺🇸 美国 (United States) 261 R43
+  - GB | vless-2184104641
+  - GB | vless-2184104667
+  - GB | vless-2184104668
+  - SG | 🇺🇸 美国 (United States) 323 R43
+  - SG | 🇺🇸 美国 (United States) 325 R43
+  - SG | 🇺🇸 美国 (United States) 327 R43
+  - SG | 🇺🇸 美国 (United States) 328 R43
 rules:
 - MATCH,3B 其他家宽硬骨头(链式)
