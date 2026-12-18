@@ -13,19 +13,6 @@ proxies:
   type: vless
   udp: true
   uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
-- client-fingerprint: firefox
-  name: HK | vless-2167232309
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
-    short-id: ca82ffe0b09674f2
-  server: 210.0.244.253
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
 - cipher: aes-256-gcm
   name: VN | shadowsocks-2169848529
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -146,6 +133,121 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2181958676
+  network: tcp
+  port: 11371
+  server: 87.82.61.33
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2181958683
+  network: tcp
+  port: 11371
+  server: 87.82.61.114
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2181958689
+  network: tcp
+  port: 1270
+  server: 87.82.61.98
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2181958691
+  network: tcp
+  port: 1270
+  server: 87.82.61.89
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2181958694
+  network: tcp
+  port: 1270
+  server: 87.82.61.71
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2181958705
+  network: tcp
+  port: 1270
+  server: 87.82.61.80
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2181958712
+  network: tcp
+  port: 1270
+  server: 87.82.61.125
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2181958719
+  network: tcp
+  port: 11371
+  server: 87.82.61.51
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2181958720
+  network: tcp
+  port: 11371
+  server: 87.82.61.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: chacha20-ietf-poly1305
+  name: TR | shadowsocks-2182505741
+  password: wApgECv9idx-VpJcR6PbcQ
+  port: 1080
+  server: 206.1.103.76
+  type: ss
+  udp: true
 - name: SG | 🇺🇸 美国 (United States) 256 R43
   server: 155.117.215.9
   port: 19999
@@ -180,7 +282,6 @@ proxy-groups:
   type: select
   proxies:
   - GB | vless-2163660267
-  - HK | vless-2167232309
   - VN | shadowsocks-2169848529
   - TR | vless-2169903545
   - GB | vless-2172650360
@@ -192,6 +293,16 @@ proxy-groups:
   - GB | shadowsocks-2179486730
   - GB | vmess-2181830258
   - GB | vless-2181831522
+  - GB | vmess-2181958676
+  - GB | vmess-2181958683
+  - GB | vmess-2181958689
+  - GB | vmess-2181958691
+  - GB | vmess-2181958694
+  - GB | vmess-2181958705
+  - GB | vmess-2181958712
+  - GB | vmess-2181958719
+  - GB | vmess-2181958720
+  - TR | shadowsocks-2182505741
   - SG | 🇺🇸 美国 (United States) 256 R43
   - SG | 🇺🇸 美国 (United States) 260 R43
   - SG | 🇺🇸 美国 (United States) 261 R43

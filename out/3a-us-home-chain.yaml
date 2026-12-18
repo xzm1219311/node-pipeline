@@ -1,23 +1,15 @@
 proxies:
-- name: US | 🇺🇸 美国 (United States) 34 ⚠R
-  server: 172.111.38.241
+- name: US | 🇺🇸 美国 (United States) 02 R64
+  server: 216.106.176.197
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 55 R66
-  server: 172.111.38.114
-  port: 19999
-  udp: true
+- name: US | US 🇺🇸 | @Raydikalx | ADDC5A
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 03
-  server: 172.111.38.69
+  server: 172.111.38.151
   port: 19999
-  udp: true
-  type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: US | 🇺🇸 美国 (United States) 33
@@ -27,32 +19,34 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 46 ⚠R
-  server: 216.106.176.123
-  port: 19999
-  udp: true
+- name: US | US 🇺🇸 | @Raydikalx | 5CF576
   type: ss
+  server: 172.111.38.103
+  port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 02 R64
-  server: 216.106.176.197
-  port: 19999
-  udp: true
+- name: US | US 🇺🇸 | @Raydikalx | F5DEAB
   type: ss
+  server: 172.111.38.161
+  port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 27 R66
-  server: 38.107.226.107
-  port: 19999
-  udp: true
+- name: US | US 🇺🇸 | @Raydikalx | 6AD0D3
   type: ss
+  server: 23.154.136.22
+  port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 57 R64
-  server: 142.202.49.109
-  port: 19999
-  udp: true
+- name: US | US 🇺🇸 | @Raydikalx | CFAE89
   type: ss
+  server: 172.111.38.130
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | US 🇺🇸 | @Raydikalx | 60798F
+  type: ss
+  server: 23.154.136.130
+  port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - client-fingerprint: safari
@@ -85,17 +79,6 @@ proxies:
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
   dialer-proxy: FRONT
-- name: US | vless-2135168959
-  network: tcp
-  port: 443
-  server: 154.36.141.5
-  servername: tt.hysenvedio.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
-  dialer-proxy: FRONT
 - name: US | 🇺🇸 美国 (United States) 17 R69
   server: 151.245.168.2
   port: 52014
@@ -125,20 +108,6 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  dialer-proxy: FRONT
-- name: US | 🇺🇸 美国 (United States) 64
-  server: 82.148.230.249
-  port: 443
-  udp: true
-  type: vless
-  uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
-    short-id: ae003b493b7cb759
-  servername: www.apple.com
-  client-fingerprint: random
   dialer-proxy: FRONT
 - name: US | 🇺🇸 美国 (United States) 139 R44
   server: 140.150.199.50
@@ -224,24 +193,22 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - US | 🇺🇸 美国 (United States) 34 ⚠R
-  - US | 🇺🇸 美国 (United States) 55 R66
-  - US | 🇺🇸 美国 (United States) 03
-  - US | 🇺🇸 美国 (United States) 33
-  - US | 🇺🇸 美国 (United States) 46 ⚠R
   - US | 🇺🇸 美国 (United States) 02 R64
-  - US | 🇺🇸 美国 (United States) 27 R66
-  - US | 🇺🇸 美国 (United States) 57 R64
+  - US | US 🇺🇸 | @Raydikalx | ADDC5A
+  - US | 🇺🇸 美国 (United States) 33
+  - US | US 🇺🇸 | @Raydikalx | 5CF576
+  - US | US 🇺🇸 | @Raydikalx | F5DEAB
+  - US | US 🇺🇸 | @Raydikalx | 6AD0D3
+  - US | US 🇺🇸 | @Raydikalx | CFAE89
+  - US | US 🇺🇸 | @Raydikalx | 60798F
 - name: 3A 美国家宽硬骨头(链式)
   type: select
   proxies:
   - US | vless-2115983729
   - US | vless-2115983736
-  - US | vless-2135168959
   - US | 🇺🇸 美国 (United States) 17 R69
   - US | 🇺🇸 美国 (United States) 56 R44
   - US | 🇺🇸 美国 (United States) 61 R44
-  - US | 🇺🇸 美国 (United States) 64
   - US | 🇺🇸 美国 (United States) 139 R44
   - US | 🇺🇸 美国 (United States) 158 R44
   - US | 🇺🇸 美国 (United States) 184 R40

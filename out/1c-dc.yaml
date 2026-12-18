@@ -1,9 +1,52 @@
 proxies:
-- name: US | 🇺🇸 美国 (United States) 34 ⚠R
-  server: 172.111.38.241
+- name: US | 🇺🇸 美国 (United States) 02 R64
+  server: 216.106.176.197
   port: 19999
   udp: true
   type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | US 🇺🇸 | @Raydikalx | ADDC5A
+  type: ss
+  server: 172.111.38.151
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 33
+  server: 38.107.226.37
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | US 🇺🇸 | @Raydikalx | 5CF576
+  type: ss
+  server: 172.111.38.103
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | US 🇺🇸 | @Raydikalx | F5DEAB
+  type: ss
+  server: 172.111.38.161
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | US 🇺🇸 | @Raydikalx | 6AD0D3
+  type: ss
+  server: 23.154.136.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | US 🇺🇸 | @Raydikalx | CFAE89
+  type: ss
+  server: 172.111.38.130
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | US 🇺🇸 | @Raydikalx | 60798F
+  type: ss
+  server: 23.154.136.130
+  port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: US | 🇺🇸 美国 (United States) 55 R66
@@ -13,15 +56,53 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 03
-  server: 172.111.38.69
+- name: US | US 🇺🇸 | @Raydikalx | 91F172
+  type: ss
+  server: 23.154.136.167
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | US 🇺🇸 | @Raydikalx | FC9EE9
+  type: ss
+  server: 142.202.49.108
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | US 🇺🇸 | @Raydikalx | ECD61F
+  type: ss
+  server: 142.202.49.80
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 27 R66
+  server: 38.107.226.107
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 33
-  server: 38.107.226.37
+- name: US | 🇺🇸 美国 (United States) 29 R56
+  server: 38.107.226.124
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 34 ⚠R
+  server: 172.111.38.241
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 美国(yudou99.com 玉豆分享)
+  type: ss
+  server: 172.111.38.112
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 03
+  server: 172.111.38.69
   port: 19999
   udp: true
   type: ss
@@ -34,25 +115,48 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 02 R64
-  server: 216.106.176.197
+- name: US | US 🇺🇸 | @Raydikalx | BD5D80
+  type: ss
+  server: 23.154.136.117
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | US 🇺🇸 | @Raydikalx | 8FDF35
+  type: ss
+  server: 38.86.135.96
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | shadowsocks-2179486685
+  type: ss
+  server: 38.86.135.112
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 35 ⚠R
+  server: 23.154.136.42
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 27 R66
-  server: 38.107.226.107
-  port: 19999
-  udp: true
+- name: US | US 🇺🇸 | @Raydikalx | ACB957
+  type: vless
+  server: 216.106.176.180
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | shadowsocks-2178649045
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 57 R64
-  server: 142.202.49.109
+  server: 142.202.49.106
   port: 19999
-  udp: true
-  type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: US | 🇺🇸 美国 (United States) 04
@@ -60,6 +164,157 @@ proxies:
   port: 19999
   udp: true
   type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | US 🇺🇸 | @Raydikalx | 3028A2
+  type: ss
+  server: 216.106.176.239
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 09 ⚠R
+  server: 172.111.38.60
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: US | US 🇺🇸 | @Raydikalx | 7245EF
+  type: vmess
+  server: 142.202.49.106
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: US | 🇺🇸 美国 (United States) 57 R64
+  server: 142.202.49.109
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | US 🇺🇸 | @Raydikalx | 92F2D6
+  type: vless
+  server: 216.106.176.28
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | 🇺🇸 美国 (United States) 01 R50
+  server: 38.91.101.98
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | US 🇺🇸 | @Raydikalx | 1D8555
+  type: vless
+  server: 5.161.29.23
+  port: 443
+  uuid: cdb5ab76-8610-45d9-b22d-dbb351e2b135
+  network: tcp
+  tls: true
+  servername: www.python.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk
+    short-id: f79125b987dc2e81
+- name: US | 🇫🇷FR_50|227KB/s|K001-260618 [002f760ee26f]
+  password: ''
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- name: US | 🇺🇸 美国 (United States) 18 ⚠R
+  server: 169.197.141.74
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 US美国(mibei77.com 米贝节点分享)
+  type: ss
+  server: 38.99.82.160
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 'US | 美国(yudou99.com 玉豆分享) #2'
+  type: ss
+  server: 169.197.141.213
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 10
+  server: 67.220.85.84
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 44
+  server: 38.91.100.228
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | US 🇺🇸 | @Raydikalx | DFE459
+  type: vless
+  server: 5.161.16.83
+  port: 443
+  uuid: d2147855-9cea-445e-9e04-16e29f5cdbdb
+  network: tcp
+  tls: true
+  servername: www.oracle.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4
+    short-id: bec997b2f7
+- name: US | 🇺🇸 美国 (United States) 13 R64
+  server: 162.251.60.45
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 39 ⚠R
+  server: 167.88.63.23
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 49 R69
+  server: 169.197.141.126
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸US-38.22.17.130-0254
+  type: ss
+  server: 38.22.17.130
+  port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: US | 🇫🇷FR_106|2.3MB/s|K001-260618 [b2de528b4ce5]
@@ -79,168 +334,8 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 182 R59
-  server: 172.111.38.196
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: US | 🇫🇷FR_50|227KB/s|K001-260618 [002f760ee26f]
-  password: ''
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  username: ''
-  udp: true
-- name: US | 🇺🇸 美国 (United States) 09 ⚠R
-  server: 172.111.38.60
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: US | 🇺🇸 美国 (United States) 29 R56
-  server: 38.107.226.124
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: US | 🇺🇸 美国 (United States) 32
   server: 38.91.100.50
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 77
-  server: 68.67.199.108
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 80 R51
-  server: 38.91.100.21
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 01 R50
-  server: 38.91.101.98
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 07 R73
-  server: 67.220.85.8
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 71
-  server: 68.67.199.54
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 31
-  server: 38.91.101.65
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 49 R69
-  server: 169.197.141.126
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 52
-  server: 162.251.60.125
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 18 ⚠R
-  server: 169.197.141.74
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 38 ⚠R
-  server: 38.91.101.238
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 39 ⚠R
-  server: 167.88.63.23
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 44
-  server: 38.91.100.228
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 45
-  server: 66.163.123.20
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 74
-  server: 172.111.36.163
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 75 ⚠R
-  server: 167.88.63.15
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 83 R52
-  server: 68.67.199.126
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 66 ⚠R
-  server: 67.220.73.184
   port: 19999
   udp: true
   type: ss
@@ -253,27 +348,72 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 11
-  server: 216.106.178.177
+- name: US | 🇺🇸 美国 (United States) 31
+  server: 38.91.101.65
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 67 R52
-  server: 68.67.199.234
+- name: US | 🇺🇸 美国 (United States) 38 ⚠R
+  server: 38.91.101.238
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 126 ⚠R
-  server: 38.114.121.171
+- name: US | 🇺🇸 美国 (United States) 66 ⚠R
+  server: 67.220.73.184
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 162 R50
+  server: 167.88.63.102
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 37 ⚠R
+  server: 38.64.138.103
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 161
+  server: 38.22.17.215
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 182 R59
+  server: 172.111.38.196
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: US | 🇺🇸 美国 (United States) 15
+  server: 216.219.92.181
+  port: 25323
+  udp: true
+  type: vless
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4
+    short-id: 9b4f3c3936a17085
+  servername: cdn-usa.peregrine-sub.net
+  client-fingerprint: firefox
 - name: US | 🇺🇸 美国 (United States) 47
   server: 216.152.155.208
   port: 19999
@@ -281,28 +421,57 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇫🇷FR_32|140KB/s|M003-260806 [46449016aeb4]
-  type: vless
-  server: 172.67.141.182
-  port: 443
-  uuid: ce440dcf-e570-4a50-af37-bf588ee8a988
-  network: ws
-  tls: true
-  servername: 6qwoom7kdrcoan3ui4ra5dy.pages.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /vl/KSPdmco70dfoXFS292o2Nv6yPt?ed=2560#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: 6qwoom7kdrcoan3ui4ra5dy.pages.dev
-- name: US | 🇺🇸 美国 (United States) 70 R67
-  server: 162.251.61.109
+- name: US | 🇺🇸 美国 (United States) 96 R50
+  server: 38.22.17.147
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 05 R67
-  server: 216.106.178.230
+- name: US | 🇺🇸 美国 (United States) 23 ⚠R
+  server: 162.251.60.26
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 83 R52
+  server: 68.67.199.126
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 101 R50
+  server: 167.88.63.16
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 07 R73
+  server: 67.220.85.8
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 20 R67
+  server: 216.152.149.158
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 24 R70
+  server: 38.91.101.150
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 52
+  server: 162.251.60.125
   port: 19999
   udp: true
   type: ss
@@ -315,15 +484,48 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 48
-  server: 149.88.105.194
+- name: US | 🇺🇸 美国 (United States) 51 R60
+  server: 172.111.36.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 42
-  server: 38.91.101.50
+- name: US | US 🇺🇸 | @Raydikalx | 32EF14
+  type: vless
+  server: 38.107.226.141
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | shadowsocks-2179486829
+  type: ss
+  server: 142.202.48.98
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 45
+  server: 66.163.123.20
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 104 R64
+  server: 216.106.178.233
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 163
+  server: 38.64.138.6
   port: 19999
   udp: true
   type: ss
@@ -336,15 +538,43 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 120 ⚠R
-  server: 172.111.36.156
+- name: US | 🇺🇸 美国 (United States) 14 R52
+  server: 67.220.85.115
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 14 R52
-  server: 67.220.85.115
+- name: US | 🇺🇸 美国 (United States) 48
+  server: 149.88.105.194
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 16 ⚠R
+  server: 38.83.114.104
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 19
+  server: 152.233.17.88
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 42
+  server: 38.91.101.50
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 59 ⚠R
+  server: 216.106.183.96
   port: 19999
   udp: true
   type: ss
@@ -364,139 +594,8 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 51 R60
-  server: 172.111.36.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 87 R50
-  server: 38.83.114.120
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 117 R55
-  server: 38.22.17.52
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 15
-  server: 216.219.92.181
-  port: 25323
-  udp: true
-  type: vless
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4
-    short-id: 9b4f3c3936a17085
-  servername: cdn-usa.peregrine-sub.net
-  client-fingerprint: firefox
-- name: US | 🇺🇸 美国 (United States) 16 ⚠R
-  server: 38.83.114.104
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 20 R67
-  server: 216.152.149.158
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 85 R70
-  server: 38.121.43.212
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 88 ⚠R
-  server: 216.152.155.210
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 23 ⚠R
-  server: 162.251.60.26
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 50
-  server: 162.251.61.239
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 73 R54
-  server: 67.220.73.115
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 13 R64
-  server: 162.251.60.45
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 69 R67
-  server: 67.220.74.86
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 76 R72
-  server: 67.220.73.222
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇫🇷FR_113|867KB/s|M003-260806 [5b10d17c4afc]
-  type: vless
-  server: 104.18.79.242
-  port: 443
-  uuid: bb2a729c-6185-4170-8769-6f5b9f64d5b8
-  network: ws
-  tls: true
-  servername: cloud-sync-3d1512-gw.maziarkish.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /11290579a72cdb4e
-    headers:
-      Host: cloud-sync-3d1512-gw.maziarkish.workers.dev
-- name: US | 🇺🇸 美国 (United States) 136 R50
-  server: 38.22.17.231
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 141 R71
-  server: 38.22.17.101
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 10
-  server: 67.220.85.84
+- name: US | 🇺🇸 美国 (United States) 05 R67
+  server: 216.106.178.230
   port: 19999
   udp: true
   type: ss
@@ -509,34 +608,15 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇫🇷FR_106|3.2MB/s|M003-260806 [725353d9f8f9]
-  type: vless
-  server: 8.6.112.0
-  port: 443
-  uuid: e324f793-580c-43b7-9d23-58119efbcc9d
-  network: ws
-  tls: true
-  servername: worker3.cexop17836.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.cexop17836.workers.dev
-- name: CA | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: 22424ee2-6fe3-42ca-9749-6d4c5a8acc82
-  network: ws
-  tls: true
-  servername: tn1r.eu.cc
-  client-fingerprint: chrome
-  ws-opts:
-    path: /id-pusat
-    headers:
-      Host: tn1r.eu.cc
-- name: US | 🇺🇸 美国 (United States) 24 R70
-  server: 38.91.101.150
+- name: US | 🇺🇸 美国 (United States) 84 R43
+  server: 38.91.107.161
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 98 R66
+  server: 38.121.43.33
   port: 19999
   udp: true
   type: ss
@@ -549,59 +629,67 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇫🇷FR_27|178KB/s|M003-260806 [e746ee61b320]
-  type: vless
-  server: kclx.eu.org
-  port: 443
-  uuid: 0575005f-0ba9-4d6d-85e0-4a6a8cbafc1b
-  network: ws
+- name: US | 🇺🇸 美国 | USA 30
+  type: vmess
+  server: 68.67.199.204
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
   tls: true
-  servername: kclx.eu.org
-  client-fingerprint: chrome
-  ws-opts:
-    path: /154.16.10.34-8080
-    headers:
-      Host: kclx.eu.org
-- name: US | 🇺🇸 美国 (United States) 19
-  server: 152.233.17.88
+  servername: xmfhlpy.com
+- name: US | 🇺🇸 美国 (United States) 111 R71
+  server: 38.114.121.145
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 59 ⚠R
-  server: 216.106.183.96
+- name: US | 🇺🇸 美国 (United States) 11
+  server: 216.106.178.177
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇫🇷FR_105|980KB/s|M003-260806 [c5e7b33f602f]
-  type: vless
-  server: 104.20.28.233
-  port: 443
-  uuid: e081da45-9fae-4687-9376-f9a6a0dbbe83
-  network: ws
+- name: US | 🇺🇸 美国 (United States) 141 R71
+  server: 38.22.17.101
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 | USA 15
+  type: vmess
+  server: 185.215.132.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
   tls: true
-  servername: e33xr.qzz.io
-  client-fingerprint: chrome
-  ws-opts:
-    path: /id-amz
-    headers:
-      Host: e33xr.qzz.io
-- name: CA | 🇫🇷FR_102|1.6MB/s|M003-260806 [16ae8492efc7]
-  type: vless
-  server: saas.sin.fan
-  port: 443
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  network: ws
-  tls: true
-  servername: v1-24z.pages.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: v1-24z.pages.dev
+  servername: xmfhlpy.com
+- name: US | 🇺🇸 美国 (United States) 117 R55
+  server: 38.22.17.52
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 136 R50
+  server: 38.22.17.231
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | shadowsocks-2179486709
+  type: ss
+  server: 169.197.141.121
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: US | 🇺🇸 美国 (United States) 53 R53
   server: 67.220.74.193
   port: 19999
@@ -609,65 +697,72 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 58
-  server: 173.232.182.90
+- name: US | 🇺🇸 美国 (United States) 128
+  server: 38.121.43.39
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | C4B6C9
-  type: ss
-  server: 173.232.182.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 37 ⚠R
-  server: 38.64.138.103
+- name: US | 🇺🇸 美国 (United States) 50
+  server: 162.251.61.239
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 122 ⚠R
-  server: 38.83.114.56
+- name: US | 🇺🇸 美国 (United States) 75 ⚠R
+  server: 167.88.63.15
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | 1643B7
-  type: ss
-  server: 167.88.62.39
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | 1C1A62
-  type: ss
-  server: 167.88.62.7
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | CF3D94
-  type: ss
-  server: 38.68.135.46
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 21
-  server: 67.220.67.139
+- name: US | 🇺🇸 美国 (United States) 102 R50
+  server: 172.111.36.219
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 40 R66
-  server: 38.68.135.30
+- name: US | 🇺🇸 美国 (United States) 74
+  server: 172.111.36.163
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 97 R52
+  server: 68.67.199.216
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 172 R60
+  server: 38.22.17.66
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 71
+  server: 68.67.199.54
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 | USA 13
+  type: vmess
+  server: 169.197.141.231
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
 - name: US | 🇺🇸 美国 (United States) 127 ⚠R
   server: 38.68.134.53
   port: 19999
@@ -682,29 +777,28 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 142 R52
-  server: 173.232.182.45
+- name: 'US | 美国(yudou99.com 玉豆分享) #3'
+  type: ss
+  server: 79.127.248.75
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 06 ⚠R
+  server: 38.68.134.139
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 82 R62
-  server: 38.68.135.212
+- name: US | 🇺🇸 美国 (United States) 40 R66
+  server: 38.68.135.30
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 86
-  server: 66.163.125.62
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 135 ⚠R
-  server: 167.88.62.34
+- name: US | 🇺🇸 美国 (United States) 21
+  server: 67.220.67.139
   port: 19999
   udp: true
   type: ss
@@ -717,163 +811,8 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.18.33.141
-  port: 443
-  uuid: 0575005f-0ba9-4d6d-85e0-4a6a8cbafc1b
-  network: ws
-  tls: true
-  servername: kclx.eu.org
-  client-fingerprint: chrome
-  ws-opts:
-    path: /154.16.10.34-8080
-    headers:
-      Host: kclx.eu.org
-- name: US | 🇺🇸 美国 (United States) 81
-  server: 67.220.71.252
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 148 R64
-  server: 167.88.62.112
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 79 R64
-  server: 167.88.62.42
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 60
-  server: 173.232.182.162
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 84 R43
-  server: 38.91.107.161
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 96 R50
-  server: 38.22.17.147
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 128
-  server: 38.121.43.39
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 262
-  server: 38.64.138.196
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 267
-  server: 38.128.66.26
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 111 R71
-  server: 38.114.121.145
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: US | 🇺🇸 美国 (United States) 212
   server: 173.232.182.54
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 06 ⚠R
-  server: 38.68.134.139
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 68
-  server: 199.189.85.67
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 206 R57
-  server: 216.106.178.221
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇫🇷FR_104|1012KB/s|M003-260806 [68910201d6e8]
-  type: vless
-  server: 104.16.183.101
-  port: 2087
-  uuid: dbbed131-4ae8-4297-a102-438a2e19b0d9
-  network: ws
-  tls: true
-  servername: ghzo7q51sn2b5e2i1670v7dmx.pages.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /vl/c5R0DRvdSoEZO90UjW3StIJxLpFWZod?ed=2560
-    headers:
-      Host: ghzo7q51sn2b5e2i1670v7dmx.pages.dev
-- name: US | 🇫🇷FR_28|509KB/s|M003-260806 [9bd4188dd09c]
-  type: vless
-  server: www.hcaptcha.com
-  port: 80
-  uuid: 33ad0b97-01c5-48b0-8530-440b90e756aa
-  network: ws
-  ws-opts:
-    path: /ZSwEHuFy9lC7zgDp?ed=2560
-    headers:
-      Host: worker3.faniw6556.workers.dev
-- name: US | 🇺🇸 美国 (United States) 89 ⚠R
-  server: 38.22.17.164
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 107 R40
-  server: 38.121.43.82
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 162 R50
-  server: 167.88.63.102
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 91 R52
-  server: 68.67.199.45
   port: 19999
   udp: true
   type: ss
@@ -886,22 +825,8 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 97 R52
-  server: 68.67.199.216
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 161
-  server: 38.22.17.215
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 94
-  server: 167.88.62.214
+- name: US | 🇺🇸 美国 (United States) 92 R74
+  server: 38.128.66.160
   port: 19999
   udp: true
   type: ss
@@ -914,255 +839,8 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 245 ⚠R
-  server: 38.121.43.206
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 72 ⚠R
-  server: 162.251.62.38
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 92 R74
-  server: 38.128.66.160
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 99
-  server: 68.67.199.81
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 'US | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] #2'
-  type: vless
-  server: 172.66.169.34
-  port: 443
-  uuid: 22424ee2-6fe3-42ca-9749-6d4c5a8acc82
-  network: ws
-  tls: true
-  servername: tn1r.eu.cc
-  client-fingerprint: chrome
-  ws-opts:
-    path: /id-pusat
-    headers:
-      Host: tn1r.eu.cc
-- name: US | 🇺🇸 美国 (United States) 102 R50
-  server: 172.111.36.219
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 154
-  server: 162.211.120.107
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 101 R50
-  server: 167.88.63.16
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 103 R64
-  server: 167.88.62.27
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 93
-  server: 67.220.73.211
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 95 R64
-  server: 162.251.60.93
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 144 R64
-  server: 169.197.140.227
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: US | 🇺🇸 美国 (United States) 41 ⚠R
-  server: 216.106.180.197
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 137
-  server: 67.220.71.53
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 175
-  server: 68.67.199.78
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: US | 🇺🇸 美国 (United States) 242 R64
-  server: 162.251.62.63
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: US | 🇺🇸 美国 (United States) 109
-  server: 172.111.36.38
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 100
-  server: 167.88.62.154
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2175252815
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 173.208.209.34
-  type: ss
-  udp: true
-- name: US | 🇺🇸 美国 (United States) 164 ⚠R
-  server: 67.220.67.197
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 110 R63
-  server: 38.68.134.94
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 187 R52
-  server: 68.67.199.87
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: US | 🇺🇸 美国 (United States) 98 R66
-  server: 38.121.43.33
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 191
-  server: 68.67.199.107
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: US | 🇺🇸 美国 (United States) 255
-  server: 173.232.182.161
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 'US | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] #3'
-  type: vless
-  server: 172.66.0.1
-  port: 443
-  uuid: 22424ee2-6fe3-42ca-9749-6d4c5a8acc82
-  network: ws
-  tls: true
-  servername: tn1r.eu.cc
-  client-fingerprint: chrome
-  ws-opts:
-    path: /id-pusat
-    headers:
-      Host: tn1r.eu.cc
-- name: US | 🇺🇸 美国 (United States) 125 ⚠R
-  server: 66.185.30.186
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 257
-  server: 148.72.132.151
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: US | 🇺🇸 美国 (United States) 208 R52
-  server: 173.232.182.168
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: US | 🇺🇸 美国 (United States) 168 ⚠R
-  server: 38.143.66.204
+- name: US | 🇺🇸 美国 (United States) 148 R64
+  server: 167.88.62.112
   port: 19999
   udp: true
   type: ss
@@ -1175,49 +853,324 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2178649022
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 69.30.254.115
-  type: ss
-  udp: true
-- name: US | 🇺🇸 美国 (United States) 172 R60
-  server: 38.22.17.66
+- name: US | 🇺🇸 美国 (United States) 60
+  server: 173.232.182.162
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 'US | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] #4'
-  type: vless
-  server: tn1r.eu.cc
-  port: 443
-  uuid: 22424ee2-6fe3-42ca-9749-6d4c5a8acc82
-  network: ws
+- name: US | 🇺🇸 美国 (United States) 135 ⚠R
+  server: 167.88.62.34
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 142 R52
+  server: 173.232.182.45
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 80 R51
+  server: 38.91.100.21
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 165
+  server: 216.152.155.212
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: tn1r.eu.cc
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: US | 🇺🇸 美国 (United States) 68
+  server: 199.189.85.67
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 87 R50
+  server: 38.83.114.120
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 70 R67
+  server: 162.251.61.109
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 73 R54
+  server: 67.220.73.115
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 91 R52
+  server: 68.67.199.45
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 58
+  server: 173.232.182.90
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 76 R72
+  server: 67.220.73.222
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 164 ⚠R
+  server: 67.220.67.197
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 67 R52
+  server: 68.67.199.234
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 72 ⚠R
+  server: 162.251.62.38
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 77
+  server: 68.67.199.108
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 88 ⚠R
+  server: 216.152.155.210
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 120 ⚠R
+  server: 172.111.36.156
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 122 ⚠R
+  server: 38.83.114.56
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 149
+  server: 38.22.17.102
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 245 ⚠R
+  server: 38.121.43.206
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 United States, Los Angeles | [BL]
+  type: vless
+  server: 68.67.199.151
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | 🇺🇸 美国 (United States) 85 R70
+  server: 38.121.43.212
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 86
+  server: 66.163.125.62
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 138 R50
+  server: 38.121.43.119
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 89 ⚠R
+  server: 38.22.17.164
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 125 ⚠R
+  server: 66.185.30.186
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 198
+  server: 95.173.217.115
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 93
+  server: 67.220.73.211
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #2'
+  type: vless
+  server: 68.67.199.70
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
   client-fingerprint: chrome
-  ws-opts:
-    path: /id-pusat
-    headers:
-      Host: tn1r.eu.cc
-- name: US | 🇺🇸 美国 (United States) 195 R45
-  server: 185.116.172.18
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #3'
+  type: vless
+  server: 68.67.199.88
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | 🇺🇸 美国 (United States) 82 R62
+  server: 38.68.135.212
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 104 R64
-  server: 216.106.178.233
+- name: US | 🇺🇸 美国 (United States) 99
+  server: 68.67.199.81
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 199 R52
-  server: 68.67.199.132
+- name: US | 🇺🇸 美国 (United States) 107 R40
+  server: 38.121.43.82
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 109
+  server: 172.111.36.38
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 41 ⚠R
+  server: 216.106.180.197
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 81
+  server: 67.220.71.252
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 95 R64
+  server: 162.251.60.93
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 134 R52
+  server: 68.67.199.135
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 146 R52
+  server: 68.67.199.36
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 247
+  server: 68.233.32.20
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 79 R64
+  server: 167.88.62.42
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 167 R52
+  server: 157.254.251.6
   port: 11371
   udp: true
   type: vmess
@@ -1227,20 +1180,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2175252727
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 69.30.251.27
-  type: ss
-  udp: true
-- name: US | 🇺🇸 美国 (United States) 147 R52
-  server: 45.43.206.162
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: US | 🇺🇸 美国 (United States) 179 R52
   server: 68.67.199.33
   port: 11371
@@ -1263,22 +1202,35 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2179946337
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 208.110.83.234
-  type: ss
-  udp: true
-- name: US | 🇺🇸 美国 (United States) 157 R66
-  server: 139.64.165.6
+- name: 'US | 🇺🇸 United States, Los Angeles | [BL] #4'
+  type: vless
+  server: 68.67.199.250
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | 🇺🇸 美国 (United States) 126 ⚠R
+  server: 38.114.121.171
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 186
-  server: 68.67.199.150
+- name: US | 🇺🇸 美国 (United States) 69 R67
+  server: 67.220.74.86
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 175
+  server: 68.67.199.78
   port: 11371
   udp: true
   type: vmess
@@ -1288,47 +1240,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: US | 🇺🇸 美国 (United States) 149
-  server: 38.22.17.102
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 119 R64
-  server: 139.64.165.174
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 129 R57
-  server: 172.111.36.27
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 146 R52
-  server: 68.67.199.36
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | C51F5C
-  type: ss
-  server: 176.116.34.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2175252786
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 69.197.129.51
-  type: ss
-  udp: true
 - name: US | 🇺🇸 美国 (United States) 176 R52
   server: 68.67.199.89
   port: 1270
@@ -1340,30 +1251,15 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: US | 🇺🇸 美国 (United States) 185
-  server: 68.67.199.80
-  port: 1270
+- name: US | 🇺🇸 美国 (United States) 129 R57
+  server: 172.111.36.27
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: US | 🇺🇸 美国 (United States) 197 R52
-  server: 216.122.186.44
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: US | 🇺🇸 美国 (United States) 170
-  server: 139.64.164.90
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 90
+  server: 38.91.106.139
   port: 19999
   udp: true
   type: ss
@@ -1376,22 +1272,9 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 105
-  server: 198.46.187.31
-  port: 52001
-  udp: true
-  type: vless
-  uuid: 408f08d0-898a-43ab-80b8-574c739ecfb1
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: BlGA_6mnhd_yhrrlaD48mnFsp4oZaI-TCC1RNoYSuis
-    short-id: ef48b69e71f89afb
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: US | 🇺🇸 美国 (United States) 190 R52
-  server: 68.67.199.123
-  port: 11371
+- name: US | 🇺🇸 美国 (United States) 203 R64
+  server: 142.202.48.98
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -1400,59 +1283,13 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: US | US 🇺🇸 | @Raydikalx | 67E438
-  type: ss
-  server: 167.88.61.6
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 106
-  server: 173.232.182.117
+- name: US | 🇺🇸 美国 (United States) 206 R57
+  server: 216.106.178.221
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 138 R50
-  server: 38.121.43.119
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 169 R45
-  server: 176.116.34.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 247
-  server: 68.233.32.20
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 246 R62
-  server: 169.197.142.83
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- alterId: 0
-  cipher: auto
-  name: US | vmess-2179945415
-  network: tcp
-  port: 1270
-  server: 208.110.83.234
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: US | 🇺🇸 美国 (United States) 188
   server: 173.232.182.115
   port: 52014
@@ -1466,15 +1303,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: US | 🇺🇸 美国 (United States) 134 R52
-  server: 68.67.199.135
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 250 R45
-  server: 185.116.172.17
+- name: US | 🇺🇸 美国 (United States) 191
+  server: 68.67.199.107
   port: 1270
   udp: true
   type: vmess
@@ -1484,29 +1314,36 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: US | 🇺🇸 美国 (United States) 163
-  server: 38.64.138.6
+- name: US | 🇺🇸 美国 (United States) 262
+  server: 38.64.138.196
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 159
-  server: 129.146.73.150
-  port: 50356
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: d5GvsVFuKl5uxVOEvXxgerOWX5onj0IZM3RI2i4l/hc=
-- name: US | 🇺🇸 美国 (United States) 183 R57
-  server: 67.220.70.102
+- name: US | 🇺🇸 美国 (United States) 94
+  server: 167.88.62.214
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 156 R72
-  server: 169.197.141.121
+- name: US | 🇺🇸 美国 (United States) 100
+  server: 167.88.62.154
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 103 R64
+  server: 167.88.62.27
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 211 R52
+  server: 216.122.186.53
   port: 1270
   udp: true
   type: vmess
@@ -1516,33 +1353,9 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 'US | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] #5'
-  type: vless
-  server: 104.18.41.190
-  port: 443
-  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
-  network: ws
-  tls: true
-  servername: ex3r.qzz.io
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sg-orcl
-    headers:
-      Host: ex3r.qzz.io
-- name: US | 🇺🇸 美国 (United States) 234
-  server: 68.67.199.105
+- name: US | 🇺🇸 美国 (United States) 186
+  server: 68.67.199.150
   port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: US | 🇺🇸 美国 (United States) 236 R52
-  server: 68.67.199.26
-  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -1562,8 +1375,26 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: US | 🇺🇸 美国 (United States) 222 R52
-  server: 216.122.186.6
+- name: US | 🇺🇸 美国 (United States) 230 ⚠R
+  server: 38.64.138.84
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2175252815
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 173.208.209.34
+  type: ss
+  udp: true
+- name: US | 🇺🇸 美国 (United States) 187 R52
+  server: 68.67.199.87
   port: 11371
   udp: true
   type: vmess
@@ -1573,76 +1404,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: US | 🇺🇸 美国 (United States) 118
-  server: 173.232.182.160
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: US | 🇺🇸 美国 (United States) 203 R64
-  server: 142.202.48.98
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: US | 🇺🇸 美国 (United States) 211 R52
-  server: 216.122.186.53
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: US | 🇺🇸 美国 (United States) 213 R50
-  server: 68.67.199.116
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: US | 🇺🇸 美国 (United States) 266 R66
-  server: 139.64.165.6
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: US | 🇺🇸 美国 (United States) 239 R52
-  server: 216.122.186.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: US | 🇺🇸 美国 (United States) 167 R52
-  server: 157.254.251.6
+- name: US | 🇺🇸 美国 (United States) 207 R50
+  server: 68.67.199.114
   port: 11371
   udp: true
   type: vmess
@@ -1652,9 +1415,63 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: US | 🇺🇸 美国 (United States) 137
+  server: 67.220.71.53
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 197 R52
+  server: 216.122.186.44
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: US | 🇺🇸 美国 (United States) 208 R52
+  server: 173.232.182.168
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: US | 🇺🇸 美国 (United States) 106
+  server: 173.232.182.117
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: US | 🇺🇸 美国 (United States) 209 R52
   server: 216.122.186.51
   port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: US | 🇺🇸 美国 (United States) 267
+  server: 38.128.66.26
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 156 R72
+  server: 169.197.141.121
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -1674,21 +1491,15 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: US | 🇺🇸 美国 (United States) 259 R69
-  server: 169.197.141.126
-  port: 52014
+- name: US | 🇺🇸 美国 (United States) 154
+  server: 162.211.120.107
+  port: 19999
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: US | 🇺🇸 美国 (United States) 230 ⚠R
-  server: 38.64.138.84
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 239 R52
+  server: 216.122.186.8
   port: 1270
   udp: true
   type: vmess
@@ -1698,9 +1509,49 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: US | 🇺🇸 美国 (United States) 155
-  server: 38.64.138.190
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2179946337
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 208.110.83.234
+  type: ss
+  udp: true
+- name: US | 🇺🇸 美国 (United States) 185
+  server: 68.67.199.80
   port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: US | 🇺🇸 美国 (United States) 190 R52
+  server: 68.67.199.123
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: US | 🇺🇸 美国 (United States) 199 R52
+  server: 68.67.199.132
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: US | 🇺🇸 美国 (United States) 234
+  server: 68.67.199.105
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -1722,8 +1573,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: US | 🇺🇸 美国 (United States) 165
-  server: 216.152.155.212
+- name: US | 🇺🇸 美国 (United States) 236 R52
+  server: 68.67.199.26
   port: 1270
   udp: true
   type: vmess
@@ -1733,15 +1584,349 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: US | 🇺🇸 美国 (United States) 113 R71
-  server: 68.233.42.146
+- name: US | 🇺🇸 美国 (United States) 143 ⚠R
+  server: 38.64.138.149
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: US | 🇺🇸 美国 (United States) 168 ⚠R
+  server: 38.143.66.204
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2178649022
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 69.30.254.115
+  type: ss
+  udp: true
+- name: US | 🇺🇸 美国 (United States) 251 ⚠R
+  server: 38.114.121.53
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: US | 🇺🇸 美国 (United States) 222 R52
+  server: 216.122.186.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2175252727
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 69.30.251.27
+  type: ss
+  udp: true
+- name: US | 🇺🇸 美国 (United States) 213 R50
+  server: 68.67.199.116
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: US | 🇺🇸 美国 (United States) 257
+  server: 148.72.132.151
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2175252786
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 69.197.129.51
+  type: ss
+  udp: true
+- name: US | 🇺🇸 美国 (United States) 155
+  server: 38.64.138.190
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: US | 🇺🇸 美国 (United States) 157 R66
+  server: 139.64.165.6
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 110 R63
+  server: 38.68.134.94
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 147 R52
+  server: 45.43.206.162
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 255
+  server: 173.232.182.161
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: US | 🇺🇸 美国 (United States) 205
   server: 162.251.60.11
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: US | 🇺🇸 美国 (United States) 144 R64
+  server: 169.197.140.227
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: US | 🇺🇸 美国 (United States) 242 R64
+  server: 162.251.62.63
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: US | 🇺🇸 美国 (United States) 217 ⚠R
+  server: 87.249.134.168
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: US | 🇺🇸 美国 (United States) 170
+  server: 139.64.164.90
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- alterId: 0
+  cipher: auto
+  name: US | vmess-2179945415
+  network: tcp
+  port: 1270
+  server: 208.110.83.234
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US | 🇺🇸 美国 (United States) 246 R62
+  server: 169.197.142.83
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 160
+  server: 149.248.20.98
+  port: 443
+  udp: true
+  type: vmess
+  uuid: a18814d7-0789-4716-812a-8fba3e829ce1
+  alterId: 0
+  cipher: auto
+- name: US | 🇺🇸 美国 (United States) 264
+  server: 38.64.138.6
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: US | 🇺🇸 美国 (United States) 169 R45
+  server: 176.116.34.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 250 R45
+  server: 185.116.172.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: US | 🇺🇸 美国 (United States) 195 R45
+  server: 185.116.172.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 119 R64
+  server: 139.64.165.174
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 183 R57
+  server: 67.220.70.102
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 159
+  server: 129.146.73.150
+  port: 50356
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: d5GvsVFuKl5uxVOEvXxgerOWX5onj0IZM3RI2i4l/hc=
+- name: US | 🇺🇸 美国 (United States) 118
+  server: 173.232.182.160
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: US | 🇺🇸 美国 (United States) 105
+  server: 198.46.187.31
+  port: 52001
+  udp: true
+  type: vless
+  uuid: 408f08d0-898a-43ab-80b8-574c739ecfb1
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: BlGA_6mnhd_yhrrlaD48mnFsp4oZaI-TCC1RNoYSuis
+    short-id: ef48b69e71f89afb
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: US | 🇺🇸 美国 (United States) 266 R66
+  server: 139.64.165.6
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: US | 🇺🇸 美国 (United States) 174
+  server: 23.238.110.6
+  port: 443
+  udp: true
+  type: vless
+  uuid: 052ff513-0ecd-42cd-b724-190fb42c67b4
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 1_CSS7nA3U8kSSv58ByLZ00QiWviEabgHdH6KpjwBTs
+    short-id: b53f8b8c
+  servername: apple.com
+  client-fingerprint: random
+- name: US | 🇺🇸 美国 (United States) 173
+  server: 45.43.206.97
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
+- name: IE | 🇺🇸 美国 (United States) 204 R45
+  server: 185.204.92.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: US | 🇺🇸 美国 (United States) 231 R52
+  server: 45.43.206.134
   port: 1270
   udp: true
   type: vmess
@@ -1762,21 +1947,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: US | US 🇺🇸 | @Raydikalx | 441117
-  type: vless
-  server: 45.43.206.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
+- name: US | 🇺🇸 美国 (United States) 233 R52
+  server: 45.43.206.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: US | 🇺🇸 美国 (United States) 207 R50
-  server: 68.67.199.114
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: US | 🇺🇸 美国 (United States) 253 R52
+  server: 45.43.206.123
   port: 11371
   udp: true
   type: vmess
@@ -1786,32 +1969,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: US | 🇺🇸 美国 (United States) 173
-  server: 45.43.206.97
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: firefox
-- name: US | 🇺🇸 美国 (United States) 174
-  server: 23.238.110.6
-  port: 443
-  udp: true
-  type: vless
-  uuid: 052ff513-0ecd-42cd-b724-190fb42c67b4
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 1_CSS7nA3U8kSSv58ByLZ00QiWviEabgHdH6KpjwBTs
-    short-id: b53f8b8c
-  servername: apple.com
-  client-fingerprint: random
 - name: US | 🇺🇸 美国 (United States) 189 R52
   server: 45.43.206.16
   port: 52014
@@ -1825,64 +1982,16 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: firefox
-- name: IE | US 🇺🇸 | @Raydikalx | 3145D2
-  type: vmess
-  server: 185.204.92.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: US | US 🇺🇸 | @Raydikalx | 7BFD76
-  type: vmess
-  server: 45.43.206.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: US | 🇺🇸 美国 (United States) 253 R52
-  server: 45.43.206.123
+- name: US | 🇺🇸 美国 (United States) 113 R71
+  server: 68.233.42.146
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 223 R52
+  server: 45.43.206.60
   port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: US | US 🇺🇸 | @Raydikalx | F7EAED
-  type: vmess
-  server: 104.21.0.1
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  network: ws
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: US | 🇺🇸 美国 (United States) 231 R52
-  server: 45.43.206.134
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: US | 🇺🇸 美国 (United States) 233 R52
-  server: 45.43.206.17
-  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -1904,39 +2013,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: US | 🇺🇸 美国 (United States) 198
-  server: 95.173.217.115
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 223 R52
-  server: 45.43.206.60
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: US | 🇺🇸 美国 (United States) 235 R45
   server: 176.116.34.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: IE | 🇺🇸 美国 (United States) 204 R45
-  server: 185.204.92.7
   port: 52014
   udp: true
   type: vless
@@ -1961,6 +2039,19 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: firefox
+- name: US | 🇺🇸 美国 (United States) 196 R56
+  server: 169.197.142.126
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
 - name: US | 🇺🇸 美国 (United States) 237
   server: 107.174.218.92
   port: 8443
@@ -1969,19 +2060,6 @@ proxies:
   password: dHv013vydkcElOjBP24jhj
   sni: 107.174.218.92
   skip-cert-verify: false
-- name: US | 🌐 Anycast-IP | 🇨🇦 | [BL]
-  type: vless
-  server: www.speedtest.net
-  port: 443
-  uuid: d72527e1-0091-46ad-ba0b-e2197613ffed
-  network: ws
-  tls: true
-  servername: fetu-h75c.biso-8npjxp.workers.dev
-  client-fingerprint: ios
-  ws-opts:
-    path: /stream/DEVCOP/e2197613ffed?ed=2048
-    headers:
-      Host: fetu-h75c.biso-8npjxp.workers.dev
 - alterId: 0
   cipher: auto
   name: DE | vmess-2177887508
@@ -1994,31 +2072,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: US | vmess-2169236205
-  network: tcp
-  port: 1270
-  server: 83.245.45.8
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: US | 🇺🇸 美国 (United States) 221
-  server: 5.161.18.186
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3c86ce8d-764e-4268-8271-2b6315919a4c
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M
-    short-id: 82ac653a007b1ae8
-  servername: www.ya.ru
-  client-fingerprint: chrome
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: SE | vless-2174437885
@@ -2033,56 +2086,55 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: US | [1033ms] 🇫🇷FR_65|542KB/s|B004-260618 [07e2a8fb9e
-  client-fingerprint: chrome
-  network: ws
+- name: US | 🇺🇸 美国 (United States) 221
+  server: 5.161.18.186
   port: 443
-  server: a2c.ir
-  sub_tag: B004-260618
+  udp: true
+  type: vless
+  uuid: 3c86ce8d-764e-4268-8271-2b6315919a4c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M
+    short-id: 82ac653a007b1ae8
+  servername: www.ya.ru
+  client-fingerprint: chrome
+- alterId: 0
+  cipher: auto
+  name: US | vmess-2169236205
+  network: tcp
+  port: 1270
+  server: 83.245.45.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: DE | vless-2182187226
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  server: 64.204.192.121
+  servername: anytype.io
   tls: true
   type: vless
   udp: true
-  uuid: bc591bd5-3fc9-9f3e-b194-939100000004
-  ws-opts:
-    headers:
-      Host: flow-turbo-727.deloy10120.workers.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; Moto G (5) Build/NPPS25.137-93-14)
-        AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: flow-turbo-727.deloy10120.workers.dev
-- name: US | 🇺🇸 美国 (United States) 217 ⚠R
-  server: 87.249.134.168
-  port: 1270
-  udp: true
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+- name: US | 🇺🇸 美国 | USA 3
   type: vmess
+  server: 216.106.183.18
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
+  network: tcp
   tls: true
   servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: US | 🇩🇪DE_97|968KB/s|M003-260806 [a33c6aca16e0]
-  type: vless
-  server: 104.24.181.93
-  port: 8443
-  uuid: 50414e45-4c5f-5a45-5553-02f655f579ee
-  network: ws
-  tls: true
-  servername: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
-  client-fingerprint: ios
-  ws-opts:
-    path: /stream/PANEL_ZEUS/02f655f579ee
-    headers:
-      Host: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
-- cipher: aes-256-gcm
-  name: HK | shadowsocks-2170448619
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.44.9
-  type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: HK | shadowsocks-2179486683
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -2090,59 +2142,26 @@ proxies:
   server: 151.247.44.18
   type: ss
   udp: true
-- name: CA | [2778ms] 🇫🇮FI_18|671KB/s|M003-260806 [c78bca31d1
-  alpn:
-  - http/1.1
-  encryption: none
-  network: ws
-  port: 443
-  server: 188.114.98.0
-  sub_tag: M003-260806
-  tls: true
-  type: vless
+- cipher: aes-256-gcm
+  name: HK | shadowsocks-2170448619
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.44.9
+  type: ss
   udp: true
-  uuid: 50414e45-4c5f-5a45-5553-5a447647929f
-  ws-opts:
-    headers:
-      Host: bbz1x6eau6gs.88bahpu62r.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/51.0.2704.106 Safari/537.36
-    path: /stream/PANEL_ZEUS/5a447647929f
-  xudp: true
-  packet-encoding: xudp
-  servername: bbz1x6eau6gs.88bahpu62r.workers.dev
-- name: US | [849ms] 🇺🇸US_322|410KB/s|M003-260806 [6c4caf7d1c
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 443
-  server: cdn1.salamfox.ir
-  sub_tag: M003-260806
-  tls: true
-  type: vless
+- name: US | 🇺🇸 美国 (United States) 259 R69
+  server: 169.197.141.126
+  port: 52014
   udp: true
-  uuid: 5eae7479-a9e0-46e7-af35-0bf270fcf92b
-  ws-opts:
-    headers:
-      Host: cdn1.salamfox.ir
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/31.0.1650.57 Safari/537.36
-    path: /5eae7479-a9e0-46e7-af35-0bf270fcf92b
-  xudp: true
-  packet-encoding: xudp
-  servername: cdn1.salamfox.ir
-- name: US | 🇱🇺 Luxembourg, Bissen | [BL]
   type: vless
-  server: 172.67.159.162
-  port: 443
-  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
-  network: ws
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: abibas.nl.eu.org
-  ws-opts:
-    path: /l33tLhx0SFASG4l9FERJ1g
-    headers:
-      Host: abibas.nl.eu.org
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: TR | vless-2157337722
@@ -2157,181 +2176,20 @@ proxies:
   type: vless
   udp: true
   uuid: 45e66283-51ea-4184-8104-bef27b73b989
-- name: US | 🇩🇪 Germany 10
-  type: vless
-  server: 104.24.9.103
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: US | 🇩🇪 Germany 19
-  type: vless
-  server: 188.114.99.137
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  servername: site.check-looks.space
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: CA | 🇫🇷FR_284|302KB/s|M003-260806 [e545bd884c98]
-  alpn:
-  - http/1.1
-  encryption: none
-  network: ws
-  port: 443
-  server: 188.114.98.0
-  sub_tag: M003-260806
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: HK | vless-2174470764
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 151.247.44.16
+  servername: cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: 70756c73-0000-4000-8000-650000000000
-  ws-opts:
-    headers:
-      Host: parsa-panel-u48we.wotic15356.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.77 Safari/537.36
-    path: /pulse
-  xudp: true
-  packet-encoding: xudp
-  servername: parsa-panel-u48we.wotic15356.workers.dev
-- name: US | 🇩🇪 Germany 22
-  type: vless
-  server: 104.17.145.43
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  servername: site.check-looks.space
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: CA | 🇩🇪 Germany 23
-  type: vless
-  server: 188.114.97.6
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  servername: site.check-looks.space
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: US | 🇺🇸US_302|333KB/s|B007-260618 [2a86ce8c01aa]
-  alterId: 0
-  cipher: auto
-  network: ws
-  port: 8443
-  server: 104.18.37.116
-  skip-cert-verify: false
-  sub_tag: B007-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-  xudp: true
-  packet-encoding: xudp
-  servername: v2ray1.dozapp.xyz
-- name: US | 🇩🇪DE_124|225KB/s|B007-260618 [6a5e947a7221]
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 2083
-  server: 172.64.150.13
-  sub_tag: B007-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  ws-opts:
-    headers:
-      Host: site.check-looks.space
-      User-Agent: Mozilla/5.0 (X11; U; Linux x86_64; en-US) AppleWebKit/533.2 (KHTML,
-        like Gecko) Chrome/5.0.342.1 Safari/533.2
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: site.check-looks.space
-- name: CA | 🇩🇪DE_147|270KB/s|B007-260618 [9d085bba0176]
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 2083
-  server: 162.159.152.118
-  sub_tag: B007-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  ws-opts:
-    headers:
-      Host: site.check-looks.space
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/41.0.2272.118 Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: site.check-looks.space
-- name: US | 🇺🇸US_293|196KB/s|M003-260806 [1fd050760a61]
-  alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  network: ws
-  port: 8443
-  server: chatgpt.com
-  skip-cert-verify: false
-  sub_tag: M003-260806
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-  xudp: true
-  packet-encoding: xudp
-  servername: v2ray1.dozapp.xyz
-- name: US | 🇩🇪DE_8|280KB/s|M003-260806 [ff6ef16d58fd]
-  client-fingerprint: chrome
-  network: ws
-  port: 2083
-  server: 104.26.14.111
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  ws-opts:
-    headers:
-      Host: site.check-looks.space
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/68.0.3440.106 Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: site.check-looks.space
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
   name: HK | vmess-2168967990
@@ -2340,6 +2198,30 @@ proxies:
   server: 151.247.44.6
   servername: xmfhlpy.com
   skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: HK | vmess-2168967984
+  network: tcp
+  port: 1270
+  server: 151.247.44.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: HK | vmess-2170064714
+  network: tcp
+  port: 1270
+  server: 151.247.44.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
@@ -2360,51 +2242,6 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: HK | vmess-2168967984
-  network: tcp
-  port: 1270
-  server: 151.247.44.8
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: HK | vless-2174470764
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 151.247.44.16
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: CA | 🇺🇸US_338|72KB/s|M003-260806 [20c83db043a8]
-  alterId: 0
-  cipher: auto
-  network: ws
-  port: 8443
-  server: 188.114.96.3
-  skip-cert-verify: false
-  sub_tag: M003-260806
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-  xudp: true
-  packet-encoding: xudp
-  servername: v2ray1.dozapp.xyz
-- alterId: 0
-  cipher: auto
   name: HK | vmess-2177090773
   network: tcp
   port: 11371
@@ -2415,46 +2252,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: HK | vmess-2170064714
-  network: tcp
-  port: 1270
-  server: 151.247.44.17
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: US | 🇩🇪 Germany 26
-  type: vless
-  server: 104.17.145.145
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  servername: site.check-looks.space
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-    headers:
-      Host: site.check-looks.space
-- name: US | 🇩🇪 Germany 29
-  type: vless
-  server: 172.64.150.205
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  servername: site.check-looks.space
-  client-fingerprint: ios
-  network: ws
-  ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-    headers:
-      Host: site.check-looks.space
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: US | vless-2174863045
@@ -2469,6 +2266,401 @@ proxies:
   type: vless
   udp: true
   uuid: 32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac
+- name: US | 🇯🇵JP_45|320KB/s|A004-260618 [44d30be8039a]
+  type: vless
+  server: 216.144.233.50
+  port: 23103
+  uuid: 1b777abb-e104-408e-b2a0-db3a38f433e4
+  network: tcp
+  tls: true
+  servername: www.bing.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 8DXCULqdASe-VnpQUvrlqiHUg6O272H0Xj3NUxmk1Qw
+    short-id: 68fe8b46be07cec2
+- name: US | 🇯🇵 Japan, Inzai (Otsuka) | [BL]
+  type: vless
+  server: 104.19.48.107
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: US | 🇸🇬SG_30|146KB/s|M003-260806 [61895227b11c]
+  type: vless
+  server: 8.6.112.4
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | ❓Other_89|148KB/s|M003-260806 [e3f9e77174c8]
+  type: vless
+  server: 8.6.112.86
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  servername: free.nadun.store
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: PL | 🇸🇬SG_28|378KB/s|M003-260806 [e4c24975433a]
+  type: vless
+  server: 185.193.30.94
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | 🇸🇬SG_12|155KB/s|M003-260806 [21b23faea3dd]
+  type: vless
+  server: 104.18.37.228
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  servername: free.nadun.store
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | ❓Other_82|128KB/s|M003-260806 [0317b5b2d4d0]
+  type: vless
+  server: 104.19.229.21
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | 🇸🇬SG_19|105KB/s|M003-260806 [768f1447b60c]
+  type: vless
+  server: 104.26.13.54
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: CA | 🇸🇬SG_14|203KB/s|M003-260806 [3fa33e241448]
+  type: vless
+  server: 188.114.96.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | 🇸🇬SG_21|148KB/s|A004-260618 [8c7f9ac406ea]
+  type: vless
+  server: 172.64.154.211
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | 🇸🇬SG_37|190KB/s|M003-260806 [61564dc6bdad]
+  type: vless
+  server: 199.181.197.1
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | 🇸🇬SG_23|130KB/s|M003-260806 [646b931e33c5]
+  type: vless
+  server: 104.18.32.47
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | 🇸🇬SG_13|312KB/s|M003-260806 [d95f0c4c29bd]
+  type: vless
+  server: 172.64.155.209
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | 🇸🇬SG_16|395KB/s|M003-260806 [ff997ce3c038]
+  type: vless
+  server: 104.16.118.43
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | 🇸🇬SG_36|299KB/s|M003-260806 [49cf176f9388]
+  type: vless
+  server: 104.18.33.45
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | 🇸🇬SG_18|285KB/s|M003-260806 [8a9a7684d2ce]
+  type: vless
+  server: 172.64.146.66
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | 🇩🇪DE_37|530KB/s|M003-260806 [f8a604355ca8]
+  network: ws
+  port: 2052
+  server: 104.19.45.205
+  sub_tag: M003-260806
+  type: vless
+  udp: true
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  ws-opts:
+    headers:
+      Host: eu02.123450908.xyz
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/60.0.3112.101 Safari/537.36
+    path: /rain1226
+  xudp: true
+  packet-encoding: xudp
+  servername: eu02.123450908.xyz
+- name: US | 🇸🇬SG_25|157KB/s|M003-260806 [7c7c848b74ce]
+  type: vless
+  server: 104.18.21.69
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | 🇸🇬 Singapore 17
+  type: vless
+  server: 172.67.68.157
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | 🇱🇰[www.v2nodes.com] vless-LK-7...
+  type: vless
+  server: 104.16.148.244
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | 🇸🇬SG_24|180KB/s|M003-260806 [1b3e63d6c3b1]
+  type: vless
+  server: 104.18.41.190
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: CA | 🇸🇬SG_20|134KB/s|M003-260806 [ad99f64fd9c3]
+  type: vless
+  server: 188.114.98.0
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | vless-2172048730
+  type: vless
+  server: 172.67.75.172
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  client-fingerprint: unsafe
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | ❓Other_126|141KB/s|M003-260806 [39ec3064de9c]
+  type: vless
+  server: 104.16.0.1
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: US | 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+  type: vmess
+  server: 188.114.99.137
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: guanwang.awsno.com
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: US | 🇺🇸 美国 (United States) 265
+  server: guanwang.awsno.com
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: guanwang.awsno.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+- name: US | 🇸🇬SG_35|135KB/s|M003-260806 [133b2a45db3f]
+  type: vless
+  server: 104.18.30.133
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  servername: free.nadun.store
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | 🇸🇬SG_25|228KB/s|M003-260806 [06f6bddf4a42]
+  type: vless
+  server: 104.20.5.134
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | 🇸🇬SG_22|145KB/s|M003-260806 [3090eb4e8e1b]
+  type: vless
+  server: 104.16.6.70
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: US | 🇩🇪DE_101|932KB/s|M003-260806 [ef6caa844600]
+  network: ws
+  port: 2052
+  server: 104.17.0.1
+  sub_tag: M003-260806
+  type: vless
+  udp: true
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  ws-opts:
+    headers:
+      Host: eu02.123450908.xyz
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/41.0.2228.0 Safari/537.36
+    path: /rain1226
+  xudp: true
+  packet-encoding: xudp
+  servername: eu02.123450908.xyz
+- name: US | 🇩🇪DE_22|1002KB/s|B007-260618 [c99e3e2a1896]
+  encryption: none
+  network: ws
+  port: 2052
+  server: 172.67.146.84
+  sub_tag: B007-260618
+  type: vless
+  udp: true
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  ws-opts:
+    headers:
+      Host: eu02.123450908.xyz
+      User-Agent: Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/70.0.3538.67 Safari/537.36
+    path: /rain1226
+  xudp: true
+  packet-encoding: xudp
+- name: US | ❓Other_87|116KB/s|M003-260806 [8081209f3efe]
+  type: vless
+  server: 104.26.0.1
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: CA | ❓Other_9|503KB/s|M003-260806 [540ace238796]
+  network: ws
+  port: 2052
+  server: 188.114.97.3
+  sub_tag: M003-260806
+  type: vless
+  udp: true
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  ws-opts:
+    headers:
+      Host: eu02.123450908.xyz
+      User-Agent: Mozilla/5.0 (Linux; Android 7.1; vivo 1716 Build/N2G47H) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/61.0.3163.98 Mobile Safari/537.36
+    path: /rain1226
+  xudp: true
+  packet-encoding: xudp
+  servername: eu02.123450908.xyz
+- name: US | 🇩🇪DE_176|135KB/s|M003-260806 [8a5537cb5e02]
+  client-fingerprint: chrome
+  network: ws
+  port: 2083
+  server: 104.16.7.70
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  ws-opts:
+    headers:
+      Host: site.check-looks.space
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/36.0.1985.143 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: site.check-looks.space
 - name: US | 🇩🇪DE_129|185KB/s|M003-260806 [5223d99ad579]
   client-fingerprint: chrome
   encryption: none
@@ -2489,737 +2681,309 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: site.check-looks.space
-- name: US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
-  type: vless
-  server: 104.17.139.193
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  network: ws
-  tls: true
-  servername: site.check-looks.space
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 'US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL] #2'
-  type: vless
-  server: 104.17.138.33
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  network: ws
-  tls: true
-  servername: site.check-looks.space
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: US | 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  type: vless
-  server: 162.159.254.3
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: firefox
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 'US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL] #3'
-  type: vless
-  server: 104.16.79.73
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  network: ws
-  tls: true
-  servername: site.check-looks.space
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: US | 🇩🇪DE_176|135KB/s|M003-260806 [8a5537cb5e02]
-  client-fingerprint: chrome
-  network: ws
-  port: 2083
-  server: 104.16.7.70
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  ws-opts:
-    headers:
-      Host: site.check-looks.space
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/36.0.1985.143 Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: site.check-looks.space
-- name: 'US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL] #4'
-  type: vless
-  server: 104.17.157.48
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  network: ws
-  tls: true
-  servername: site.check-looks.space
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: US | 🇸🇬SG_28|120KB/s|M003-260806 [61895227b11c]
-  type: vless
-  server: 8.6.112.4
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: US | 🇸🇬SG_29|384KB/s|M003-260806 [acfaa5b11ed9]
-  type: vless
-  server: 8.6.112.86
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: US | ❓Other_83|122KB/s|M003-260806 [b2e056dbdd84]
-  type: vless
-  server: 172.64.146.66
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  servername: free.nadun.store
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: US | 🇸🇬SG_17|380KB/s|M003-260806 [646b931e33c5]
-  type: vless
-  server: 104.18.32.47
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 'US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL] #5'
-  type: vless
-  server: 104.19.229.21
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  network: ws
-  tls: true
-  servername: site.check-looks.space
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: US | 🇸🇬 Singapore 18
-  type: vless
-  server: 172.67.68.157
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: US | 🇸🇬SG_15|226KB/s|A004-260618 [8c7f9ac406ea]
-  type: vless
-  server: 172.64.154.211
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: US | ❓Other_82|128KB/s|M003-260806 [0317b5b2d4d0]
-  type: vless
-  server: 104.19.229.21
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: US | 🇸🇬 Singapore 17
-  type: vless
-  server: 104.16.148.244
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: CA | 🇸🇬SG_14|203KB/s|M003-260806 [3fa33e241448]
-  type: vless
-  server: 188.114.96.6
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: US | 🇸🇬SG_16|129KB/s|M003-260806 [15ad002de88f]
-  type: vless
-  server: 104.18.30.133
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: US | 🇸🇬SG_19|105KB/s|M003-260806 [768f1447b60c]
-  type: vless
-  server: 104.26.13.54
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: US | 🇸🇬SG_12|155KB/s|M003-260806 [21b23faea3dd]
-  type: vless
-  server: 104.18.37.228
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  servername: free.nadun.store
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: US | 🇸🇬SG_25|157KB/s|M003-260806 [7c7c848b74ce]
-  type: vless
-  server: 104.18.21.69
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: US | 🇩🇪DE_178|321KB/s|M003-260806 [d3eb8536d0b5]
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 2083
-  server: 199.181.197.1
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  ws-opts:
-    headers:
-      Host: site.check-looks.space
-      User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; FIG-LX3) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.80 Mobile Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: site.check-looks.space
-- name: US | 🇸🇬SG_13|312KB/s|M003-260806 [d95f0c4c29bd]
-  type: vless
-  server: 172.64.155.209
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: US | 🇸🇬SG_18|219KB/s|M003-260806 [6b63d1b4228e]
-  type: vless
-  server: 104.26.12.54
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- cipher: 2022-blake3-aes-128-gcm
-  name: US | shadowsocks-2087325405
-  password: 1/XJ4FuKp5cmPrP+LDvGUQ==:eTX0Gm4urgfkyrATLduUHg==
-  port: 44326
-  server: 68.164.50.198
-  type: ss
-  udp: true
-- name: US | [1509ms] 🇹🇭TH_10|327KB/s|M003-260806 [f89e949c6c
-  network: ws
-  port: 80
-  server: aisplay.ais.co.th
-  sub_tag: M003-260806
-  type: vless
-  udp: true
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
-  ws-opts:
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/59.0.3071.115 Safari/537.36
-    path: /put
-  xudp: true
-  packet-encoding: xudp
-- client-fingerprint: firefox
-  name: LT | vless-2172470103
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 6vRaxW5wgYF3lA90j71X9OWWIkLyCb7FgVz7NaitQmI
-    short-id: 392a64e80208ccbf
-  server: 185.69.54.109
-  servername: ac41bet.lt1.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 98ee4378-7ea1-4578-ba6d-c3bbe1d615bb
-- type: vmess
-  name: US | 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
-  server: 172.67.190.164
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  cipher: auto
-  alterId: 0
-  tls: true
-  servername: guanwang.awsno.com
-  sni: guanwang.awsno.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: US | 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
-  type: vmess
-  server: 188.114.99.137
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  servername: guanwang.awsno.com
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: US | 🇺🇸US_336|194KB/s|M003-260806 [9e85c3fbefb8]
-  alterId: 0
-  cipher: auto
-  network: ws
-  port: 8443
-  server: 104.26.0.1
-  skip-cert-verify: false
-  sub_tag: M003-260806
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-  xudp: true
-  packet-encoding: xudp
-  servername: v2ray1.dozapp.xyz
-- name: US | 🇺🇸 美国 (United States) 265
-  server: guanwang.awsno.com
-  port: 443
-  udp: true
-  type: vmess
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: guanwang.awsno.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-- name: US | 🇺🇸 美国 (United States) 35 ⚠R
-  server: 23.154.136.42
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: PL | 🇩🇪DE_177|264KB/s|M003-260806 [d3b652e55c87]
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 2083
-  server: 185.193.30.94
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  ws-opts:
-    headers:
-      Host: site.check-looks.space
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/56.0.2924.87 Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: site.check-looks.space
-- name: US | 🇺🇸US_307|145KB/s|K001-260618 [3b45cd76daf7]
-  alterId: '0'
-  cipher: auto
-  network: ws
-  port: 8443
-  server: 104.24.200.94
-  skip-cert-verify: false
-  sub_tag: K001-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-  xudp: true
-  packet-encoding: xudp
-  servername: v2ray1.dozapp.xyz
-- name: US | 🇺🇸 美国 (United States) 251 ⚠R
-  server: 38.114.121.53
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
 proxy-groups:
 - name: 1C 干净机房
   type: select
   proxies:
-  - US | 🇺🇸 美国 (United States) 34 ⚠R
-  - US | 🇺🇸 美国 (United States) 55 R66
-  - US | 🇺🇸 美国 (United States) 03
-  - US | 🇺🇸 美国 (United States) 33
-  - US | 🇺🇸 美国 (United States) 46 ⚠R
   - US | 🇺🇸 美国 (United States) 02 R64
+  - US | US 🇺🇸 | @Raydikalx | ADDC5A
+  - US | 🇺🇸 美国 (United States) 33
+  - US | US 🇺🇸 | @Raydikalx | 5CF576
+  - US | US 🇺🇸 | @Raydikalx | F5DEAB
+  - US | US 🇺🇸 | @Raydikalx | 6AD0D3
+  - US | US 🇺🇸 | @Raydikalx | CFAE89
+  - US | US 🇺🇸 | @Raydikalx | 60798F
+  - US | 🇺🇸 美国 (United States) 55 R66
+  - US | US 🇺🇸 | @Raydikalx | 91F172
+  - US | US 🇺🇸 | @Raydikalx | FC9EE9
+  - US | US 🇺🇸 | @Raydikalx | ECD61F
   - US | 🇺🇸 美国 (United States) 27 R66
-  - US | 🇺🇸 美国 (United States) 57 R64
+  - US | 🇺🇸 美国 (United States) 29 R56
+  - US | 🇺🇸 美国 (United States) 34 ⚠R
+  - US | 美国(yudou99.com 玉豆分享)
+  - US | 🇺🇸 美国 (United States) 03
+  - US | 🇺🇸 美国 (United States) 46 ⚠R
+  - US | US 🇺🇸 | @Raydikalx | BD5D80
+  - US | US 🇺🇸 | @Raydikalx | 8FDF35
+  - US | shadowsocks-2179486685
+  - US | 🇺🇸 美国 (United States) 35 ⚠R
+  - US | US 🇺🇸 | @Raydikalx | ACB957
+  - US | shadowsocks-2178649045
   - US | 🇺🇸 美国 (United States) 04
+  - US | US 🇺🇸 | @Raydikalx | 3028A2
+  - US | 🇺🇸 美国 (United States) 09 ⚠R
+  - US | US 🇺🇸 | @Raydikalx | 7245EF
+  - US | 🇺🇸 美国 (United States) 57 R64
+  - US | US 🇺🇸 | @Raydikalx | 92F2D6
+  - US | 🇺🇸 美国 (United States) 01 R50
+  - US | US 🇺🇸 | @Raydikalx | 1D8555
+  - US | 🇫🇷FR_50|227KB/s|K001-260618 [002f760ee26f]
+  - US | 🇺🇸 美国 (United States) 18 ⚠R
+  - US | 🇺🇸 US美国(mibei77.com 米贝节点分享)
+  - 'US | 美国(yudou99.com 玉豆分享) #2'
+  - US | 🇺🇸 美国 (United States) 10
+  - US | 🇺🇸 美国 (United States) 44
+  - US | US 🇺🇸 | @Raydikalx | DFE459
+  - US | 🇺🇸 美国 (United States) 13 R64
+  - US | 🇺🇸 美国 (United States) 39 ⚠R
+  - US | 🇺🇸 美国 (United States) 49 R69
+  - US | 🇺🇸US-38.22.17.130-0254
   - US | 🇫🇷FR_106|2.3MB/s|K001-260618 [b2de528b4ce5]
   - US | 🇺🇸 美国 (United States) 112 R65
-  - US | 🇺🇸 美国 (United States) 182 R59
-  - US | 🇫🇷FR_50|227KB/s|K001-260618 [002f760ee26f]
-  - US | 🇺🇸 美国 (United States) 09 ⚠R
-  - US | 🇺🇸 美国 (United States) 29 R56
   - US | 🇺🇸 美国 (United States) 32
-  - US | 🇺🇸 美国 (United States) 77
-  - US | 🇺🇸 美国 (United States) 80 R51
-  - US | 🇺🇸 美国 (United States) 01 R50
-  - US | 🇺🇸 美国 (United States) 07 R73
-  - US | 🇺🇸 美国 (United States) 71
-  - US | 🇺🇸 美国 (United States) 31
-  - US | 🇺🇸 美国 (United States) 49 R69
-  - US | 🇺🇸 美国 (United States) 52
-  - US | 🇺🇸 美国 (United States) 18 ⚠R
-  - US | 🇺🇸 美国 (United States) 38 ⚠R
-  - US | 🇺🇸 美国 (United States) 39 ⚠R
-  - US | 🇺🇸 美国 (United States) 44
-  - US | 🇺🇸 美国 (United States) 45
-  - US | 🇺🇸 美国 (United States) 74
-  - US | 🇺🇸 美国 (United States) 75 ⚠R
-  - US | 🇺🇸 美国 (United States) 83 R52
-  - US | 🇺🇸 美国 (United States) 66 ⚠R
   - US | 🇺🇸 美国 (United States) 26
-  - US | 🇺🇸 美国 (United States) 11
-  - US | 🇺🇸 美国 (United States) 67 R52
-  - US | 🇺🇸 美国 (United States) 126 ⚠R
+  - US | 🇺🇸 美国 (United States) 31
+  - US | 🇺🇸 美国 (United States) 38 ⚠R
+  - US | 🇺🇸 美国 (United States) 66 ⚠R
+  - US | 🇺🇸 美国 (United States) 162 R50
+  - US | 🇺🇸 美国 (United States) 37 ⚠R
+  - US | 🇺🇸 美国 (United States) 161
+  - US | 🇺🇸 美国 (United States) 182 R59
+  - US | 🇺🇸 美国 (United States) 15
   - US | 🇺🇸 美国 (United States) 47
-  - US | 🇫🇷FR_32|140KB/s|M003-260806 [46449016aeb4]
-  - US | 🇺🇸 美国 (United States) 70 R67
-  - US | 🇺🇸 美国 (United States) 05 R67
+  - US | 🇺🇸 美国 (United States) 96 R50
+  - US | 🇺🇸 美国 (United States) 23 ⚠R
+  - US | 🇺🇸 美国 (United States) 83 R52
+  - US | 🇺🇸 美国 (United States) 101 R50
+  - US | 🇺🇸 美国 (United States) 07 R73
+  - US | 🇺🇸 美国 (United States) 20 R67
+  - US | 🇺🇸 美国 (United States) 24 R70
+  - US | 🇺🇸 美国 (United States) 52
   - US | 🇺🇸 美国 (United States) 12 ⚠R
-  - US | 🇺🇸 美国 (United States) 48
-  - US | 🇺🇸 美国 (United States) 42
+  - US | 🇺🇸 美国 (United States) 51 R60
+  - US | US 🇺🇸 | @Raydikalx | 32EF14
+  - US | shadowsocks-2179486829
+  - US | 🇺🇸 美国 (United States) 45
+  - US | 🇺🇸 美国 (United States) 104 R64
+  - US | 🇺🇸 美国 (United States) 163
   - US | 🇺🇸 美国 (United States) 08 R64
-  - US | 🇺🇸 美国 (United States) 120 ⚠R
   - US | 🇺🇸 美国 (United States) 14 R52
+  - US | 🇺🇸 美国 (United States) 48
+  - US | 🇺🇸 美国 (United States) 16 ⚠R
+  - US | 🇺🇸 美国 (United States) 19
+  - US | 🇺🇸 美国 (United States) 42
+  - US | 🇺🇸 美国 (United States) 59 ⚠R
   - US | 🇺🇸 美国 (United States) 22
   - US | 🇺🇸 美国 (United States) 43
-  - US | 🇺🇸 美国 (United States) 51 R60
-  - US | 🇺🇸 美国 (United States) 87 R50
-  - US | 🇺🇸 美国 (United States) 117 R55
-  - US | 🇺🇸 美国 (United States) 15
-  - US | 🇺🇸 美国 (United States) 16 ⚠R
-  - US | 🇺🇸 美国 (United States) 20 R67
-  - US | 🇺🇸 美国 (United States) 85 R70
-  - US | 🇺🇸 美国 (United States) 88 ⚠R
-  - US | 🇺🇸 美国 (United States) 23 ⚠R
-  - US | 🇺🇸 美国 (United States) 50
-  - US | 🇺🇸 美国 (United States) 73 R54
-  - US | 🇺🇸 美国 (United States) 13 R64
-  - US | 🇺🇸 美国 (United States) 69 R67
-  - US | 🇺🇸 美国 (United States) 76 R72
-  - US | 🇫🇷FR_113|867KB/s|M003-260806 [5b10d17c4afc]
-  - US | 🇺🇸 美国 (United States) 136 R50
-  - US | 🇺🇸 美国 (United States) 141 R71
-  - US | 🇺🇸 美国 (United States) 10
+  - US | 🇺🇸 美国 (United States) 05 R67
   - US | 🇺🇸 美国 (United States) 54 R64
-  - US | 🇫🇷FR_106|3.2MB/s|M003-260806 [725353d9f8f9]
-  - CA | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  - US | 🇺🇸 美国 (United States) 24 R70
+  - US | 🇺🇸 美国 (United States) 84 R43
+  - US | 🇺🇸 美国 (United States) 98 R66
   - US | 🇺🇸 美国 (United States) 25 R72
-  - US | 🇫🇷FR_27|178KB/s|M003-260806 [e746ee61b320]
-  - US | 🇺🇸 美国 (United States) 19
-  - US | 🇺🇸 美国 (United States) 59 ⚠R
-  - US | 🇫🇷FR_105|980KB/s|M003-260806 [c5e7b33f602f]
-  - CA | 🇫🇷FR_102|1.6MB/s|M003-260806 [16ae8492efc7]
+  - US | 🇺🇸 美国 | USA 30
+  - US | 🇺🇸 美国 (United States) 111 R71
+  - US | 🇺🇸 美国 (United States) 11
+  - US | 🇺🇸 美国 (United States) 141 R71
+  - US | 🇺🇸 美国 | USA 15
+  - US | 🇺🇸 美国 (United States) 117 R55
+  - US | 🇺🇸 美国 (United States) 136 R50
+  - US | shadowsocks-2179486709
   - US | 🇺🇸 美国 (United States) 53 R53
-  - US | 🇺🇸 美国 (United States) 58
-  - US | US 🇺🇸 | @Raydikalx | C4B6C9
-  - US | 🇺🇸 美国 (United States) 37 ⚠R
-  - US | 🇺🇸 美国 (United States) 122 ⚠R
-  - US | US 🇺🇸 | @Raydikalx | 1643B7
-  - US | US 🇺🇸 | @Raydikalx | 1C1A62
-  - US | US 🇺🇸 | @Raydikalx | CF3D94
-  - US | 🇺🇸 美国 (United States) 21
-  - US | 🇺🇸 美国 (United States) 40 R66
+  - US | 🇺🇸 美国 (United States) 128
+  - US | 🇺🇸 美国 (United States) 50
+  - US | 🇺🇸 美国 (United States) 75 ⚠R
+  - US | 🇺🇸 美国 (United States) 102 R50
+  - US | 🇺🇸 美国 (United States) 74
+  - US | 🇺🇸 美国 (United States) 97 R52
+  - US | 🇺🇸 美国 (United States) 172 R60
+  - US | 🇺🇸 美国 (United States) 71
+  - US | 🇺🇸 美国 | USA 13
   - US | 🇺🇸 美国 (United States) 127 ⚠R
   - US | 🇺🇸 美国 (United States) 130 R50
-  - US | 🇺🇸 美国 (United States) 142 R52
-  - US | 🇺🇸 美国 (United States) 82 R62
-  - US | 🇺🇸 美国 (United States) 86
-  - US | 🇺🇸 美国 (United States) 135 ⚠R
-  - US | 🇺🇸 美国 (United States) 151 R67
-  - US | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  - US | 🇺🇸 美国 (United States) 81
-  - US | 🇺🇸 美国 (United States) 148 R64
-  - US | 🇺🇸 美国 (United States) 79 R64
-  - US | 🇺🇸 美国 (United States) 60
-  - US | 🇺🇸 美国 (United States) 84 R43
-  - US | 🇺🇸 美国 (United States) 96 R50
-  - US | 🇺🇸 美国 (United States) 128
-  - US | 🇺🇸 美国 (United States) 262
-  - US | 🇺🇸 美国 (United States) 267
-  - US | 🇺🇸 美国 (United States) 111 R71
-  - US | 🇺🇸 美国 (United States) 212
+  - 'US | 美国(yudou99.com 玉豆分享) #3'
   - US | 🇺🇸 美国 (United States) 06 ⚠R
-  - US | 🇺🇸 美国 (United States) 68
-  - US | 🇺🇸 美国 (United States) 206 R57
-  - US | 🇫🇷FR_104|1012KB/s|M003-260806 [68910201d6e8]
-  - US | 🇫🇷FR_28|509KB/s|M003-260806 [9bd4188dd09c]
-  - US | 🇺🇸 美国 (United States) 89 ⚠R
-  - US | 🇺🇸 美国 (United States) 107 R40
-  - US | 🇺🇸 美国 (United States) 162 R50
-  - US | 🇺🇸 美国 (United States) 91 R52
+  - US | 🇺🇸 美国 (United States) 40 R66
+  - US | 🇺🇸 美国 (United States) 21
+  - US | 🇺🇸 美国 (United States) 151 R67
+  - US | 🇺🇸 美国 (United States) 212
   - US | 🇺🇸 美国 (United States) 28 R50
-  - US | 🇺🇸 美国 (United States) 97 R52
-  - US | 🇺🇸 美国 (United States) 161
-  - US | 🇺🇸 美国 (United States) 94
-  - US | 🇺🇸 美国 (United States) 121
-  - US | 🇺🇸 美国 (United States) 245 ⚠R
-  - US | 🇺🇸 美国 (United States) 72 ⚠R
   - US | 🇺🇸 美国 (United States) 92 R74
-  - US | 🇺🇸 美国 (United States) 99
-  - 'US | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] #2'
-  - US | 🇺🇸 美国 (United States) 102 R50
-  - US | 🇺🇸 美国 (United States) 154
-  - US | 🇺🇸 美国 (United States) 101 R50
-  - US | 🇺🇸 美国 (United States) 103 R64
-  - US | 🇺🇸 美国 (United States) 93
-  - US | 🇺🇸 美国 (United States) 95 R64
-  - US | 🇺🇸 美国 (United States) 144 R64
-  - US | 🇺🇸 美国 (United States) 41 ⚠R
-  - US | 🇺🇸 美国 (United States) 137
-  - US | 🇺🇸 美国 (United States) 175
-  - US | 🇺🇸 美国 (United States) 242 R64
-  - US | 🇺🇸 美国 (United States) 109
-  - US | 🇺🇸 美国 (United States) 100
-  - US | shadowsocks-2175252815
-  - US | 🇺🇸 美国 (United States) 164 ⚠R
-  - US | 🇺🇸 美国 (United States) 110 R63
-  - US | 🇺🇸 美国 (United States) 187 R52
-  - US | 🇺🇸 美国 (United States) 98 R66
-  - US | 🇺🇸 美国 (United States) 191
-  - US | 🇺🇸 美国 (United States) 255
-  - 'US | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] #3'
-  - US | 🇺🇸 美国 (United States) 125 ⚠R
-  - US | 🇺🇸 美国 (United States) 257
-  - US | 🇺🇸 美国 (United States) 208 R52
-  - US | 🇺🇸 美国 (United States) 168 ⚠R
+  - US | 🇺🇸 美国 (United States) 121
+  - US | 🇺🇸 美国 (United States) 148 R64
   - US | 🇺🇸 美国 (United States) 263
-  - US | shadowsocks-2178649022
-  - US | 🇺🇸 美国 (United States) 172 R60
-  - 'US | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] #4'
-  - US | 🇺🇸 美国 (United States) 195 R45
-  - US | 🇺🇸 美国 (United States) 104 R64
-  - US | 🇺🇸 美国 (United States) 199 R52
-  - US | shadowsocks-2175252727
-  - US | 🇺🇸 美国 (United States) 147 R52
+  - US | 🇺🇸 美国 (United States) 60
+  - US | 🇺🇸 美国 (United States) 135 ⚠R
+  - US | 🇺🇸 美国 (United States) 142 R52
+  - US | 🇺🇸 美国 (United States) 80 R51
+  - US | 🇺🇸 美国 (United States) 165
+  - US | 🇺🇸 美国 (United States) 68
+  - US | 🇺🇸 美国 (United States) 87 R50
+  - US | 🇺🇸 美国 (United States) 70 R67
+  - US | 🇺🇸 美国 (United States) 73 R54
+  - US | 🇺🇸 美国 (United States) 91 R52
+  - US | 🇺🇸 美国 (United States) 58
+  - US | 🇺🇸 美国 (United States) 76 R72
+  - US | 🇺🇸 美国 (United States) 164 ⚠R
+  - US | 🇺🇸 美国 (United States) 67 R52
+  - US | 🇺🇸 美国 (United States) 72 ⚠R
+  - US | 🇺🇸 美国 (United States) 77
+  - US | 🇺🇸 美国 (United States) 88 ⚠R
+  - US | 🇺🇸 美国 (United States) 120 ⚠R
+  - US | 🇺🇸 美国 (United States) 122 ⚠R
+  - US | 🇺🇸 美国 (United States) 149
+  - US | 🇺🇸 美国 (United States) 245 ⚠R
+  - US | 🇺🇸 United States, Los Angeles | [BL]
+  - US | 🇺🇸 美国 (United States) 85 R70
+  - US | 🇺🇸 美国 (United States) 86
+  - US | 🇺🇸 美国 (United States) 138 R50
+  - US | 🇺🇸 美国 (United States) 89 ⚠R
+  - US | 🇺🇸 美国 (United States) 125 ⚠R
+  - US | 🇺🇸 美国 (United States) 198
+  - US | 🇺🇸 美国 (United States) 93
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #2'
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #3'
+  - US | 🇺🇸 美国 (United States) 82 R62
+  - US | 🇺🇸 美国 (United States) 99
+  - US | 🇺🇸 美国 (United States) 107 R40
+  - US | 🇺🇸 美国 (United States) 109
+  - US | 🇺🇸 美国 (United States) 41 ⚠R
+  - US | 🇺🇸 美国 (United States) 81
+  - US | 🇺🇸 美国 (United States) 95 R64
+  - US | 🇺🇸 美国 (United States) 134 R52
+  - US | 🇺🇸 美国 (United States) 146 R52
+  - US | 🇺🇸 美国 (United States) 247
+  - US | 🇺🇸 美国 (United States) 79 R64
+  - US | 🇺🇸 美国 (United States) 167 R52
   - US | 🇺🇸 美国 (United States) 179 R52
   - US | 🇺🇸 美国 (United States) 180 R52
-  - US | shadowsocks-2179946337
-  - US | 🇺🇸 美国 (United States) 157 R66
-  - US | 🇺🇸 美国 (United States) 186
-  - US | 🇺🇸 美国 (United States) 149
-  - US | 🇺🇸 美国 (United States) 119 R64
-  - US | 🇺🇸 美国 (United States) 129 R57
-  - US | 🇺🇸 美国 (United States) 146 R52
-  - US | US 🇺🇸 | @Raydikalx | C51F5C
-  - US | shadowsocks-2175252786
+  - 'US | 🇺🇸 United States, Los Angeles | [BL] #4'
+  - US | 🇺🇸 美国 (United States) 126 ⚠R
+  - US | 🇺🇸 美国 (United States) 69 R67
+  - US | 🇺🇸 美国 (United States) 175
   - US | 🇺🇸 美国 (United States) 176 R52
-  - US | 🇺🇸 美国 (United States) 185
-  - US | 🇺🇸 美国 (United States) 197 R52
-  - US | 🇺🇸 美国 (United States) 170
+  - US | 🇺🇸 美国 (United States) 129 R57
+  - US | 🇺🇸 美国 (United States) 90
   - US | 🇺🇸 美国 (United States) 108 R66
-  - US | 🇺🇸 美国 (United States) 105
-  - US | 🇺🇸 美国 (United States) 190 R52
-  - US | US 🇺🇸 | @Raydikalx | 67E438
-  - US | 🇺🇸 美国 (United States) 106
-  - US | 🇺🇸 美国 (United States) 138 R50
-  - US | 🇺🇸 美国 (United States) 169 R45
-  - US | 🇺🇸 美国 (United States) 247
-  - US | 🇺🇸 美国 (United States) 246 R62
-  - US | vmess-2179945415
-  - US | 🇺🇸 美国 (United States) 188
-  - US | 🇺🇸 美国 (United States) 134 R52
-  - US | 🇺🇸 美国 (United States) 250 R45
-  - US | 🇺🇸 美国 (United States) 163
-  - US | 🇺🇸 美国 (United States) 159
-  - US | 🇺🇸 美国 (United States) 183 R57
-  - US | 🇺🇸 美国 (United States) 156 R72
-  - 'US | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] #5'
-  - US | 🇺🇸 美国 (United States) 234
-  - US | 🇺🇸 美国 (United States) 236 R52
-  - US | 🇺🇸 美国 (United States) 229 R52
-  - US | 🇺🇸 美国 (United States) 222 R52
-  - US | 🇺🇸 美国 (United States) 118
   - US | 🇺🇸 美国 (United States) 203 R64
+  - US | 🇺🇸 美国 (United States) 206 R57
+  - US | 🇺🇸 美国 (United States) 188
+  - US | 🇺🇸 美国 (United States) 191
+  - US | 🇺🇸 美国 (United States) 262
+  - US | 🇺🇸 美国 (United States) 94
+  - US | 🇺🇸 美国 (United States) 100
+  - US | 🇺🇸 美国 (United States) 103 R64
   - US | 🇺🇸 美国 (United States) 211 R52
-  - US | 🇺🇸 美国 (United States) 213 R50
-  - US | 🇺🇸 美国 (United States) 266 R66
-  - US | 🇺🇸 美国 (United States) 239 R52
-  - US | 🇺🇸 美国 (United States) 167 R52
-  - US | 🇺🇸 美国 (United States) 209 R52
-  - US | 🇺🇸 美国 (United States) 210 R52
-  - US | 🇺🇸 美国 (United States) 259 R69
+  - US | 🇺🇸 美国 (United States) 186
+  - US | 🇺🇸 美国 (United States) 229 R52
   - US | 🇺🇸 美国 (United States) 230 ⚠R
-  - US | 🇺🇸 美国 (United States) 155
-  - US | 🇺🇸 美国 (United States) 133 R52
-  - US | 🇺🇸 美国 (United States) 165
-  - US | 🇺🇸 美国 (United States) 113 R71
-  - US | 🇺🇸 美国 (United States) 205
-  - US | 🇺🇸 美国 (United States) 232
-  - US | US 🇺🇸 | @Raydikalx | 441117
+  - US | shadowsocks-2175252815
+  - US | 🇺🇸 美国 (United States) 187 R52
   - US | 🇺🇸 美国 (United States) 207 R50
-  - US | 🇺🇸 美国 (United States) 173
-  - US | 🇺🇸 美国 (United States) 174
-  - US | 🇺🇸 美国 (United States) 189 R52
-  - IE | US 🇺🇸 | @Raydikalx | 3145D2
-  - US | US 🇺🇸 | @Raydikalx | 7BFD76
-  - US | 🇺🇸 美国 (United States) 253 R52
-  - US | US 🇺🇸 | @Raydikalx | F7EAED
-  - US | 🇺🇸 美国 (United States) 231 R52
-  - US | 🇺🇸 美国 (United States) 233 R52
-  - US | 🇺🇸 美国 (United States) 226 R52
-  - US | 🇺🇸 美国 (United States) 198
-  - US | 🇺🇸 美国 (United States) 223 R52
-  - US | 🇺🇸 美国 (United States) 235 R45
-  - IE | 🇺🇸 美国 (United States) 204 R45
-  - IE | 🇺🇸 美国 (United States) 216 R45
-  - US | 🇺🇸 美国 (United States) 237
-  - US | 🌐 Anycast-IP | 🇨🇦 | [BL]
-  - DE | vmess-2177887508
-  - US | vmess-2169236205
-  - US | 🇺🇸 美国 (United States) 221
-  - SE | vless-2174437885
-  - US | [1033ms] 🇫🇷FR_65|542KB/s|B004-260618 [07e2a8fb9e
-  - US | 🇺🇸 美国 (United States) 217 ⚠R
-  - US | 🇩🇪DE_97|968KB/s|M003-260806 [a33c6aca16e0]
-  - HK | shadowsocks-2170448619
-  - HK | shadowsocks-2179486683
-  - CA | [2778ms] 🇫🇮FI_18|671KB/s|M003-260806 [c78bca31d1
-  - US | [849ms] 🇺🇸US_322|410KB/s|M003-260806 [6c4caf7d1c
-  - US | 🇱🇺 Luxembourg, Bissen | [BL]
-  - TR | vless-2157337722
-  - US | 🇩🇪 Germany 10
-  - US | 🇩🇪 Germany 19
-  - CA | 🇫🇷FR_284|302KB/s|M003-260806 [e545bd884c98]
-  - US | 🇩🇪 Germany 22
-  - CA | 🇩🇪 Germany 23
-  - US | 🇺🇸US_302|333KB/s|B007-260618 [2a86ce8c01aa]
-  - US | 🇩🇪DE_124|225KB/s|B007-260618 [6a5e947a7221]
-  - CA | 🇩🇪DE_147|270KB/s|B007-260618 [9d085bba0176]
-  - US | 🇺🇸US_293|196KB/s|M003-260806 [1fd050760a61]
-  - US | 🇩🇪DE_8|280KB/s|M003-260806 [ff6ef16d58fd]
-  - HK | vmess-2168967990
-  - HK | vless-2170321898
-  - HK | vmess-2168967984
-  - HK | vless-2174470764
-  - CA | 🇺🇸US_338|72KB/s|M003-260806 [20c83db043a8]
-  - HK | vmess-2177090773
-  - HK | vmess-2170064714
-  - US | 🇩🇪 Germany 26
-  - US | 🇩🇪 Germany 29
-  - US | vless-2174863045
-  - US | 🇩🇪DE_129|185KB/s|M003-260806 [5223d99ad579]
-  - US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
-  - 'US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL] #2'
-  - US | 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  - 'US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL] #3'
-  - US | 🇩🇪DE_176|135KB/s|M003-260806 [8a5537cb5e02]
-  - 'US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL] #4'
-  - US | 🇸🇬SG_28|120KB/s|M003-260806 [61895227b11c]
-  - US | 🇸🇬SG_29|384KB/s|M003-260806 [acfaa5b11ed9]
-  - US | ❓Other_83|122KB/s|M003-260806 [b2e056dbdd84]
-  - US | 🇸🇬SG_17|380KB/s|M003-260806 [646b931e33c5]
-  - 'US | 🇩🇪 Germany, Falkenstein | 🌐 | [BL] #5'
-  - US | 🇸🇬 Singapore 18
-  - US | 🇸🇬SG_15|226KB/s|A004-260618 [8c7f9ac406ea]
-  - US | ❓Other_82|128KB/s|M003-260806 [0317b5b2d4d0]
-  - US | 🇸🇬 Singapore 17
-  - CA | 🇸🇬SG_14|203KB/s|M003-260806 [3fa33e241448]
-  - US | 🇸🇬SG_16|129KB/s|M003-260806 [15ad002de88f]
-  - US | 🇸🇬SG_19|105KB/s|M003-260806 [768f1447b60c]
-  - US | 🇸🇬SG_12|155KB/s|M003-260806 [21b23faea3dd]
-  - US | 🇸🇬SG_25|157KB/s|M003-260806 [7c7c848b74ce]
-  - US | 🇩🇪DE_178|321KB/s|M003-260806 [d3eb8536d0b5]
-  - US | 🇸🇬SG_13|312KB/s|M003-260806 [d95f0c4c29bd]
-  - US | 🇸🇬SG_18|219KB/s|M003-260806 [6b63d1b4228e]
-  - US | shadowsocks-2087325405
-  - US | [1509ms] 🇹🇭TH_10|327KB/s|M003-260806 [f89e949c6c
-  - LT | vless-2172470103
-  - US | 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
-  - US | 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
-  - US | 🇺🇸US_336|194KB/s|M003-260806 [9e85c3fbefb8]
-  - US | 🇺🇸 美国 (United States) 265
-  - US | 🇺🇸 美国 (United States) 35 ⚠R
-  - PL | 🇩🇪DE_177|264KB/s|M003-260806 [d3b652e55c87]
-  - US | 🇺🇸US_307|145KB/s|K001-260618 [3b45cd76daf7]
+  - US | 🇺🇸 美国 (United States) 137
+  - US | 🇺🇸 美国 (United States) 197 R52
+  - US | 🇺🇸 美国 (United States) 208 R52
+  - US | 🇺🇸 美国 (United States) 106
+  - US | 🇺🇸 美国 (United States) 209 R52
+  - US | 🇺🇸 美国 (United States) 267
+  - US | 🇺🇸 美国 (United States) 156 R72
+  - US | 🇺🇸 美国 (United States) 210 R52
+  - US | 🇺🇸 美国 (United States) 154
+  - US | 🇺🇸 美国 (United States) 239 R52
+  - US | shadowsocks-2179946337
+  - US | 🇺🇸 美国 (United States) 185
+  - US | 🇺🇸 美国 (United States) 190 R52
+  - US | 🇺🇸 美国 (United States) 199 R52
+  - US | 🇺🇸 美国 (United States) 234
+  - US | 🇺🇸 美国 (United States) 133 R52
+  - US | 🇺🇸 美国 (United States) 236 R52
+  - US | 🇺🇸 美国 (United States) 143 ⚠R
+  - US | 🇺🇸 美国 (United States) 168 ⚠R
+  - US | shadowsocks-2178649022
   - US | 🇺🇸 美国 (United States) 251 ⚠R
+  - US | 🇺🇸 美国 (United States) 222 R52
+  - US | shadowsocks-2175252727
+  - US | 🇺🇸 美国 (United States) 213 R50
+  - US | 🇺🇸 美国 (United States) 257
+  - US | shadowsocks-2175252786
+  - US | 🇺🇸 美国 (United States) 155
+  - US | 🇺🇸 美国 (United States) 157 R66
+  - US | 🇺🇸 美国 (United States) 110 R63
+  - US | 🇺🇸 美国 (United States) 147 R52
+  - US | 🇺🇸 美国 (United States) 255
+  - US | 🇺🇸 美国 (United States) 205
+  - US | 🇺🇸 美国 (United States) 144 R64
+  - US | 🇺🇸 美国 (United States) 242 R64
+  - US | 🇺🇸 美国 (United States) 217 ⚠R
+  - US | 🇺🇸 美国 (United States) 170
+  - US | vmess-2179945415
+  - US | 🇺🇸 美国 (United States) 246 R62
+  - US | 🇺🇸 美国 (United States) 160
+  - US | 🇺🇸 美国 (United States) 264
+  - US | 🇺🇸 美国 (United States) 169 R45
+  - US | 🇺🇸 美国 (United States) 250 R45
+  - US | 🇺🇸 美国 (United States) 195 R45
+  - US | 🇺🇸 美国 (United States) 119 R64
+  - US | 🇺🇸 美国 (United States) 183 R57
+  - US | 🇺🇸 美国 (United States) 159
+  - US | 🇺🇸 美国 (United States) 118
+  - US | 🇺🇸 美国 (United States) 105
+  - US | 🇺🇸 美国 (United States) 266 R66
+  - US | 🇺🇸 美国 (United States) 174
+  - US | 🇺🇸 美国 (United States) 173
+  - IE | 🇺🇸 美国 (United States) 204 R45
+  - US | 🇺🇸 美国 (United States) 231 R52
+  - US | 🇺🇸 美国 (United States) 232
+  - US | 🇺🇸 美国 (United States) 233 R52
+  - US | 🇺🇸 美国 (United States) 253 R52
+  - US | 🇺🇸 美国 (United States) 189 R52
+  - US | 🇺🇸 美国 (United States) 113 R71
+  - US | 🇺🇸 美国 (United States) 223 R52
+  - US | 🇺🇸 美国 (United States) 226 R52
+  - US | 🇺🇸 美国 (United States) 235 R45
+  - IE | 🇺🇸 美国 (United States) 216 R45
+  - US | 🇺🇸 美国 (United States) 196 R56
+  - US | 🇺🇸 美国 (United States) 237
+  - DE | vmess-2177887508
+  - SE | vless-2174437885
+  - US | 🇺🇸 美国 (United States) 221
+  - US | vmess-2169236205
+  - DE | vless-2182187226
+  - US | 🇺🇸 美国 | USA 3
+  - HK | shadowsocks-2179486683
+  - HK | shadowsocks-2170448619
+  - US | 🇺🇸 美国 (United States) 259 R69
+  - TR | vless-2157337722
+  - HK | vless-2174470764
+  - HK | vmess-2168967990
+  - HK | vmess-2168967984
+  - HK | vmess-2170064714
+  - HK | vless-2170321898
+  - HK | vmess-2177090773
+  - US | vless-2174863045
+  - US | 🇯🇵JP_45|320KB/s|A004-260618 [44d30be8039a]
+  - US | 🇯🇵 Japan, Inzai (Otsuka) | [BL]
+  - US | 🇸🇬SG_30|146KB/s|M003-260806 [61895227b11c]
+  - US | ❓Other_89|148KB/s|M003-260806 [e3f9e77174c8]
+  - PL | 🇸🇬SG_28|378KB/s|M003-260806 [e4c24975433a]
+  - US | 🇸🇬SG_12|155KB/s|M003-260806 [21b23faea3dd]
+  - US | ❓Other_82|128KB/s|M003-260806 [0317b5b2d4d0]
+  - US | 🇸🇬SG_19|105KB/s|M003-260806 [768f1447b60c]
+  - CA | 🇸🇬SG_14|203KB/s|M003-260806 [3fa33e241448]
+  - US | 🇸🇬SG_21|148KB/s|A004-260618 [8c7f9ac406ea]
+  - US | 🇸🇬SG_37|190KB/s|M003-260806 [61564dc6bdad]
+  - US | 🇸🇬SG_23|130KB/s|M003-260806 [646b931e33c5]
+  - US | 🇸🇬SG_13|312KB/s|M003-260806 [d95f0c4c29bd]
+  - US | 🇸🇬SG_16|395KB/s|M003-260806 [ff997ce3c038]
+  - US | 🇸🇬SG_36|299KB/s|M003-260806 [49cf176f9388]
+  - US | 🇸🇬SG_18|285KB/s|M003-260806 [8a9a7684d2ce]
+  - US | 🇩🇪DE_37|530KB/s|M003-260806 [f8a604355ca8]
+  - US | 🇸🇬SG_25|157KB/s|M003-260806 [7c7c848b74ce]
+  - US | 🇸🇬 Singapore 17
+  - US | 🇱🇰[www.v2nodes.com] vless-LK-7...
+  - US | 🇸🇬SG_24|180KB/s|M003-260806 [1b3e63d6c3b1]
+  - CA | 🇸🇬SG_20|134KB/s|M003-260806 [ad99f64fd9c3]
+  - US | vless-2172048730
+  - US | ❓Other_126|141KB/s|M003-260806 [39ec3064de9c]
+  - US | 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+  - US | 🇺🇸 美国 (United States) 265
+  - US | 🇸🇬SG_35|135KB/s|M003-260806 [133b2a45db3f]
+  - US | 🇸🇬SG_25|228KB/s|M003-260806 [06f6bddf4a42]
+  - US | 🇸🇬SG_22|145KB/s|M003-260806 [3090eb4e8e1b]
+  - US | 🇩🇪DE_101|932KB/s|M003-260806 [ef6caa844600]
+  - US | 🇩🇪DE_22|1002KB/s|B007-260618 [c99e3e2a1896]
+  - US | ❓Other_87|116KB/s|M003-260806 [8081209f3efe]
+  - CA | ❓Other_9|503KB/s|M003-260806 [540ace238796]
+  - US | 🇩🇪DE_176|135KB/s|M003-260806 [8a5537cb5e02]
+  - US | 🇩🇪DE_129|185KB/s|M003-260806 [5223d99ad579]
 rules:
 - MATCH,1C 干净机房

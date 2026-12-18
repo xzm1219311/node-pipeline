@@ -1,23 +1,15 @@
 proxies:
-- name: US | 🇺🇸 美国 (United States) 34 ⚠R
-  server: 172.111.38.241
+- name: US | 🇺🇸 美国 (United States) 02 R64
+  server: 216.106.176.197
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 55 R66
-  server: 172.111.38.114
-  port: 19999
-  udp: true
+- name: US | US 🇺🇸 | @Raydikalx | ADDC5A
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 03
-  server: 172.111.38.69
+  server: 172.111.38.151
   port: 19999
-  udp: true
-  type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: US | 🇺🇸 美国 (United States) 33
@@ -27,32 +19,34 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 46 ⚠R
-  server: 216.106.176.123
-  port: 19999
-  udp: true
+- name: US | US 🇺🇸 | @Raydikalx | 5CF576
   type: ss
+  server: 172.111.38.103
+  port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 02 R64
-  server: 216.106.176.197
-  port: 19999
-  udp: true
+- name: US | US 🇺🇸 | @Raydikalx | F5DEAB
   type: ss
+  server: 172.111.38.161
+  port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 27 R66
-  server: 38.107.226.107
-  port: 19999
-  udp: true
+- name: US | US 🇺🇸 | @Raydikalx | 6AD0D3
   type: ss
+  server: 23.154.136.22
+  port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 57 R64
-  server: 142.202.49.109
-  port: 19999
-  udp: true
+- name: US | US 🇺🇸 | @Raydikalx | CFAE89
   type: ss
+  server: 172.111.38.130
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | US 🇺🇸 | @Raydikalx | 60798F
+  type: ss
+  server: 23.154.136.130
+  port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - client-fingerprint: safari
@@ -69,20 +63,6 @@ proxies:
   type: vless
   udp: true
   uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
-  dialer-proxy: FRONT
-- client-fingerprint: firefox
-  name: HK | vless-2167232309
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
-    short-id: ca82ffe0b09674f2
-  server: 210.0.244.253
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
   dialer-proxy: FRONT
 - cipher: aes-256-gcm
   name: VN | shadowsocks-2169848529
@@ -215,6 +195,131 @@ proxies:
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   dialer-proxy: FRONT
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2181958676
+  network: tcp
+  port: 11371
+  server: 87.82.61.33
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  dialer-proxy: FRONT
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2181958683
+  network: tcp
+  port: 11371
+  server: 87.82.61.114
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  dialer-proxy: FRONT
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2181958689
+  network: tcp
+  port: 1270
+  server: 87.82.61.98
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  dialer-proxy: FRONT
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2181958691
+  network: tcp
+  port: 1270
+  server: 87.82.61.89
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  dialer-proxy: FRONT
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2181958694
+  network: tcp
+  port: 1270
+  server: 87.82.61.71
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  dialer-proxy: FRONT
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2181958705
+  network: tcp
+  port: 1270
+  server: 87.82.61.80
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  dialer-proxy: FRONT
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2181958712
+  network: tcp
+  port: 1270
+  server: 87.82.61.125
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  dialer-proxy: FRONT
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2181958719
+  network: tcp
+  port: 11371
+  server: 87.82.61.51
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  dialer-proxy: FRONT
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2181958720
+  network: tcp
+  port: 11371
+  server: 87.82.61.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  dialer-proxy: FRONT
+- cipher: chacha20-ietf-poly1305
+  name: TR | shadowsocks-2182505741
+  password: wApgECv9idx-VpJcR6PbcQ
+  port: 1080
+  server: 206.1.103.76
+  type: ss
+  udp: true
+  dialer-proxy: FRONT
 - name: SG | 🇺🇸 美国 (United States) 256 R43
   server: 155.117.215.9
   port: 19999
@@ -253,19 +358,18 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - US | 🇺🇸 美国 (United States) 34 ⚠R
-  - US | 🇺🇸 美国 (United States) 55 R66
-  - US | 🇺🇸 美国 (United States) 03
-  - US | 🇺🇸 美国 (United States) 33
-  - US | 🇺🇸 美国 (United States) 46 ⚠R
   - US | 🇺🇸 美国 (United States) 02 R64
-  - US | 🇺🇸 美国 (United States) 27 R66
-  - US | 🇺🇸 美国 (United States) 57 R64
+  - US | US 🇺🇸 | @Raydikalx | ADDC5A
+  - US | 🇺🇸 美国 (United States) 33
+  - US | US 🇺🇸 | @Raydikalx | 5CF576
+  - US | US 🇺🇸 | @Raydikalx | F5DEAB
+  - US | US 🇺🇸 | @Raydikalx | 6AD0D3
+  - US | US 🇺🇸 | @Raydikalx | CFAE89
+  - US | US 🇺🇸 | @Raydikalx | 60798F
 - name: 3B 其他家宽硬骨头(链式)
   type: select
   proxies:
   - GB | vless-2163660267
-  - HK | vless-2167232309
   - VN | shadowsocks-2169848529
   - TR | vless-2169903545
   - GB | vless-2172650360
@@ -277,6 +381,16 @@ proxy-groups:
   - GB | shadowsocks-2179486730
   - GB | vmess-2181830258
   - GB | vless-2181831522
+  - GB | vmess-2181958676
+  - GB | vmess-2181958683
+  - GB | vmess-2181958689
+  - GB | vmess-2181958691
+  - GB | vmess-2181958694
+  - GB | vmess-2181958705
+  - GB | vmess-2181958712
+  - GB | vmess-2181958719
+  - GB | vmess-2181958720
+  - TR | shadowsocks-2182505741
   - SG | 🇺🇸 美国 (United States) 256 R43
   - SG | 🇺🇸 美国 (United States) 260 R43
   - SG | 🇺🇸 美国 (United States) 261 R43
