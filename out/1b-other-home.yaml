@@ -33,6 +33,20 @@ proxies:
   server: 123.31.38.177
   type: ss
   udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: TR | vless-2169903545
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+  server: 38.17.64.196
+  servername: 6eceedt.tr2.safetunn.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: GB | vless-2172650360
@@ -99,23 +113,30 @@ proxies:
   server: 87.82.61.27
   type: ss
   udp: true
-- name: SG | 🇺🇸 美国 (United States) 154 R43
-  server: 155.117.215.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
+- cipher: aes-256-gcm
+  name: GB | shadowsocks-2179486730
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SG | 🇺🇸 美国 (United States) 155 R43
+  port: 19999
+  server: 87.82.61.45
+  type: ss
+  udp: true
+- name: SG | 🇺🇸 美国 (United States) 166 R43
   server: 155.117.215.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SG | 🇺🇸 美国 (United States) 162 R43
-  server: 155.117.215.8
-  port: 1270
+- name: SG | 🇺🇸 美国 (United States) 168 R43
+  server: 155.117.215.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: SG | 🇺🇸 美国 (United States) 176 R43
+  server: 155.117.215.15
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -124,9 +145,9 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: SG | 🇺🇸 美国 (United States) 163 R43
-  server: 155.117.215.15
-  port: 11371
+- name: SG | 🇺🇸 美国 (United States) 178 R43
+  server: 155.117.215.8
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -142,15 +163,17 @@ proxy-groups:
   - GB | vless-2163660267
   - HK | vless-2167232309
   - VN | shadowsocks-2169848529
+  - TR | vless-2169903545
   - GB | vless-2172650360
   - GB | vless-2174437922
   - GB | vmess-2174518156
   - GB | vmess-2175334250
   - GB | shadowsocks-2175423031
   - GB | shadowsocks-2175423697
-  - SG | 🇺🇸 美国 (United States) 154 R43
-  - SG | 🇺🇸 美国 (United States) 155 R43
-  - SG | 🇺🇸 美国 (United States) 162 R43
-  - SG | 🇺🇸 美国 (United States) 163 R43
+  - GB | shadowsocks-2179486730
+  - SG | 🇺🇸 美国 (United States) 166 R43
+  - SG | 🇺🇸 美国 (United States) 168 R43
+  - SG | 🇺🇸 美国 (United States) 176 R43
+  - SG | 🇺🇸 美国 (United States) 178 R43
 rules:
 - MATCH,1B 其他国家家宽+原生
