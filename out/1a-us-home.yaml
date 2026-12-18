@@ -37,8 +37,8 @@ proxies:
   type: vless
   udp: true
   uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
-- name: US | 🇺🇸 美国 (United States) 35 R44
-  server: 142.214.215.218
+- name: US | 🇺🇸 美国 (United States) 17 R69
+  server: 151.245.168.2
   port: 52014
   udp: true
   type: vless
@@ -50,7 +50,80 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: US | 🇺🇸 美国 (United States) 115
+- name: US | 🇺🇸 美国 (United States) 56 R44
+  server: 142.214.215.218
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 61 R44
+  server: 140.150.199.42
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 64
+  server: 82.148.230.249
+  port: 443
+  udp: true
+  type: vless
+  uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
+    short-id: ae003b493b7cb759
+  servername: www.apple.com
+  client-fingerprint: random
+- name: US | 🇺🇸 美国 (United States) 139 R44
+  server: 140.150.199.50
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 158 R44
+  server: 142.214.215.218
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: US | 🇺🇸 美国 (United States) 184 R40
+  server: 173.249.207.201
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5d35fcae-4237-4793-a486-9d10288e2e88
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 0W0qZu1-eOksQDK3kM8pcea-UzJNR4hRBY0XkPLNy2E
+    short-id: d1c51c91c8878dc1
+  servername: aws.amazon.com
+  client-fingerprint: chrome
+- name: US | 🇺🇸 美国 (United States) 192
+  server: 82.148.230.250
+  port: 443
+  udp: true
+  type: vless
+  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
+    short-id: 34d522eb873ccc55
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: US | 🇺🇸 美国 (United States) 193
   server: 154.9.249.77
   port: 20244
   udp: true
@@ -63,33 +136,7 @@ proxies:
     path: /b085d8e6
     headers:
       Host: 154.9.249.77
-- name: US | 🇺🇸 美国 (United States) 131
-  server: 82.148.230.250
-  port: 443
-  udp: true
-  type: vless
-  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
-    short-id: 34d522eb873ccc55
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: US | 🇺🇸 美国 (United States) 140 R40
-  server: 173.249.207.201
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5d35fcae-4237-4793-a486-9d10288e2e88
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 0W0qZu1-eOksQDK3kM8pcea-UzJNR4hRBY0XkPLNy2E
-    short-id: d1c51c91c8878dc1
-  servername: aws.amazon.com
-  client-fingerprint: firefox
-- name: US | 🇺🇸 美国 (United States) 141
+- name: US | 🇺🇸 美国 (United States) 214
   server: 38.76.150.25
   port: 443
   udp: true
@@ -101,13 +148,7 @@ proxies:
     public-key: R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA
     short-id: b55cf7eaff554a3d
   servername: gateway.icloud.com
-  client-fingerprint: firefox
-- name: US | US 🇺🇸 | @Raydikalx | 91CB74
-  type: ss
-  server: 142.214.215.218
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  client-fingerprint: chrome
 proxy-groups:
 - name: 1A 美国家宽+原生
   type: select
@@ -115,11 +156,15 @@ proxy-groups:
   - US | vless-2115983729
   - US | vless-2115983736
   - US | vless-2135168959
-  - US | 🇺🇸 美国 (United States) 35 R44
-  - US | 🇺🇸 美国 (United States) 115
-  - US | 🇺🇸 美国 (United States) 131
-  - US | 🇺🇸 美国 (United States) 140 R40
-  - US | 🇺🇸 美国 (United States) 141
-  - US | US 🇺🇸 | @Raydikalx | 91CB74
+  - US | 🇺🇸 美国 (United States) 17 R69
+  - US | 🇺🇸 美国 (United States) 56 R44
+  - US | 🇺🇸 美国 (United States) 61 R44
+  - US | 🇺🇸 美国 (United States) 64
+  - US | 🇺🇸 美国 (United States) 139 R44
+  - US | 🇺🇸 美国 (United States) 158 R44
+  - US | 🇺🇸 美国 (United States) 184 R40
+  - US | 🇺🇸 美国 (United States) 192
+  - US | 🇺🇸 美国 (United States) 193
+  - US | 🇺🇸 美国 (United States) 214
 rules:
 - MATCH,1A 美国家宽+原生

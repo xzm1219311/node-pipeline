@@ -1,65 +1,60 @@
 proxies:
-- name: US | 🇺🇸 美国 (United States) 70
+- name: US | 🇺🇸 美国 (United States) 34 ⚠R
+  server: 172.111.38.241
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 55 R66
+  server: 172.111.38.114
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 03
   server: 172.111.38.69
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 16
+- name: US | 🇺🇸 美国 (United States) 33
   server: 38.107.226.37
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 33 R60
-  server: 23.154.136.167
+- name: US | 🇺🇸 美国 (United States) 46 ⚠R
+  server: 216.106.176.123
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- type: ss
-  name: US | [2797ms] 🇺🇸_美国 (200)
-  server: 38.86.135.96
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: US | 🇺🇸 美国 (United States) 19
-  server: 172.111.36.163
+- name: US | 🇺🇸 美国 (United States) 02 R64
+  server: 216.106.176.197
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 43 R50
-  server: 38.22.17.231
+- name: US | 🇺🇸 美国 (United States) 27 R66
+  server: 38.107.226.107
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 51 R55
-  server: 38.22.17.52
+- name: US | 🇺🇸 美国 (United States) 57 R64
+  server: 142.202.49.109
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇩🇪DE_28|186KB/s|B004-260618 [c3900218a05c]
-  type: vless
-  server: www.hcaptcha.com
-  port: 80
-  uuid: 2ef30a82-2f35-42a7-8908-da4b6124f293
-  network: ws
-  ws-opts:
-    path: /gkOut3g6sZDs9hSO?ed=2560
-    headers:
-      Host: worker3.jiyaho8345.workers.dev
 - client-fingerprint: safari
   flow: xtls-rprx-vision
   name: GB | vless-2163660267
@@ -192,15 +187,35 @@ proxies:
   type: ss
   udp: true
   dialer-proxy: FRONT
-- name: SG | 🇺🇸 美国 (United States) 166 R43
-  server: 155.117.215.18
-  port: 19999
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2181830258
+  network: tcp
+  port: 1270
+  server: 87.82.61.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   dialer-proxy: FRONT
-- name: SG | 🇺🇸 美国 (United States) 168 R43
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: GB | vless-2181831522
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 87.82.61.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  dialer-proxy: FRONT
+- name: SG | 🇺🇸 美国 (United States) 256 R43
   server: 155.117.215.9
   port: 19999
   udp: true
@@ -208,7 +223,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   dialer-proxy: FRONT
-- name: SG | 🇺🇸 美国 (United States) 176 R43
+- name: SG | 🇺🇸 美国 (United States) 260 R43
   server: 155.117.215.15
   port: 11371
   udp: true
@@ -220,7 +235,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
   dialer-proxy: FRONT
-- name: SG | 🇺🇸 美国 (United States) 178 R43
+- name: SG | 🇺🇸 美国 (United States) 261 R43
   server: 155.117.215.8
   port: 1270
   udp: true
@@ -238,14 +253,14 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - US | 🇺🇸 美国 (United States) 70
-  - US | 🇺🇸 美国 (United States) 16
-  - US | 🇺🇸 美国 (United States) 33 R60
-  - US | [2797ms] 🇺🇸_美国 (200)
-  - US | 🇺🇸 美国 (United States) 19
-  - US | 🇺🇸 美国 (United States) 43 R50
-  - US | 🇺🇸 美国 (United States) 51 R55
-  - US | 🇩🇪DE_28|186KB/s|B004-260618 [c3900218a05c]
+  - US | 🇺🇸 美国 (United States) 34 ⚠R
+  - US | 🇺🇸 美国 (United States) 55 R66
+  - US | 🇺🇸 美国 (United States) 03
+  - US | 🇺🇸 美国 (United States) 33
+  - US | 🇺🇸 美国 (United States) 46 ⚠R
+  - US | 🇺🇸 美国 (United States) 02 R64
+  - US | 🇺🇸 美国 (United States) 27 R66
+  - US | 🇺🇸 美国 (United States) 57 R64
 - name: 3B 其他家宽硬骨头(链式)
   type: select
   proxies:
@@ -260,9 +275,10 @@ proxy-groups:
   - GB | shadowsocks-2175423031
   - GB | shadowsocks-2175423697
   - GB | shadowsocks-2179486730
-  - SG | 🇺🇸 美国 (United States) 166 R43
-  - SG | 🇺🇸 美国 (United States) 168 R43
-  - SG | 🇺🇸 美国 (United States) 176 R43
-  - SG | 🇺🇸 美国 (United States) 178 R43
+  - GB | vmess-2181830258
+  - GB | vless-2181831522
+  - SG | 🇺🇸 美国 (United States) 256 R43
+  - SG | 🇺🇸 美国 (United States) 260 R43
+  - SG | 🇺🇸 美国 (United States) 261 R43
 rules:
 - MATCH,3B 其他家宽硬骨头(链式)

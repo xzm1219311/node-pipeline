@@ -120,21 +120,40 @@ proxies:
   server: 87.82.61.45
   type: ss
   udp: true
-- name: SG | 🇺🇸 美国 (United States) 166 R43
-  server: 155.117.215.18
-  port: 19999
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2181830258
+  network: tcp
+  port: 1270
+  server: 87.82.61.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SG | 🇺🇸 美国 (United States) 168 R43
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: GB | vless-2181831522
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 87.82.61.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: SG | 🇺🇸 美国 (United States) 256 R43
   server: 155.117.215.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SG | 🇺🇸 美国 (United States) 176 R43
+- name: SG | 🇺🇸 美国 (United States) 260 R43
   server: 155.117.215.15
   port: 11371
   udp: true
@@ -145,7 +164,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: SG | 🇺🇸 美国 (United States) 178 R43
+- name: SG | 🇺🇸 美国 (United States) 261 R43
   server: 155.117.215.8
   port: 1270
   udp: true
@@ -171,9 +190,10 @@ proxy-groups:
   - GB | shadowsocks-2175423031
   - GB | shadowsocks-2175423697
   - GB | shadowsocks-2179486730
-  - SG | 🇺🇸 美国 (United States) 166 R43
-  - SG | 🇺🇸 美国 (United States) 168 R43
-  - SG | 🇺🇸 美国 (United States) 176 R43
-  - SG | 🇺🇸 美国 (United States) 178 R43
+  - GB | vmess-2181830258
+  - GB | vless-2181831522
+  - SG | 🇺🇸 美国 (United States) 256 R43
+  - SG | 🇺🇸 美国 (United States) 260 R43
+  - SG | 🇺🇸 美国 (United States) 261 R43
 rules:
 - MATCH,1B 其他国家家宽+原生
