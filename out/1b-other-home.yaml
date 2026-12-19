@@ -277,7 +277,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: GB | vless-2184104668
+  name: GB | vless-2184421809
   network: tcp
   port: 52014
   reality-opts:
@@ -325,42 +325,35 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: SG | 🇺🇸 美国 (United States) 283 R43
-  server: 155.117.215.9
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: GB | vless-2187134713
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 87.82.61.124
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: GB | trojan-2188151925
+  password: 847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1
+  port: 2053
+  server: 86.53.183.165
+  skip-cert-verify: true
+  sni: bing.com
+  type: trojan
+  udp: true
+- name: GB | 🇺🇸 美国 (United States) 07
+  server: 185.122.130.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SG | 🇺🇸 美国 (United States) 287 R43
-  server: 155.117.215.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SG | 🇺🇸 美国 (United States) 296 R43
-  server: 155.117.215.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: SG | 🇺🇸 美国 (United States) 298 R43
-  server: 155.117.215.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
@@ -389,13 +382,12 @@ proxy-groups:
   - TR | shadowsocks-2182505741
   - GB | vless-2184104641
   - GB | vless-2184104667
-  - GB | vless-2184104668
+  - GB | vless-2184421809
   - GB | vmess-2185170037
   - GB | vmess-2185170112
   - GB | vmess-2185170203
-  - SG | 🇺🇸 美国 (United States) 283 R43
-  - SG | 🇺🇸 美国 (United States) 287 R43
-  - SG | 🇺🇸 美国 (United States) 296 R43
-  - SG | 🇺🇸 美国 (United States) 298 R43
+  - GB | vless-2187134713
+  - GB | trojan-2188151925
+  - GB | 🇺🇸 美国 (United States) 07
 rules:
 - MATCH,1B 其他国家家宽+原生
