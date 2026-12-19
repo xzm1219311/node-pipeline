@@ -1,64 +1,94 @@
 proxies:
-- name: US | 🇺🇸 美国 (United States) 211 R64
-  server: 142.202.49.109
+- cipher: aes-256-gcm
+  name: HK | shadowsocks-2179486683
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 151.247.44.18
+  type: ss
   udp: true
-  type: ss
-  cipher: aes-256-gcm
+- cipher: aes-256-gcm
+  name: HK | shadowsocks-2170448619
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 103
-  server: 172.111.38.206
   port: 19999
+  server: 151.247.44.9
+  type: ss
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸US_944|1.2MB/s|F003-260618 [f5de0311cd76]
-  type: ss
-  server: 23.154.136.42
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 95 R65
-  server: 172.111.38.143
-  port: 19999
+- alterId: 0
+  cipher: auto
+  name: HK | vmess-2177090773
+  network: tcp
+  port: 11371
+  server: 151.247.44.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 'US | 🇺🇸[www.v2nodes.com] ss-US-1626... #6'
-  type: ss
-  server: 172.111.38.170
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 131
-  server: 23.154.136.117
-  port: 19999
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: HK | vmess-2168967990
+  network: tcp
+  port: 11371
+  server: 151.247.44.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- client-fingerprint: chrome
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: HK | vmess-2170064714
+  network: tcp
+  port: 1270
+  server: 151.247.44.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: US | [2526ms] vless-2180531796
+  name: HK | vless-2170321898
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 38.107.226.141
+  server: 151.247.44.7
   servername: cloudflare.com
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: US | shadowsocks-2174909763
-  type: ss
-  server: 38.86.135.96
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- alterId: 0
+  cipher: auto
+  name: HK | vmess-2168967984
+  network: tcp
+  port: 1270
+  server: 151.247.44.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: HK | vless-2174470764
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 151.247.44.16
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: safari
   flow: xtls-rprx-vision
   name: US | vless-2115983729
@@ -89,133 +119,40 @@ proxies:
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
   dialer-proxy: FRONT
-- name: US | 🇺🇸 美国 (United States) 40 R40
-  server: 173.249.207.201
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5d35fcae-4237-4793-a486-9d10288e2e88
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 0W0qZu1-eOksQDK3kM8pcea-UzJNR4hRBY0XkPLNy2E
-    short-id: d1c51c91c8878dc1
-  servername: aws.amazon.com
-  client-fingerprint: chrome
-  dialer-proxy: FRONT
-- name: US | 🇺🇸 美国 (United States) 185
+- name: 'US | 🇺🇸[www.v2nodes.com] ss-US-1626... #4'
+  type: ss
   server: 23.175.145.172
   port: 19999
-  udp: true
-  type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   dialer-proxy: FRONT
-- name: US | 🇺🇸 美国 (United States) 188 R44
-  server: 140.150.199.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  dialer-proxy: FRONT
-- name: US | 🇺🇸 美国 (United States) 207 R44
-  server: 142.214.215.218
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  dialer-proxy: FRONT
-- name: US | 🇺🇸 美国 (United States) 215 R44
-  server: 140.150.199.50
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  dialer-proxy: FRONT
-- name: US | 🇺🇸 美国 (United States) 233 R44
-  server: 140.150.199.42
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  dialer-proxy: FRONT
-- name: US | 🇺🇸 美国 (United States) 265 R44
-  server: 142.214.215.218
-  port: 52014
-  udp: true
+- name: US | 🇺🇸US_542|1.2MB/s|A004-260618 [8cdca87715c9]
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  server: 82.148.230.250
+  port: 443
+  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
+  network: tcp
   tls: true
+  servername: www.apple.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
+    short-id: 34d522eb873ccc55
+  dialer-proxy: FRONT
+- name: US | 🇺🇸US_1058|708KB/s|M003-260806 [f8197646da6e]
+  type: vless
+  server: 142.214.215.218
+  port: 8443
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: adfstat.yandex.ru
+  flow: xtls-rprx-vision
+  client-fingerprint: random
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  dialer-proxy: FRONT
-- name: US | 🇺🇸 美国 (United States) 273 R44
-  server: 140.150.199.50
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  dialer-proxy: FRONT
-- name: US | 🇺🇸 美国 (United States) 283
-  server: 38.76.150.25
-  port: 443
-  udp: true
-  type: vless
-  uuid: 8d87ed9f-5bca-4414-ad98-34ed9ffc7c21
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA
-    short-id: b55cf7eaff554a3d
-  servername: gateway.icloud.com
-  client-fingerprint: chrome
-  dialer-proxy: FRONT
-- name: US | 🇺🇸 美国 (United States) 293 R44
-  server: 140.150.199.18
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  dialer-proxy: FRONT
-- name: US | 🇺🇸 美国 (United States) 329
-  server: 82.148.230.249
-  port: 443
-  udp: true
-  type: vless
-  uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
-    short-id: ae003b493b7cb759
-  servername: www.apple.com
-  client-fingerprint: chrome
-  dialer-proxy: FRONT
-- name: US | 🇺🇸 美国 (United States) 348 ⚠R
-  server: 23.175.145.150
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   dialer-proxy: FRONT
 proxy-groups:
 - name: FRONT
@@ -223,30 +160,21 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - US | 🇺🇸 美国 (United States) 211 R64
-  - US | 🇺🇸 美国 (United States) 103
-  - US | 🇺🇸US_944|1.2MB/s|F003-260618 [f5de0311cd76]
-  - US | 🇺🇸 美国 (United States) 95 R65
-  - 'US | 🇺🇸[www.v2nodes.com] ss-US-1626... #6'
-  - US | 🇺🇸 美国 (United States) 131
-  - US | [2526ms] vless-2180531796
-  - US | shadowsocks-2174909763
+  - HK | shadowsocks-2179486683
+  - HK | shadowsocks-2170448619
+  - HK | vmess-2177090773
+  - HK | vmess-2168967990
+  - HK | vmess-2170064714
+  - HK | vless-2170321898
+  - HK | vmess-2168967984
+  - HK | vless-2174470764
 - name: 3A 美国家宽硬骨头(链式)
   type: select
   proxies:
   - US | vless-2115983729
   - US | vless-2115983736
-  - US | 🇺🇸 美国 (United States) 40 R40
-  - US | 🇺🇸 美国 (United States) 185
-  - US | 🇺🇸 美国 (United States) 188 R44
-  - US | 🇺🇸 美国 (United States) 207 R44
-  - US | 🇺🇸 美国 (United States) 215 R44
-  - US | 🇺🇸 美国 (United States) 233 R44
-  - US | 🇺🇸 美国 (United States) 265 R44
-  - US | 🇺🇸 美国 (United States) 273 R44
-  - US | 🇺🇸 美国 (United States) 283
-  - US | 🇺🇸 美国 (United States) 293 R44
-  - US | 🇺🇸 美国 (United States) 329
-  - US | 🇺🇸 美国 (United States) 348 ⚠R
+  - 'US | 🇺🇸[www.v2nodes.com] ss-US-1626... #4'
+  - US | 🇺🇸US_542|1.2MB/s|A004-260618 [8cdca87715c9]
+  - US | 🇺🇸US_1058|708KB/s|M003-260806 [f8197646da6e]
 rules:
 - MATCH,3A 美国家宽硬骨头(链式)
