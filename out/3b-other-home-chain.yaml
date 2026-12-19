@@ -1,60 +1,62 @@
 proxies:
-- name: US | 🇺🇸 美国 (United States) 229 R65
+- name: US | 🇺🇸 美国 (United States) 211 R64
+  server: 142.202.49.109
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 103
+  server: 172.111.38.206
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸US_944|1.2MB/s|F003-260618 [f5de0311cd76]
+  type: ss
+  server: 23.154.136.42
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸 美国 (United States) 95 R65
   server: 172.111.38.143
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2179486784
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 67.220.95.143
+- name: 'US | 🇺🇸[www.v2nodes.com] ss-US-1626... #6'
   type: ss
-  udp: true
-- name: US | 美国(yudou99.com 玉豆分享)
-  type: ss
-  server: 172.111.38.112
+  server: 172.111.38.170
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 'US | 美国(yudou99.com 玉豆分享) #2'
-  type: ss
-  server: 23.154.136.22
+- name: US | 🇺🇸 美国 (United States) 131
+  server: 23.154.136.117
   port: 19999
+  udp: true
+  type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 233 ⚠R
-  server: 172.111.38.60
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  tls: true
+  name: US | [2526ms] vless-2180531796
+  network: tcp
+  port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  server: 38.107.226.141
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: US | US美国(mibei77.com 米贝节点分享)
-  type: ss
-  server: 38.107.226.37
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 'US | US美国(mibei77.com 米贝节点分享) #2'
-  type: ss
-  server: 216.106.176.109
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸 美国 (United States) 75 R66
-  server: 172.111.38.114
-  port: 19999
+  tls: true
+  type: vless
   udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: US | shadowsocks-2174909763
   type: ss
+  server: 38.86.135.96
+  port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - client-fingerprint: firefox
@@ -319,14 +321,6 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   dialer-proxy: FRONT
-- cipher: chacha20-ietf-poly1305
-  name: TR | shadowsocks-2182505741
-  password: wApgECv9idx-VpJcR6PbcQ
-  port: 1080
-  server: 206.1.103.76
-  type: ss
-  udp: true
-  dialer-proxy: FRONT
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: GB | vless-2184104641
@@ -359,7 +353,7 @@ proxies:
   dialer-proxy: FRONT
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: GB | vless-2184421809
+  name: GB | vless-2184104668
   network: tcp
   port: 52014
   reality-opts:
@@ -426,16 +420,7 @@ proxies:
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   dialer-proxy: FRONT
-- name: GB | trojan-2188151925
-  password: 847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1
-  port: 2053
-  server: 86.53.183.165
-  skip-cert-verify: true
-  sni: bing.com
-  type: trojan
-  udp: true
-  dialer-proxy: FRONT
-- name: GB | 🇺🇸 美国 (United States) 07
+- name: GB | 🇺🇸 美国 (United States) 13
   server: 185.122.130.9
   port: 19999
   udp: true
@@ -449,14 +434,14 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - US | 🇺🇸 美国 (United States) 229 R65
-  - US | shadowsocks-2179486784
-  - US | 美国(yudou99.com 玉豆分享)
-  - 'US | 美国(yudou99.com 玉豆分享) #2'
-  - US | 🇺🇸 美国 (United States) 233 ⚠R
-  - US | US美国(mibei77.com 米贝节点分享)
-  - 'US | US美国(mibei77.com 米贝节点分享) #2'
-  - US | 🇺🇸 美国 (United States) 75 R66
+  - US | 🇺🇸 美国 (United States) 211 R64
+  - US | 🇺🇸 美国 (United States) 103
+  - US | 🇺🇸US_944|1.2MB/s|F003-260618 [f5de0311cd76]
+  - US | 🇺🇸 美国 (United States) 95 R65
+  - 'US | 🇺🇸[www.v2nodes.com] ss-US-1626... #6'
+  - US | 🇺🇸 美国 (United States) 131
+  - US | [2526ms] vless-2180531796
+  - US | shadowsocks-2174909763
 - name: 3B 其他家宽硬骨头(链式)
   type: select
   proxies:
@@ -481,15 +466,13 @@ proxy-groups:
   - GB | vmess-2181958712
   - GB | vmess-2181958719
   - GB | vmess-2181958720
-  - TR | shadowsocks-2182505741
   - GB | vless-2184104641
   - GB | vless-2184104667
-  - GB | vless-2184421809
+  - GB | vless-2184104668
   - GB | vmess-2185170037
   - GB | vmess-2185170112
   - GB | vmess-2185170203
   - GB | vless-2187134713
-  - GB | trojan-2188151925
-  - GB | 🇺🇸 美国 (United States) 07
+  - GB | 🇺🇸 美国 (United States) 13
 rules:
 - MATCH,3B 其他家宽硬骨头(链式)

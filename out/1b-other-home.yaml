@@ -240,13 +240,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: chacha20-ietf-poly1305
-  name: TR | shadowsocks-2182505741
-  password: wApgECv9idx-VpJcR6PbcQ
-  port: 1080
-  server: 206.1.103.76
-  type: ss
-  udp: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: GB | vless-2184104641
@@ -277,7 +270,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: GB | vless-2184421809
+  name: GB | vless-2184104668
   network: tcp
   port: 52014
   reality-opts:
@@ -339,15 +332,7 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: GB | trojan-2188151925
-  password: 847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1
-  port: 2053
-  server: 86.53.183.165
-  skip-cert-verify: true
-  sni: bing.com
-  type: trojan
-  udp: true
-- name: GB | 🇺🇸 美国 (United States) 07
+- name: GB | 🇺🇸 美国 (United States) 13
   server: 185.122.130.9
   port: 19999
   udp: true
@@ -379,15 +364,13 @@ proxy-groups:
   - GB | vmess-2181958712
   - GB | vmess-2181958719
   - GB | vmess-2181958720
-  - TR | shadowsocks-2182505741
   - GB | vless-2184104641
   - GB | vless-2184104667
-  - GB | vless-2184421809
+  - GB | vless-2184104668
   - GB | vmess-2185170037
   - GB | vmess-2185170112
   - GB | vmess-2185170203
   - GB | vless-2187134713
-  - GB | trojan-2188151925
-  - GB | 🇺🇸 美国 (United States) 07
+  - GB | 🇺🇸 美国 (United States) 13
 rules:
 - MATCH,1B 其他国家家宽+原生
