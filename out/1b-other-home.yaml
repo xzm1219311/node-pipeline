@@ -1,4 +1,17 @@
 proxies:
+- client-fingerprint: firefox
+  name: HK | vless-2167232309
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
+    short-id: ca82ffe0b09674f2
+  server: 210.0.244.253
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
 - cipher: aes-256-gcm
   name: VN | shadowsocks-2169848529
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -369,6 +382,7 @@ proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
   proxies:
+  - HK | vless-2167232309
   - VN | shadowsocks-2169848529
   - TR | vless-2169903545
   - GB | vless-2172650360
