@@ -39,12 +39,38 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: US | US美国(mibei77.com 米贝节点分享)
+- name: US | US 🇺🇸 | @Raydikalx | A8B479
+  type: vless
+  server: 173.249.207.201
+  port: 443
+  uuid: 5d35fcae-4237-4793-a486-9d10288e2e88
+  network: tcp
+  tls: true
+  servername: aws.amazon.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 0W0qZu1-eOksQDK3kM8pcea-UzJNR4hRBY0XkPLNy2E
+    short-id: d1c51c91c8878dc1
+- name: 'US | 🇺🇸[www.v2nodes.com] ss-US-1626... #6'
   type: ss
-  server: 23.175.145.150
+  server: 23.175.145.172
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | ❓Other_18|169KB/s|A004-260618 [c15ca44c62e1]
+  type: vless
+  server: 82.148.230.249
+  port: 443
+  uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
+  network: tcp
+  tls: true
+  servername: www.apple.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
+    short-id: ae003b493b7cb759
 - name: US | 🇺🇸US_542|1.2MB/s|A004-260618 [8cdca87715c9]
   type: vless
   server: 82.148.230.250
@@ -58,6 +84,19 @@ proxies:
   reality-opts:
     public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
     short-id: 34d522eb873ccc55
+- name: US | 🇺🇸US_1058|708KB/s|M003-260806 [f8197646da6e]
+  type: vless
+  server: 142.214.215.218
+  port: 8443
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: adfstat.yandex.ru
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 proxy-groups:
 - name: 1A 美国家宽+原生
   type: select
@@ -65,7 +104,10 @@ proxy-groups:
   - US | vless-2115983729
   - US | vless-2115983736
   - US | vmess-2193746956
-  - US | US美国(mibei77.com 米贝节点分享)
+  - US | US 🇺🇸 | @Raydikalx | A8B479
+  - 'US | 🇺🇸[www.v2nodes.com] ss-US-1626... #6'
+  - US | ❓Other_18|169KB/s|A004-260618 [c15ca44c62e1]
   - US | 🇺🇸US_542|1.2MB/s|A004-260618 [8cdca87715c9]
+  - US | 🇺🇸US_1058|708KB/s|M003-260806 [f8197646da6e]
 rules:
 - MATCH,1A 美国家宽+原生

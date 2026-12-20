@@ -1,10 +1,32 @@
 proxies:
-- name: 'US | 🇺🇸[www.v2nodes.com] ss-US-1626... #10'
-  type: ss
-  server: 23.154.136.113
-  port: 19999
-  cipher: aes-256-gcm
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2175252799
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 67.220.95.38
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2174437906
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.111.38.69
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2185170047
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.111.38.133
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2178649224
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.107.226.11
+  type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: US | shadowsocks-2175260332
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -12,12 +34,20 @@ proxies:
   server: 38.107.226.107
   type: ss
   udp: true
-- name: US | 🇺🇸US_899|991KB/s|F003-260618 [01e664659755]
-  type: ss
-  server: 67.220.95.38
-  port: 19999
-  cipher: aes-256-gcm
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2175252758
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.111.38.241
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2174909792
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 216.106.176.197
+  type: ss
+  udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: US | vless-2182061789
@@ -32,51 +62,6 @@ proxies:
   type: vless
   udp: true
   uuid: cdb5ab76-8610-45d9-b22d-dbb351e2b135
-- name: US | 🇺🇸US_950|838KB/s|F003-260618 [740c37c8db49]
-  type: ss
-  server: 38.107.226.124
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 美国(yudou99.com 玉豆分享)
-  type: ss
-  server: 23.154.136.22
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 'US | 美国(yudou99.com 玉豆分享) #2'
-  type: ss
-  server: 172.111.38.112
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- client-fingerprint: firefox
-  name: US | vless-2169260287
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4
-    short-id: bec997b2f7
-  server: 5.161.16.83
-  servername: www.oracle.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d2147855-9cea-445e-9e04-16e29f5cdbdb
-- client-fingerprint: firefox
-  name: HK | vless-2167232309
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
-    short-id: ca82ffe0b09674f2
-  server: 210.0.244.253
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
-  dialer-proxy: FRONT
 - cipher: aes-256-gcm
   name: VN | shadowsocks-2169848529
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -452,24 +437,45 @@ proxies:
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   dialer-proxy: FRONT
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: GB | vless-2195380852
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 87.82.61.61
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  dialer-proxy: FRONT
+- name: GB | GB 🇬🇧 | @Raydikalx | 38DB0F
+  type: ss
+  server: 185.122.130.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  dialer-proxy: FRONT
 proxy-groups:
 - name: FRONT
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 'US | 🇺🇸[www.v2nodes.com] ss-US-1626... #10'
+  - US | shadowsocks-2175252799
+  - US | shadowsocks-2174437906
+  - US | shadowsocks-2185170047
+  - US | shadowsocks-2178649224
   - US | shadowsocks-2175260332
-  - US | 🇺🇸US_899|991KB/s|F003-260618 [01e664659755]
+  - US | shadowsocks-2175252758
+  - US | shadowsocks-2174909792
   - US | vless-2182061789
-  - US | 🇺🇸US_950|838KB/s|F003-260618 [740c37c8db49]
-  - US | 美国(yudou99.com 玉豆分享)
-  - 'US | 美国(yudou99.com 玉豆分享) #2'
-  - US | vless-2169260287
 - name: 3B 其他家宽硬骨头(链式)
   type: select
   proxies:
-  - HK | vless-2167232309
   - VN | shadowsocks-2169848529
   - TR | vless-2169903545
   - GB | vless-2172650360
@@ -499,5 +505,7 @@ proxy-groups:
   - GB | vless-2187134713
   - GB | vmess-2193746931
   - GB | vless-2193746942
+  - GB | vless-2195380852
+  - GB | GB 🇬🇧 | @Raydikalx | 38DB0F
 rules:
 - MATCH,3B 其他家宽硬骨头(链式)
