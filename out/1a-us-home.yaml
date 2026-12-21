@@ -61,28 +61,73 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2178649079
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 140.150.199.42
-  type: ss
-  udp: true
-- client-fingerprint: firefox
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: US | vless-2170687058
+  name: US | vless-2207352493
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 142.214.215.218
+  server: 82.110.49.7
   servername: cloudflare.com
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: US | [726ms] 🇺🇸US_735|1002KB/s|F003-260618 [e59583131
+- alterId: 0
+  cipher: auto
+  name: US | vmess-2207506597
+  network: tcp
+  port: 11371
+  server: 82.110.49.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: US | vless-2207670799
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.110.49.16
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2169848517
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 109.104.152.88
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: US | vmess-2193756749
+  network: tcp
+  port: 1270
+  server: 140.150.199.50
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2178649001
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 140.150.199.18
+  type: ss
+  udp: true
+- name: US | [812ms] 🇺🇸US_735|1002KB/s|F003-260618 [e59583131
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -90,12 +135,12 @@ proxies:
   sub_tag: F003-260618
   type: ss
   udp: true
-- name: US | 🇺🇸US_1661|986KB/s|A004-260618 [00212c77f2b7]
+- name: US | 🇺🇸US_1564|1.1MB/s|A004-260618 [1814c54475d8]
   alterId: 0
   cipher: auto
   network: tcp
   port: 1270
-  server: 140.150.199.50
+  server: 140.150.199.18
   skip-cert-verify: false
   sub_tag: A004-260618
   tls: true
@@ -105,30 +150,19 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
-- name: US | 🇺🇸US_1500|913KB/s|A004-260618 [5083a43d34ec]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 109.104.152.242
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: US | 🇺🇸US_1050|550KB/s|A004-260618 [75dc559b2167]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 140.150.199.50
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: US | 🇺🇸US_1624|549KB/s|M003-260806 [bf0b221d0538]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.175.145.172
-  sub_tag: M003-260806
-  type: ss
-  udp: true
+- name: US | 🇺🇸US_915|806KB/s|A004-260618 [082c9276368e]
+  type: vless
+  server: 82.148.230.249
+  port: 443
+  uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
+  network: raw
+  tls: true
+  servername: www.apple.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
+    short-id: ae003b493b7cb759
 proxy-groups:
 - name: 1A 美国家宽+原生
   type: select
@@ -138,12 +172,14 @@ proxy-groups:
   - US | vless-2135168959
   - US | vmess-2193746956
   - US | vmess-2203622487
-  - US | shadowsocks-2178649079
-  - US | vless-2170687058
-  - US | [726ms] 🇺🇸US_735|1002KB/s|F003-260618 [e59583131
-  - US | 🇺🇸US_1661|986KB/s|A004-260618 [00212c77f2b7]
-  - US | 🇺🇸US_1500|913KB/s|A004-260618 [5083a43d34ec]
-  - US | 🇺🇸US_1050|550KB/s|A004-260618 [75dc559b2167]
-  - US | 🇺🇸US_1624|549KB/s|M003-260806 [bf0b221d0538]
+  - US | vless-2207352493
+  - US | vmess-2207506597
+  - US | vless-2207670799
+  - US | shadowsocks-2169848517
+  - US | vmess-2193756749
+  - US | shadowsocks-2178649001
+  - US | [812ms] 🇺🇸US_735|1002KB/s|F003-260618 [e59583131
+  - US | 🇺🇸US_1564|1.1MB/s|A004-260618 [1814c54475d8]
+  - US | 🇺🇸US_915|806KB/s|A004-260618 [082c9276368e]
 rules:
 - MATCH,1A 美国家宽+原生

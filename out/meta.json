@@ -1,31 +1,31 @@
 {
- "updated_utc": "2026-12-21T12:26:28Z",
- "updated_cst": "2026-12-21 20:26 CST",
+ "updated_utc": "2026-12-21T18:26:38Z",
+ "updated_cst": "2026-12-22 02:26 CST",
  "mode": "verify",
  "chain_enabled": true,
  "verify_ran": true,
  "funnel": {
-  "raw": 25445,
+  "raw": 25352,
   "deduped": 4000,
-  "tcp_alive": 3842,
-  "verified_alive": 778,
-  "published_total": 799
+  "tcp_alive": 3830,
+  "verified_alive": 618,
+  "published_total": 768
  },
  "counts": {
-  "1a-us-home": 12,
-  "1b-other-home": 34,
-  "1c-dc": 257,
+  "1a-us-home": 14,
+  "1b-other-home": 49,
+  "1c-dc": 192,
   "1d-general": 300,
   "2-fast": 150,
-  "3a-us-home-chain": 12,
-  "3b-other-home-chain": 34
+  "3a-us-home-chain": 14,
+  "3b-other-home-chain": 49
  },
  "txt_skipped_no_uri": 0,
  "sources": [
   {
    "name": "Au1rxx-isp",
    "ok": true,
-   "parsed": 1097
+   "parsed": 1175
   },
   {
    "name": "OgdenThomas-us-resi",
@@ -45,12 +45,12 @@
   {
    "name": "Au1rxx-full",
    "ok": true,
-   "parsed": 1993
+   "parsed": 1995
   },
   {
    "name": "wzmwayne-aio",
    "ok": true,
-   "parsed": 3970
+   "parsed": 3693
   },
   {
    "name": "nodesradar",
@@ -60,7 +60,7 @@
   {
    "name": "node-sub-zixf",
    "ok": true,
-   "parsed": 1400
+   "parsed": 1504
   },
   {
    "name": "Barabama-clash",
@@ -93,7 +93,7 @@
    "parsed": 640
   }
  ],
- "runtime_sec": 201,
+ "runtime_sec": 211,
  "notes": [
   "流水线运行在海外主机（Enzonic 免费服务器，美国节点）上：存活与延迟均为海外视角实测。",
   "国内直连可达性无法从海外实测，未做验证，请勿把本订阅当作已验证国内直连。",
