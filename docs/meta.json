@@ -1,23 +1,23 @@
 {
- "updated_utc": "2026-12-21T06:26:29Z",
- "updated_cst": "2026-12-21 14:26 CST",
+ "updated_utc": "2026-12-21T12:26:28Z",
+ "updated_cst": "2026-12-21 20:26 CST",
  "mode": "verify",
  "chain_enabled": true,
  "verify_ran": true,
  "funnel": {
-  "raw": 25161,
+  "raw": 25445,
   "deduped": 4000,
-  "tcp_alive": 3836,
-  "verified_alive": 857,
-  "published_total": 844
+  "tcp_alive": 3842,
+  "verified_alive": 778,
+  "published_total": 799
  },
  "counts": {
-  "1a-us-home": 13,
+  "1a-us-home": 12,
   "1b-other-home": 34,
-  "1c-dc": 300,
+  "1c-dc": 257,
   "1d-general": 300,
   "2-fast": 150,
-  "3a-us-home-chain": 13,
+  "3a-us-home-chain": 12,
   "3b-other-home-chain": 34
  },
  "txt_skipped_no_uri": 0,
@@ -25,7 +25,7 @@
   {
    "name": "Au1rxx-isp",
    "ok": true,
-   "parsed": 1069
+   "parsed": 1097
   },
   {
    "name": "OgdenThomas-us-resi",
@@ -45,7 +45,7 @@
   {
    "name": "Au1rxx-full",
    "ok": true,
-   "parsed": 1991
+   "parsed": 1993
   },
   {
    "name": "wzmwayne-aio",
@@ -70,7 +70,7 @@
   {
    "name": "Barabama-merged",
    "ok": true,
-   "parsed": 5253
+   "parsed": 5507
   },
   {
    "name": "igareck-vless-black",
@@ -93,7 +93,7 @@
    "parsed": 640
   }
  ],
- "runtime_sec": 202,
+ "runtime_sec": 201,
  "notes": [
   "流水线运行在海外主机（Enzonic 免费服务器，美国节点）上：存活与延迟均为海外视角实测。",
   "国内直连可达性无法从海外实测，未做验证，请勿把本订阅当作已验证国内直连。",
