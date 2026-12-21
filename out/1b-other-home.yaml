@@ -406,19 +406,6 @@ proxies:
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: GB | GB 🇬🇧 | @Raydikalx | C9018F
-  type: vless
-  server: 185.122.130.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
 proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
@@ -457,6 +444,5 @@ proxy-groups:
   - TR | vless-2201142306
   - RU | vless-2201767724
   - GB | GB 🇬🇧 | @Raydikalx | 38DB0F
-  - GB | GB 🇬🇧 | @Raydikalx | C9018F
 rules:
 - MATCH,1B 其他国家家宽+原生
