@@ -373,16 +373,20 @@ proxies:
   type: vless
   udp: true
   uuid: 45e66283-51ea-4184-8104-bef27b73b989
-- name: DE | vless-2206267253
+- client-fingerprint: qq
+  flow: xtls-rprx-vision
+  name: RU | vless-2201767724
   network: tcp
-  port: 443
-  server: 83.141.73.230
-  servername: 83.141.73.230
-  skip-cert-verify: false
+  port: 2096
+  reality-opts:
+    public-key: 5RwC7HbgNOHdpe3n8T817LvEBKVfe0uOJ9xRkZBG9Gw
+    short-id: 4565f20886bc1c73
+  server: 83.141.95.186
+  servername: www.tretyakovgallery.ru
   tls: true
   type: vless
   udp: true
-  uuid: 7fef31e9-1575-41ed-98da-72f2ac6da796
+  uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
 - alterId: 0
   cipher: auto
   name: GB | vmess-2207506565
@@ -561,34 +565,24 @@ proxies:
   server: 206.1.96.242
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: MX | shadowsocks-2186688403
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.20.18
+- name: GB | GB 🇬🇧 | @Raydikalx | 9F7590
   type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: MX | shadowsocks-2206938446
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  server: 185.122.130.18
   port: 19999
-  server: 151.242.20.9
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: GB | GB 🇬🇧 | @Raydikalx | B2DF11
   type: ss
-  udp: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: MX | [1176ms] vless-2199100788
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 151.242.20.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  server: 185.122.130.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: GB | GB 🇬🇧 | @Raydikalx | 38DB0F
+  type: ss
+  server: 185.122.130.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
@@ -624,7 +618,7 @@ proxy-groups:
   - GB | vless-2193746942
   - GB | vless-2195380852
   - TR | vless-2201142306
-  - DE | vless-2206267253
+  - RU | vless-2201767724
   - GB | vmess-2207506565
   - GB | vmess-2207506573
   - GB | vless-2207631662
@@ -644,8 +638,8 @@ proxy-groups:
   - GB | shadowsocks-2208264286
   - GB | shadowsocks-2208264287
   - TR | shadowsocks-2209581485
-  - MX | shadowsocks-2186688403
-  - MX | shadowsocks-2206938446
-  - MX | [1176ms] vless-2199100788
+  - GB | GB 🇬🇧 | @Raydikalx | 9F7590
+  - GB | GB 🇬🇧 | @Raydikalx | B2DF11
+  - GB | GB 🇬🇧 | @Raydikalx | 38DB0F
 rules:
 - MATCH,1B 其他国家家宽+原生
