@@ -1,100 +1,108 @@
 proxies:
-- name: US | 🇺🇸 United States 002
-  type: ss
-  server: 135.148.42.13
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  udp: true
-- name: US | 🇺🇸 United States 049
+- name: US | 🇺🇸 United States 008
   type: ss
   server: 45.86.51.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2174909825
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 67.220.95.130
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2175252784
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.38.45
-  type: ss
-  udp: true
-- name: US | 🇺🇸US_634|1.3MB/s|F003-260618 [11507ec34119]
-  type: ss
-  server: 23.154.136.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸US_1558|676KB/s|A004-260618 [68eae9567d27]
-  type: vless
-  server: 216.106.176.248
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2186688439
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.154.136.57
-  type: ss
-  udp: true
-- name: US | 🇺🇸 United States 008
+- name: US | 🇺🇸 United States 040
   type: ss
   server: 185.230.230.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: US | 🇺🇸US_1482|974KB/s|A004-260618 [aaffc562982a]
-  type: vless
-  server: 142.202.49.69
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: US | 🇺🇸US_1503|843KB/s|A004-260618 [d386940baab4]
-  type: vless
-  server: 172.111.38.173
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: US | shadowsocks-2200069460
+- name: US | shadowsocks-2203086912
   type: ss
-  server: 67.220.95.238
+  server: 172.111.38.246
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸US_1883|900KB/s|A004-260618 [08c7e20ec56d]
+- name: US | 🇺🇸US_634|1.3MB/s|F003-260618 [11507ec34119]
+  type: ss
+  server: 23.154.136.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2179486746
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 67.220.95.43
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2185170199
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.86.135.125
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2203086915
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 67.220.95.246
+  type: ss
+  udp: true
+- name: US | [601ms] 🇺🇸US_674|929KB/s|B007-260618 [f455d7b695
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 40.160.12.168
+  skip-cert-verify: false
+  sub_tag: B007-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: US | 🇺🇸US_1670|753KB/s|M003-260806 [f8e7ce26edaf]
   type: vless
-  server: 172.111.38.93
+  server: 45.86.51.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2188307196
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 142.202.49.69
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2178648826
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 176.116.33.9
+  type: ss
+  udp: true
+- name: US | 🇺🇸US_672|1.1MB/s|B007-260618 [c2c08f7fd875]
+  type: vless
+  server: 47.253.226.114
+  port: 443
+  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
+  network: tcp
+  tls: true
+  servername: www.cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
+- name: US | 🇺🇸US_1526|1.0MB/s|A004-260618 [f834a54a71a7]
+  type: vless
+  server: 66.163.122.94
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
@@ -105,12 +113,18 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: US | 🇺🇸US_1289|1.3MB/s|A004-260618 [f59a227495b8]
-  cipher: aes-256-gcm
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2178648895
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 66.163.122.95
-  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2186688362
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 173.232.186.36
   type: ss
   udp: true
 - name: US | 🇺🇸US_1346|743KB/s|A004-260618 [1cba9b2bf004]
@@ -126,47 +140,23 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: US | 🇺🇸US_1857|1.1MB/s|M003-260806 [ff69dea109e1]
-  type: vmess
-  server: 67.220.95.43
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: US | 🇺🇸US_1529|1.1MB/s|A004-260618 [a331dc1582ca]
-  type: vless
-  server: 142.202.49.105
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: US | 🇺🇸US_1957|1.1MB/s|S001-260618 [f8c718436913]
-  alterId: '0'
-  cipher: auto
-  network: tcp
-  port: 1270
-  server: 45.86.51.17
-  skip-cert-verify: false
-  sub_tag: S001-260618
-  tls: true
-  type: vmess
+- name: US | 🇺🇸 United States 026
+  type: ss
+  server: 138.197.89.234
+  port: 28960
+  cipher: chacha20-ietf-poly1305
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
-- name: US | 🇺🇸US_1943|693KB/s|M003-260806 [36ed6fd0ff95]
+- name: US | 🇺🇸 United States 043
+  type: ss
+  server: 15.204.246.108
+  port: 8881
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+  udp: true
+- name: US | vless-2188811113
   type: vless
-  server: 38.86.135.125
+  server: 172.111.38.93
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
@@ -184,230 +174,31 @@ proxies:
   server: 185.155.103.9
   type: ss
   udp: true
-- name: US | 🇺🇸US_1555|1022KB/s|A004-260618 [c44ee0a776a9]
-  type: vless
-  server: 38.86.135.90
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
 - cipher: aes-256-gcm
-  name: US | shadowsocks-2179486742
+  name: US | shadowsocks-2185170283
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.86.135.38
+  server: 173.232.186.27
   type: ss
   udp: true
-- name: US | 🇺🇸US_459|932KB/s|A004-260618 [55a69de2839e]
-  type: vless
-  server: 159.89.87.21
-  port: 28190
-  uuid: 14c80e0e-f7ce-4991-94fc-99a1db4a9b1e
-  network: raw
-  tls: true
-  servername: aws.amazon.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno
-- cipher: aes-256-gcm
-  name: CA | shadowsocks-2178649116
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.207
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2185170230
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.91.101.177
-  type: ss
-  udp: true
-- name: US | 🇺🇸 United States 042
-  type: ss
-  server: 138.197.89.234
-  port: 28960
-  cipher: chacha20-ietf-poly1305
-  password: DZRy4Q3QH0jUGfKFl2jDCZ
-  udp: true
-- cipher: aes-256-gcm
-  name: CA | shadowsocks-2207506550
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.198
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2186688389
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.69.217
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: CA | shadowsocks-2185170207
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.126
-  type: ss
-  udp: true
-- name: US | 🇺🇸US_1844|1021KB/s|M003-260806 [24319fb7b1d5]
-  type: ss
-  server: 169.197.141.104
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸US_1326|1.0MB/s|A004-260618 [755f7af9f408]
-  type: ss
-  server: 167.17.69.247
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2185170088
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 193.151.161.9
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: CA | shadowsocks-2183395313
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.72
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2174909890
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.36.159
-  type: ss
-  udp: true
-- name: US | 🇺🇸 United States 035
-  type: ss
-  server: 15.204.246.108
-  port: 8881
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-  udp: true
-- name: US | 🇺🇸US_1444|1.0MB/s|M003-260806 [86374909ebd1]
-  type: ss
-  server: 38.91.100.31
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2172650394
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.36.151
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: US | vless-2183401082
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.186.16
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: US | 🇺🇸US_1696|829KB/s|A004-260618 [8ee9ff695dfe]
-  type: vless
-  server: 176.116.33.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2174909808
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.83.113.51
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: CA | shadowsocks-2179486667
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.225
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: CA | vmess-2145244262
-  network: tcp
-  port: 18000
-  server: 23.162.200.198
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- cipher: aes-256-gcm
-  name: CA | shadowsocks-2176857901
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.144
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2174909776
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.36.222
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2185170141
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 169.197.141.193
-  type: ss
-  udp: true
-- name: US | 🇺🇸US_1526|1.0MB/s|A004-260618 [f834a54a71a7]
-  type: vless
-  server: 66.163.122.94
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: US | 🇺🇸US_1818|747KB/s|A004-260618 [2264e8f32de8]
-  type: vmess
-  server: 38.107.226.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US | [122ms] 🇺🇸US_206|1.2MB/s|M003-260806 [65d7adb16d
   alterId: 0
   cipher: auto
   network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: US | 🇺🇸US_1390|845KB/s|F003-260618 [24ece8e7f2cd]
+  port: 18000
+  server: 67.220.95.3
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+  packet-encoding: xudp
+  servername: /?@fear_config@fear_config@fear_config@fear_config@fear_config@fear_config@fear_config@fear_config@fear_config@fear_config@fear_config@fear_config@fear_config@fear_config@fear_config---
+- name: US | 🇺🇸US_1558|676KB/s|A004-260618 [68eae9567d27]
   type: vless
-  server: 172.111.38.48
+  server: 216.106.176.248
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
@@ -418,152 +209,6 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2178649026
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 40.27.216.63
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2174909743
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.105.198
-  type: ss
-  udp: true
-- name: US | 🇺🇸US_1686|1.2MB/s|M003-260806 [906b38059dd5]
-  type: ss
-  server: 169.197.141.62
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2179486744
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.64.138.67
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2174909761
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.91.101.116
-  type: ss
-  udp: true
-- name: US | 🇺🇸US_1292|739KB/s|A004-260618 [1905a75ce4ad]
-  type: vless
-  server: 142.202.49.103
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2178648893
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 31.56.102.36
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2178649196
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.64.138.138
-  type: ss
-  udp: true
-- name: US | 🇺🇸US_1941|811KB/s|M003-260806 [be21b4bffd2f]
-  type: vless
-  server: 173.232.186.34
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: US | 🇺🇸US_525|1.2MB/s|A004-260618 [1736d2ec8cda]
-  type: ss
-  server: 67.220.85.159
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: US | vless-2182187926
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 176.116.33.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: US | 🇺🇸US_1801|1.1MB/s|A004-260618 [63a32d328800]
-  type: ss
-  server: 38.91.100.146
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸US_1810|891KB/s|A004-260618 [dc448cbc12ef]
-  type: ss
-  server: 38.91.101.71
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2186688425
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 169.197.141.129
-  type: ss
-  udp: true
-- name: US | 🇺🇸US_438|733KB/s|A004-260618 [548b36d34fee]
-  type: vless
-  server: 185.95.231.156
-  port: 443
-  uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
-  network: raw
-  tls: true
-  servername: www.apple.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
-    short-id: a3a578ab
-- name: US | 🇺🇸US_1641|817KB/s|M003-260806 [1b9755b3a2d6]
-  type: ss
-  server: 38.91.101.220
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2178649180
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.110.1.100
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2179487666
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.36.162
-  type: ss
-  udp: true
 - name: US | 🇺🇸US_872|1.1MB/s|A004-260618 [174b52a4c880]
   type: vless
   server: 185.230.230.16
@@ -577,115 +222,19 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: US | 🇺🇸US_1876|1.0MB/s|A004-260618 [6bcd9c5780cf]
-  type: ss
-  server: 64.50.179.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2178649313
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 67.220.74.101
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2178648820
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 40.27.216.27
-  type: ss
-  udp: true
-- name: US | 🇺🇸US_1959|1.3MB/s|A004-260618 [c9bd972ea6ba]
-  type: ss
-  server: 152.233.5.163
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2185170163
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.64.138.45
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2186688342
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 40.27.216.45
-  type: ss
-  udp: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: US | vless-2185574456
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.186.43
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: US | 🇺🇸US_511|807KB/s|A004-260618 [1759c1d0f015]
-  type: vless
-  server: 67.220.95.205
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: US | 🇺🇸 美国 | USA 11
+  type: vmess
+  server: 185.230.230.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   network: tcp
   tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: CA | 🇨🇦CA_162|1.1MB/s|A004-260618 [d6cd5cd10bc9]
+  servername: xmfhlpy.com
+- name: US | 🇺🇸US_1503|843KB/s|A004-260618 [d386940baab4]
   type: vless
-  server: 178.93.212.115
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: US | 🇺🇸US_1442|1.1MB/s|M003-260806 [413e6a04264f]
-  type: ss
-  server: 23.175.144.181
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2179487665
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 216.106.178.251
-  type: ss
-  udp: true
-- name: US | 🇺🇸US_1090|528KB/s|C001-260618 [8152263500b2]
-  type: ss
-  server: 23.175.145.21
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2174909869
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 216.152.155.204
-  type: ss
-  udp: true
-- name: US | 🇺🇸US_1520|828KB/s|A004-260618 [5085f4a27496]
-  type: vless
-  server: 38.86.135.113
+  server: 172.111.38.173
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
@@ -696,165 +245,20 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: CA | 🇨🇦CA_205|1.1MB/s|M003-260806 [e076c3281cdc]
-  type: vless
-  server: 178.93.212.34
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2179486806
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.128.66.19
+- name: US | 🇺🇸 United States 048
   type: ss
-  udp: true
-- name: US | 🇺🇸US_926|927KB/s|A004-260618 [301adcbe79ab]
-  type: ss
-  server: 162.251.61.16
-  port: 19999
+  server: 135.148.42.13
+  port: 8388
   cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: CA | 🇨🇦CA_202|1.1MB/s|C001-260618 [f37bf56cd747]
-  type: vmess
-  server: 178.93.212.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2178648898
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.64.138.224
-  type: ss
+  password: itzvpn@321
   udp: true
 - cipher: aes-256-gcm
-  name: US | shadowsocks-2174909778
+  name: CA | shadowsocks-2207506550
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.83.113.67
+  server: 178.93.212.198
   type: ss
   udp: true
-- name: CA | 🇨🇦CA_200|1.0MB/s|A004-260618 [aa7a88836416]
-  type: vmess
-  server: 178.93.212.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2179487669
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.69.231
-  type: ss
-  udp: true
-- name: US | 🇺🇸US_1508|667KB/s|M003-260806 [71cc8eb1f53a]
-  type: ss
-  server: 149.22.94.213
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2175252796
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.91.100.222
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: CA | shadowsocks-2178649225
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.135
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2176858575
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 216.106.183.123
-  type: ss
-  udp: true
-- name: US | 🇺🇸US_95|703KB/s|A004-260618 [e7594b307d7f]
-  type: vmess
-  server: 38.91.100.69
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: US | vless-2182420443
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 185.155.103.207
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2178649048
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.128.66.185
-  type: ss
-  udp: true
-- name: US | 🇺🇸US_1524|819KB/s|A004-260618 [f7624d4a18b5]
-  type: vless
-  server: 67.220.95.74
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: US | 🇺🇸US_1894|1.0MB/s|A001-260618 [a25c206262f0]
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 11371
-  server: 45.86.51.15
-  skip-cert-verify: false
-  sub_tag: A001-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
-- name: US | 🇺🇸US_1592|805KB/s|M003-260806 [0af5486abc7a]
-  type: ss
-  server: 169.197.141.214
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: US | 🇺🇸US_2006|1.1MB/s|B007-260618 [ea614aea86ba]
   alterId: 0
   cipher: auto
@@ -871,31 +275,431 @@ proxies:
   packet-encoding: xudp
   servername: xmfhlpy.com
 - cipher: aes-256-gcm
-  name: US | shadowsocks-2178648993
+  name: US | shadowsocks-2186688367
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.83.113.86
+  server: 169.197.141.143
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: US | shadowsocks-2208015653
+  name: CA | shadowsocks-2176857901
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 207.210.125.18
+  server: 178.93.212.144
+  type: ss
+  udp: true
+- name: US | 🇺🇸US_1894|1.0MB/s|A001-260618 [a25c206262f0]
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 45.86.51.15
+  skip-cert-verify: false
+  sub_tag: A001-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: CA | shadowsocks-2185170207
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.126
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: US | shadowsocks-2179486820
+  name: US | shadowsocks-2181825009
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 67.220.67.58
+  server: 40.27.216.72
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: US | shadowsocks-2174909821
+  name: US | shadowsocks-2172055623
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.68.134.131
+  server: 169.197.141.57
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: CA | vmess-2170079037
+  network: tcp
+  port: 18000
+  server: 134.195.196.211
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2178648823
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 40.27.216.81
+  type: ss
+  udp: true
+- name: US | 🇺🇸US_511|807KB/s|A004-260618 [1759c1d0f015]
+  type: vless
+  server: 67.220.95.205
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2178548166
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.111.36.217
+  type: ss
+  udp: true
+- name: US | vless-2192590970
+  type: vless
+  server: 173.232.186.25
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- cipher: aes-256-gcm
+  name: CA | shadowsocks-2175423710
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.162
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: CA | vmess-2169877293
+  network: tcp
+  port: 18000
+  server: 23.162.200.198
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- name: US | 🇺🇸US_1896|710KB/s|A004-260618 [33a52178c3aa]
+  type: vless
+  server: 172.111.38.211
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2174909841
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.121.43.165
+  type: ss
+  udp: true
+- name: CA | CA 🇨🇦 | @Raydikalx | 259670
+  type: ss
+  server: 178.93.212.108
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸US_1292|739KB/s|A004-260618 [1905a75ce4ad]
+  type: vless
+  server: 142.202.49.103
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- cipher: aes-256-gcm
+  name: CA | shadowsocks-2178649096
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.45
+  type: ss
+  udp: true
+- name: US | 🇺🇸US_750|1.1MB/s|F003-260618 [0ac9bb87d82f]
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 193.151.163.9
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: CA | shadowsocks-2175423695
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.36
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2178648820
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 40.27.216.27
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2178648819
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 40.27.216.54
+  type: ss
+  udp: true
+- name: US | 🇺🇸US_1876|1.0MB/s|A004-260618 [6bcd9c5780cf]
+  type: ss
+  server: 64.50.179.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | [661ms] 🇺🇸US_1423|1.1MB/s|F003-260618 [bbf19d2d1
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 31.56.102.27
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2179486781
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.64.138.217
+  type: ss
+  udp: true
+- name: US | US 🇺🇸 | @Raydikalx | 806C8B
+  type: ss
+  server: 38.128.66.119
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: US | vless-2176583526
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.186.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: CA | 🇨🇦 Canada 01
+  type: ss
+  server: 138.197.141.58
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2195766514
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 152.233.5.163
+  type: ss
+  udp: true
+- name: US | [2706ms] 🇺🇸US_1267|1.3MB/s|A004-260618 [2a257a27
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 216.106.178.241
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- name: US | 🇺🇸US_438|733KB/s|A004-260618 [548b36d34fee]
+  type: vless
+  server: 185.95.231.156
+  port: 443
+  uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
+  network: raw
+  tls: true
+  servername: www.apple.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
+    short-id: a3a578ab
+- name: US | 🇺🇸US_1994|1000KB/s|A001-260618 [1e60f572e00b]
+  type: vmess
+  server: 185.155.103.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2179486775
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 162.251.61.5
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2178649026
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 40.27.216.63
+  type: ss
+  udp: true
+- name: CA | shadowsocks-2198289836
+  type: ss
+  server: 158.173.16.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2178649229
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 169.197.141.62
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2174437919
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.121.43.38
+  type: ss
+  udp: true
+- name: US | US 🇺🇸 | @Raydikalx | 124284
+  type: ss
+  server: 38.64.138.241
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸US_95|703KB/s|A004-260618 [e7594b307d7f]
+  type: vmess
+  server: 38.91.100.69
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: US | US 🇺🇸 | @Raydikalx | 7F3E87
+  type: ss
+  server: 162.251.61.16
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: CA | 🇨🇦CA_162|1.1MB/s|A004-260618 [d6cd5cd10bc9]
+  type: vless
+  server: 178.93.212.115
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: CA | 🇨🇦CA_202|1.1MB/s|C001-260618 [f37bf56cd747]
+  type: vmess
+  server: 178.93.212.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2178649162
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 142.202.49.98
+  type: ss
+  udp: true
+- name: CA | 🇨🇦CA_205|1.1MB/s|M003-260806 [e076c3281cdc]
+  type: vless
+  server: 178.93.212.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | 🇺🇸US_1482|974KB/s|A004-260618 [aaffc562982a]
+  type: vless
+  server: 142.202.49.69
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | 🇺🇸US_1979|1.3MB/s|B007-260618 [512a0d74a630]
+  type: vmess
+  server: 185.215.132.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: US | US 🇺🇸 | @Raydikalx | F6405A
+  type: ss
+  server: 38.128.66.100
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: CA | 🇨🇦 Canada 05
+  type: ss
+  server: 51.222.12.127
+  port: 445
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+  udp: true
+- name: CA | 🇨🇦CA_201|1.1MB/s|A004-260618 [e45ae0086482]
+  type: vmess
+  server: 178.93.212.213
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2174909808
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.83.113.51
   type: ss
   udp: true
 - name: CA | 🇨🇦CA_208|1.0MB/s|M003-260806 [110be7e69b30]
@@ -908,152 +712,156 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: US | 🇺🇸US_941|797KB/s|A004-260618 [3e9191fffe8c]
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2178649262
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 67.220.73.139
+  type: ss
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: US | vless-2180353794
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.186.43
+  servername: cloudflare.com
+  tls: true
   type: vless
-  server: 162.251.61.205
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: CA | vmess-2190021306
+  type: vmess
+  server: 178.93.212.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: US | 🇺🇸US_1807|893KB/s|A004-260618 [5a469dc96947]
+  type: vmess
+  server: 193.151.163.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: CA | 🇨🇦CA_186|1.0MB/s|M003-260806 [148f60de78d1]
+  type: vless
+  server: 178.93.212.88
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
   tls: true
   servername: cloudflare.com
   flow: xtls-rprx-vision
-  client-fingerprint: chrome
+  client-fingerprint: random
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: US | 🇺🇸US_1197|1.3MB/s|A004-260618 [4a09481d62df]
+- name: US | US 🇺🇸 | @Raydikalx | FE3946
   type: ss
-  server: 38.83.113.43
+  server: 167.88.62.68
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: US | vless-2183556599
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 40.27.216.16
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2174909876
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.114.121.185
-  type: ss
-  udp: true
-- name: US | 🇺🇸US_413|626KB/s|A004-260618 [790d2980e496]
-  type: vless
-  server: 162.251.61.199
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: US | 🇺🇸US_1900|1.3MB/s|A004-260618 [ee162256eeb8]
-  type: vmess
-  server: 40.27.216.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
+- name: US | 🇺🇸US_1957|1.1MB/s|S001-260618 [f8c718436913]
+  alterId: '0'
   cipher: auto
   network: tcp
+  port: 1270
+  server: 45.86.51.17
+  skip-cert-verify: false
+  sub_tag: S001-260618
   tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
   servername: xmfhlpy.com
 - cipher: aes-256-gcm
-  name: US | shadowsocks-2174909837
+  name: US | shadowsocks-2185170088
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.83.113.73
+  server: 193.151.161.9
   type: ss
   udp: true
-- name: US | 🇺🇸US_1223|947KB/s|A004-260618 [276be16916cb]
-  type: vless
-  server: 38.64.138.138
+- name: US | US 🇺🇸 | @Raydikalx | EE1916
+  type: ss
+  server: 38.18.231.123
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2179486738
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.83.113.43
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: US | vless-2180458805
+  network: tcp
   port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 176.116.32.16
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: US | 🇺🇸US_160|1.1MB/s|M003-260806 [b4d09e7b2cc7]
+  type: vless
+  server: 67.220.73.204
+  port: 18662
+  uuid: 814bd064-544d-4255-a070-5705c03f6da9
   network: tcp
   tls: true
-  servername: cloudflare.com
+  servername: www.apple.com
   flow: xtls-rprx-vision
   client-fingerprint: chrome
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: CA | 🇨🇦CA_139|1.0MB/s|A004-260618 [2140672048ec]
-  type: vless
-  server: 178.93.212.124
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- alterId: 0
-  cipher: auto
-  name: US | vmess-2181617952
-  network: tcp
-  port: 11371
-  server: 40.27.216.6
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
+    public-key: k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0
+    short-id: 48050fab
+- name: US | US 🇺🇸 | @Raydikalx | 09E5A3
+  type: ss
+  server: 167.88.62.67
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2174909823
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.86.135.127
+  type: ss
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: US | 🇺🇸US_954|1.1MB/s|A004-260618 [dbccbc338233]
-  type: vmess
-  server: 38.64.138.217
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: US | vless-2189695750
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 40.27.216.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2178649202
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.91.100.83
+  type: ss
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: US | vless-2192590970
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.186.25
-  servername: cloudflare.com
-  tls: true
-  type: vless
+- name: US | [114ms] 🇺🇸US_1334|875KB/s|A004-260618 [339122b83
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.107.226.45
+  sub_tag: A004-260618
+  type: ss
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - name: US | 🇺🇸US_587|892KB/s|A004-260618 [8cec947b30be]
   alterId: 0
   cipher: auto
@@ -1069,22 +877,77 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
-- name: US | 🇺🇸US_1525|977KB/s|A004-260618 [934d99821197]
-  type: vless
-  server: 167.17.69.247
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
+- name: US | US 🇺🇸 | @Raydikalx | 96F8AC
+  type: ss
+  server: 38.114.121.35
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  client-fingerprint: chrome
+  name: US | vless-2192825814
+  network: tcp
+  port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  server: 40.27.216.25
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: US | US 🇺🇸 | @Raydikalx | 892DAD
+  type: ss
+  server: 167.88.62.69
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | US 🇺🇸 | @Raydikalx | 78BD53
+  type: ss
+  server: 167.88.62.121
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | US 🇺🇸 | @Raydikalx | 66919B
+  type: vmess
+  server: 38.64.138.119
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2178649048
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.128.66.185
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: US | vmess-2195657081
+  network: tcp
+  port: 11371
+  server: 40.27.216.33
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2181825001
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.248.74
+  type: ss
+  udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: US | vless-2191241761
+  name: US | vless-2178548759
   network: tcp
   port: 52014
   reality-opts:
@@ -1096,9 +959,9 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: US | 🇺🇸US_941|758KB/s|B007-260618 [58e8ec0a3538]
+- name: US | 🇺🇸US_1017|1.2MB/s|A004-260618 [348dded8dcce]
   type: vless
-  server: 169.197.141.218
+  server: 38.64.138.241
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
@@ -1109,81 +972,64 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: US | 🇺🇸US_1352|776KB/s|A004-260618 [1d50c323ba41]
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2174909837
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.83.113.73
+  type: ss
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: US | vless-2189695750
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 40.27.216.7
+  servername: cloudflare.com
+  tls: true
   type: vless
-  server: 169.197.141.101
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: US | 🇺🇸US_1850|1022KB/s|M003-260806 [e51a004705f6]
+  type: vless
+  server: 38.91.100.114
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
   tls: true
   servername: cloudflare.com
   flow: xtls-rprx-vision
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: US | 🇺🇸US_1807|893KB/s|A004-260618 [5a469dc96947]
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: US | vless-2179881500
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 40.27.216.34
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: US | US 🇺🇸 | @Raydikalx | 1CCB4D
   type: vmess
-  server: 193.151.163.6
-  port: 11371
+  server: 38.83.113.86
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: US | 🇺🇸US_783|1.0MB/s|M003-260806 [4d1ca736bd7b]
-  type: vless
-  server: 193.151.161.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2200069453
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.68.135.153
-  type: ss
-  udp: true
-- name: US | 🇺🇸US_1873|897KB/s|A004-260618 [b9335716991d]
-  type: vless
-  server: 216.106.183.189
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: US | 🇺🇸US_134|951KB/s|A004-260618 [f8226b9bf0bd]
-  type: vless
-  server: 38.91.101.135
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: ios
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: US | 🇺🇸US_2006|1.1MB/s|A004-260618 [949997a56364]
-  type: ss
-  server: 169.197.140.159
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: US | 🇺🇸US_467|603KB/s|A004-260618 [6e4fcf461af1]
   type: vless
   server: 64.50.179.16
@@ -1197,25 +1043,12 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: US | 🇺🇸US_2033|954KB/s|M003-260806 [31db5accf943]
+- name: US | 🇺🇸US_50|800KB/s|A004-260618 [04b4f758e5a8]
   type: vless
-  server: 216.106.183.140
+  server: 38.91.101.196
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: US | 🇺🇸US_1385|724KB/s|M003-260806 [70ec7f8be76b]
-  type: vless
-  server: 38.91.101.177
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
+  network: raw
   tls: true
   servername: cloudflare.com
   flow: xtls-rprx-vision
@@ -1223,9 +1056,38 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: US | 🇺🇸US_1718|983KB/s|A004-260618 [572c4734ddcc]
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: US | vless-2181972865
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 176.116.32.7
+  servername: cloudflare.com
+  tls: true
   type: vless
-  server: 64.50.179.7
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: US | 🇺🇸US_1581|1006KB/s|A001-260618 [31172cdab2db]
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 64.50.179.6
+  skip-cert-verify: false
+  sub_tag: A001-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: US | 🇺🇸US_1552|932KB/s|A004-260618 [1e6c548e6f66]
+  type: vless
+  server: 38.64.138.224
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
@@ -1249,16 +1111,9 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- cipher: aes-256-gcm
-  name: CA | shadowsocks-2208013758
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.9
-  type: ss
-  udp: true
-- name: US | 🇺🇸US_1850|1022KB/s|M003-260806 [e51a004705f6]
+- name: US | 🇺🇸US_1738|969KB/s|M003-260806 [b281d18eefec]
   type: vless
-  server: 38.91.100.114
+  server: 31.56.102.34
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
@@ -1269,32 +1124,40 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: CA | 🇨🇦CA_145|1.0MB/s|F003-260618 [9fd3369590a7]
-  type: vless
-  server: 178.93.212.43
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  client-fingerprint: chrome
+  name: US | vless-2181972897
+  network: tcp
+  port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: CA | 🇨🇦CA_187|814KB/s|A001-260618 [c4fae0dd13a3]
+  server: 40.27.216.43
+  servername: cloudflare.com
+  tls: true
   type: vless
-  server: 178.93.212.79
-  port: 52014
+  udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: US | 🇺🇸US_1817|1.0MB/s|A004-260618 [2c716813873b]
+  type: vmess
+  server: 207.210.125.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   network: tcp
   tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
+  servername: xmfhlpy.com
+- name: US | 🇺🇸US_954|1.1MB/s|A004-260618 [dbccbc338233]
+  type: vmess
+  server: 38.64.138.217
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
 - name: US | 🇺🇸US_1840|947KB/s|M003-260806 [348f84c3c57b]
   type: vless
   server: 31.56.102.25
@@ -1308,11 +1171,150 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+- name: US | 🇺🇸US_1755|813KB/s|A004-260618 [6bb4abd9dad2]
+  type: vless
+  server: 38.91.101.25
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | US 🇺🇸 | @Raydikalx | 8F4457
+  type: ss
+  server: 173.249.164.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - cipher: aes-256-gcm
-  name: US | shadowsocks-2182187921
+  name: US | shadowsocks-2178648882
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.91.107.65
+  server: 38.64.138.246
+  type: ss
+  udp: true
+- name: US | 🇺🇸US_1570|910KB/s|A004-260618 [17fad1eda415]
+  type: vmess
+  server: 38.128.66.106
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: US | US 🇺🇸 | @Raydikalx | D5C829
+  type: ss
+  server: 92.113.194.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸US_941|758KB/s|B007-260618 [58e8ec0a3538]
+  type: vless
+  server: 169.197.141.218
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | 🇺🇸US_1808|1.0MB/s|A004-260618 [4936a767aa40]
+  type: vmess
+  server: 192.154.254.18
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: US | US 🇺🇸 | @Raydikalx | 3A5833
+  type: vmess
+  server: 162.251.61.5
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: US | US 🇺🇸 | @Raydikalx | C9207D
+  type: ss
+  server: 92.113.194.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸US_1396|919KB/s|F003-260618 [b7f570972911]
+  type: vless
+  server: 31.56.102.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | 🇺🇸US_1847|768KB/s|M003-260806 [7ad1d5394979]
+  type: vless
+  server: 169.197.141.27
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | 🇺🇸US_1352|776KB/s|A004-260618 [1d50c323ba41]
+  type: vless
+  server: 169.197.141.101
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | 🇺🇸US_2006|1.1MB/s|A004-260618 [949997a56364]
+  type: ss
+  server: 169.197.140.159
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸US_7|872KB/s|A004-260618 [9902fbc3a321]
+  type: vless
+  server: 38.128.66.32
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2179486696
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.64.138.59
   type: ss
   udp: true
 - name: US | 🇺🇸US_1988|951KB/s|M003-260806 [fc04d735bdc0]
@@ -1328,50 +1330,25 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: US | 🇺🇸 美国 | USA
-  type: vless
-  server: 40.27.216.61
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- alterId: 0
-  cipher: auto
-  name: US | vmess-2200903971
-  network: tcp
-  port: 11371
-  server: 40.27.216.78
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: US | 🇺🇸US_1738|969KB/s|M003-260806 [b281d18eefec]
-  type: vless
-  server: 31.56.102.34
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: US | US 🇺🇸 | @Raydikalx | 638286
+- name: US | US 🇺🇸 | @Raydikalx | 8D218B
   type: ss
-  server: 188.208.51.18
+  server: 173.249.164.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸US_2032|879KB/s|M003-260806 [1ace5d967aa8]
+  type: vless
+  server: 167.17.69.4
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 - name: US | 🇺🇸US_1944|593KB/s|M003-260806 [ecfba627725c]
   type: vless
   server: 38.91.100.98
@@ -1385,42 +1362,96 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- alterId: 0
-  cipher: auto
-  name: US | vmess-2193746979
-  network: tcp
-  port: 11371
-  server: 40.27.216.33
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
+- name: US | US 🇺🇸 | @Raydikalx | FE4EC3
+  type: ss
+  server: 76.9.109.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸US_1816|1.1MB/s|A004-260618 [abdaf5c1a536]
   type: vmess
-  udp: true
+  server: 207.210.125.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: US | US 🇺🇸 | @Raydikalx | BA922B
-  type: ss
-  server: 45.86.50.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | 0B75DB
-  type: ss
-  server: 76.9.109.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | 0DB42E
-  type: ss
-  server: 76.9.109.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: US | 🇺🇸US_979|847KB/s|A004-260618 [e6898c2a3ed4]
+  type: vless
+  server: 38.83.113.73
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 - name: US | US 🇺🇸 | @Raydikalx | AEB6FE
   type: ss
   server: 76.9.109.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | US 🇺🇸 | @Raydikalx | 930A88
+  type: ss
+  server: 76.9.109.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸US_2033|954KB/s|M003-260806 [31db5accf943]
+  type: vless
+  server: 216.106.183.140
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | 🇺🇸US_1978|1.3MB/s|B007-260618 [6c9b0b5e53cf]
+  type: vmess
+  server: 162.211.120.108
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: US | 🇺🇸US_1500|730KB/s|A004-260618 [2768e5c3627b]
+  type: vless
+  server: 207.210.125.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | 🇺🇸US_941|797KB/s|A004-260618 [3e9191fffe8c]
+  type: vless
+  server: 162.251.61.205
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 - name: US | 🇺🇸US_1937|791KB/s|M003-260806 [2c011b273908]
   type: vless
   server: 169.197.141.204
@@ -1434,109 +1465,6 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: US | 🇺🇸US_1100|923KB/s|F003-260618 [71dea51a40ea]
-  type: vless
-  server: 169.197.141.183
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: US | US 🇺🇸 | @Raydikalx | FE4EC3
-  type: ss
-  server: 76.9.109.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | 290106
-  type: ss
-  server: 139.64.164.123
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2178648913
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.127.183.110
-  type: ss
-  udp: true
-- name: US | US 🇺🇸 | @Raydikalx | 846432
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  network: tcp
-  servername: us032021.ssgreen.org
-- name: US | 🇺🇸US_1396|919KB/s|F003-260618 [b7f570972911]
-  type: vless
-  server: 31.56.102.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- alterId: 0
-  cipher: auto
-  name: US | vmess-2200698734
-  network: tcp
-  port: 1270
-  server: 45.129.133.8
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: US | US 🇺🇸 | @Raydikalx | 27386D
-  type: ss
-  server: 76.9.109.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | AC3669
-  type: ss
-  server: 45.86.50.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | 701EA8
-  type: ss
-  server: 76.9.109.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | 9066F5
-  type: ss
-  server: 76.9.109.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸US_1755|813KB/s|A004-260618 [6bb4abd9dad2]
-  type: vless
-  server: 38.91.101.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
 - cipher: aes-256-gcm
   name: US | shadowsocks-2178649136
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1544,184 +1472,58 @@ proxies:
   server: 208.110.71.35
   type: ss
   udp: true
-- name: US | US 🇺🇸 | @Raydikalx | 8A5B7F
-  type: ss
-  server: 76.9.109.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | B3B9DA
-  type: ss
-  server: 31.59.70.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸US_1804|867KB/s|A004-260618 [cfdc1da9afbf]
-  type: vmess
-  server: 38.64.138.119
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: US | US 🇺🇸 | @Raydikalx | 518C7A
-  type: ss
-  server: 15.204.106.165
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | E59A6E
-  type: ss
-  server: 31.59.70.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | CEB60E
-  type: ss
-  server: 158.173.4.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2174909870
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 139.64.164.103
-  type: ss
-  udp: true
-- name: US | US 🇺🇸 | @Raydikalx | 62CA60
-  type: ss
-  server: 82.102.31.194
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸US_1978|1.3MB/s|B007-260618 [6c9b0b5e53cf]
-  type: vmess
-  server: 162.211.120.108
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: US | US 🇺🇸 | @Raydikalx | 7D432A
-  type: ss
-  server: 91.219.212.162
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | 74EF54
-  type: ss
-  server: 185.242.5.114
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | CEBAF1
-  type: ss
-  server: 169.150.221.193
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: GB | GB 🇬🇧 | @Raydikalx | A2A9ED
-  type: ss
-  server: 176.126.192.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸US_1834|1.1MB/s|C001-260618 [7811eab71bf5]
-  type: vmess
-  server: 193.151.160.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: US | US 🇺🇸 | @Raydikalx | 4ACF26
-  type: ss
-  server: 82.102.31.114
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: US | vless-2182420433
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 104.247.222.16
-  servername: cloudflare.com
-  tls: true
+- name: US | 🇺🇸US_943|818KB/s|B007-260618 [ebb459ce6e6e]
   type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: US | US 🇺🇸 | @Raydikalx | 3C42DD
-  type: ss
-  server: 82.102.30.34
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: GB | GB 🇬🇧 | @Raydikalx | F5B325
-  type: ss
-  server: 176.126.194.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | US 🇺🇸 | @Raydikalx | C5A5C0
-  type: vmess
-  server: 76.9.109.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: US | US 🇺🇸 | @Raydikalx | 84746D
-  type: vless
-  server: 188.208.51.7
+  server: 67.220.74.45
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
   tls: true
   servername: cloudflare.com
   flow: xtls-rprx-vision
-  client-fingerprint: random
+  client-fingerprint: chrome
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: US | US 🇺🇸 | @Raydikalx | ACA24A
+- name: US | 🇺🇸US_1981|918KB/s|B007-260618 [2b1c794449c1]
   type: vmess
-  server: 188.208.51.15
+  server: 38.110.1.151
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: US | 🇺🇸US_1718|983KB/s|A004-260618 [572c4734ddcc]
+  type: vless
+  server: 64.50.179.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | 🇺🇸US_1618|1.0MB/s|A004-260618 [f0a5fb99e2ae]
+  type: vless
+  server: 207.210.125.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: raw
   tls: true
-  servername: xmfhlpy.com
-- name: US | US 🇺🇸 | @Raydikalx | EF6ABD
-  type: vless
-  server: 76.9.109.79
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
   servername: cloudflare.com
   flow: xtls-rprx-vision
-  client-fingerprint: random
+  client-fingerprint: chrome
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: US | US 🇺🇸 | @Raydikalx | FF9A54
+- name: US | 🇺🇸US_1397|891KB/s|F003-260618 [496755a6d288]
   type: vless
-  server: 76.9.109.61
+  server: 169.197.141.182
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
@@ -1732,32 +1534,27 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: US | US 🇺🇸 | @Raydikalx | E3E00E
-  type: vless
-  server: 188.208.51.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: US | US 🇺🇸 | @Raydikalx | DC0D87
-  type: vless
-  server: 76.9.109.70
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
+- cipher: aes-256-gcm
+  name: LT | shadowsocks-2186688353
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.86.208.9
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: LV | shadowsocks-2189582247
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.82.206.18
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: LT | shadowsocks-2189697496
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.86.208.18
+  type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: RS | shadowsocks-2205942968
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1766,127 +1563,10 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: LT | shadowsocks-2186688353
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 87.86.208.9
-  type: ss
-  udp: true
-- name: US | US 🇺🇸 | @Raydikalx | 96E6D4
-  type: vless
-  server: 76.9.109.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: US | US 🇺🇸 | @Raydikalx | 4D2A59
-  type: vless
-  server: 76.9.109.43
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: US | US 🇺🇸 | @Raydikalx | 928E30
-  type: vmess
-  server: 76.9.109.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- cipher: aes-256-gcm
   name: EG | shadowsocks-2169828292
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 87.83.235.9
-  type: ss
-  udp: true
-- name: US | US 🇺🇸 | @Raydikalx | D03085
-  type: vmess
-  server: 76.9.109.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: US | US 🇺🇸 | @Raydikalx | 43BD68
-  type: vless
-  server: 185.215.133.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- cipher: aes-256-gcm
-  name: DE | shadowsocks-2206727268
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.180
-  type: ss
-  udp: true
-- name: US | US 🇺🇸 | @Raydikalx | 94351B
-  type: vmess
-  server: 45.86.50.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: US | US 🇺🇸 | @Raydikalx | 95FE6F
-  type: vless
-  server: 185.215.133.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- cipher: aes-256-gcm
-  name: DE | shadowsocks-2171699233
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.171
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: DE | shadowsocks-2176747102
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.144
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: DE | shadowsocks-2190925628
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.135
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -1903,16 +1583,27 @@ proxies:
   server: 151.242.31.81
   type: ss
   udp: true
-- name: US | US 🇺🇸 | @Raydikalx | 685EC0
-  type: vmess
-  server: 45.86.50.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: raw
-  tls: true
-  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: DE | shadowsocks-2171699233
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.171
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: DE | shadowsocks-2176747102
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.144
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: DE | shadowsocks-2187435785
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.189
+  type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: DE | shadowsocks-2199003694
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1920,28 +1611,53 @@ proxies:
   server: 151.242.31.45
   type: ss
   udp: true
-- name: US | US 🇺🇸 | @Raydikalx | 5799FF
-  type: vmess
-  server: 76.9.109.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
 - cipher: aes-256-gcm
-  name: LV | shadowsocks-2189582247
+  name: DE | shadowsocks-2183395311
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 87.82.206.18
+  server: 151.242.31.36
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: DE | shadowsocks-2203622463
+  name: GB | shadowsocks-2205256189
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.242.31.198
+  server: 87.83.1.45
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: DE | shadowsocks-2209579102
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.126
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: DE | shadowsocks-2190925628
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.135
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: DE | shadowsocks-2206727268
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.180
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: DE | shadowsocks-2207506577
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.90
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: DE | shadowsocks-2211064499
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.108
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -1952,41 +1668,24 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: DE | shadowsocks-2207506577
+  name: DE | shadowsocks-2203622463
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.242.31.90
+  server: 151.242.31.198
   type: ss
   udp: true
-- name: US | US 🇺🇸 | @Raydikalx | 511A77
-  type: vmess
-  server: 188.208.51.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: DE | shadowsocks-2203622470
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.18
+  type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: DE | shadowsocks-2174437880
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.162
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: DE | shadowsocks-2187133952
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.99
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: LT | shadowsocks-2189697496
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 87.86.208.18
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -1997,98 +1696,19 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: DE | shadowsocks-2209579102
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.126
-  type: ss
-  udp: true
-- name: US | US 🇺🇸 | @Raydikalx | 3EBA16
-  type: vmess
-  server: 76.9.109.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- cipher: aes-256-gcm
-  name: DE | shadowsocks-2183395311
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.36
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: DE | shadowsocks-2187435785
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.189
-  type: ss
-  udp: true
-- name: US | US 🇺🇸 | @Raydikalx | C887C1
-  type: vmess
-  server: 188.208.51.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- cipher: aes-256-gcm
   name: DE | shadowsocks-2184104655
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.153
   type: ss
   udp: true
-- name: US | US 🇺🇸 | @Raydikalx | 1060AD
-  type: vless
-  server: 76.9.109.52
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
 - cipher: aes-256-gcm
-  name: DE | shadowsocks-2203622470
+  name: DE | shadowsocks-2187133952
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.242.31.18
+  server: 151.242.31.99
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  name: US | vmess-2172650384
-  network: tcp
-  port: 1270
-  server: 173.208.207.210
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: US | US 🇺🇸 | @Raydikalx | 358271
-  type: vless
-  server: 45.86.50.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
 - cipher: aes-256-gcm
   name: DE | shadowsocks-2192394692
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -2096,9 +1716,22 @@ proxies:
   server: 151.242.31.63
   type: ss
   udp: true
-- name: US | US 🇺🇸 | @Raydikalx | CC8AE9
+- name: US | 🇺🇸US_972|901KB/s|B004-260618 [cb5e1a6b2455]
   type: vless
-  server: 45.86.50.7
+  server: 67.220.73.204
+  port: 16016
+  uuid: 814bd064-544d-4255-a070-5705c03f6da9
+  network: tcp
+  tls: true
+  servername: www.apple.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0
+    short-id: 48050fab
+- name: US | 🇺🇸US_1520|828KB/s|A004-260618 [5085f4a27496]
+  type: vless
+  server: 38.86.135.113
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
@@ -2109,59 +1742,26 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: US | US 🇺🇸 | @Raydikalx | 66830B
+- name: US | 🇺🇸US_1524|819KB/s|A004-260618 [f7624d4a18b5]
   type: vless
-  server: 15.204.97.216
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  server: 67.220.95.74
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
   tls: true
-  servername: fuck.rkn
+  servername: cloudflare.com
   flow: xtls-rprx-vision
   client-fingerprint: chrome
   reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: US | US 🇺🇸 | @Raydikalx | 0FF398
-  type: vmess
-  server: 45.86.50.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 - cipher: aes-256-gcm
-  name: GB | shadowsocks-2205256189
+  name: US | shadowsocks-2186688395
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 87.83.1.45
+  server: 38.91.101.71
   type: ss
   udp: true
-- name: US | US 🇺🇸 | @Raydikalx | 1AC7A9
-  type: vmess
-  server: 31.59.70.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: US | 🇺🇸US_1847|768KB/s|M003-260806 [7ad1d5394979]
-  type: vless
-  server: 169.197.141.27
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
 - alterId: 0
   cipher: auto
   name: US | vmess-2178649134
@@ -2188,30 +1788,6 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: GB | vmess-2196883738
-  network: tcp
-  port: 11371
-  server: 87.83.1.42
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: EG | vmess-2183620502
-  network: tcp
-  port: 11371
-  server: 87.83.235.15
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
   name: FR | vmess-2184714889
   network: tcp
   port: 11371
@@ -2224,38 +1800,30 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
+  name: GB | vmess-2181958730
+  network: tcp
+  port: 11371
+  server: 87.83.1.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US | 🇺🇸US_1844|1021KB/s|M003-260806 [24319fb7b1d5]
+  type: ss
+  server: 169.197.141.104
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- alterId: 0
+  cipher: auto
   name: LV | vmess-2169787312
   network: tcp
   port: 1270
   server: 87.82.206.17
   servername: xmfhlpy.com
   skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: LV | vless-2169848526
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 87.82.206.16
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: GB | vmess-2185170101
-  network: tcp
-  port: 1270
-  server: 87.83.1.17
-  servername: xmfhlpy.com
-  skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
@@ -2272,6 +1840,34 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: RS | vless-2180000256
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 87.86.210.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: EG | vless-2180000261
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 87.83.235.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
   name: GB | vmess-2181958728
@@ -2284,34 +1880,18 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: RS | vless-2191116090
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2192160172
   network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 87.86.210.16
-  servername: cloudflare.com
+  port: 11371
+  server: 87.83.1.24
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   tls: true
-  type: vless
+  type: vmess
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: GB | vless-2206797084
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 87.83.1.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: LV | vmess-2169787319
@@ -2336,20 +1916,32 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: random
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: RS | vless-2180000256
+  name: LT | vless-2181958710
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 87.86.210.7
+  server: 87.86.208.7
   servername: cloudflare.com
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: EG | vmess-2183620502
+  network: tcp
+  port: 11371
+  server: 87.83.235.15
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: EG | vless-2198998190
@@ -2364,20 +1956,46 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: EG | vmess-2210453984
+  network: tcp
+  port: 1270
+  server: 87.83.235.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: EG | vless-2180000261
+  name: GB | vless-2189333886
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 87.83.235.7
+  server: 87.83.1.34
   servername: cloudflare.com
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: GB | vless-2072377524
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ''
+  server: 104.164.82.74
+  servername: mother-earth.fyi
+  tls: true
+  type: vless
+  udp: true
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
 - alterId: 0
   cipher: auto
   name: RS | vmess-2183268819
@@ -2386,18 +2004,6 @@ proxies:
   server: 87.86.210.8
   servername: xmfhlpy.com
   skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: GB | vmess-2206892222
-  network: tcp
-  port: 1270
-  server: 87.83.1.8
-  servername: xmfhlpy.com
-  skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
@@ -2430,40 +2036,82 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: GB | vmess-2181958730
+  name: EG | vmess-2171046771
   network: tcp
   port: 11371
-  server: 87.83.1.15
+  server: 87.83.235.6
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: GB | vmess-2192160172
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: RS | vless-2191116090
   network: tcp
-  port: 11371
-  server: 87.83.1.24
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 87.86.210.16
+  servername: cloudflare.com
   tls: true
-  type: vmess
+  type: vless
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: LT | vmess-2176634247
+  name: EG | vmess-2170934348
   network: tcp
   port: 1270
-  server: 87.86.208.8
+  server: 87.83.235.8
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2185170101
+  network: tcp
+  port: 1270
+  server: 87.83.1.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: FR | vless-2181958715
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 87.85.245.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: LV | vless-2169848526
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 87.82.206.16
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: DE | vless-2176678190
@@ -2480,264 +2128,12 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: DE | vmess-2195657071
-  network: tcp
-  port: 11371
-  server: 151.242.31.69
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: DE | vless-2199092791
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 151.242.31.97
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: GB | vmess-2200069401
-  network: tcp
-  port: 11371
-  server: 87.83.1.33
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
   name: LV | vmess-2190002474
   network: tcp
   port: 1270
   server: 87.82.206.8
   servername: xmfhlpy.com
   skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: DE | vmess-2197143587
-  network: tcp
-  port: 11371
-  server: 151.242.31.186
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: DE | vmess-2205459714
-  network: tcp
-  port: 11371
-  server: 151.242.31.141
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: DE | vless-2177797457
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 151.242.31.142
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: GB | vless-2189333886
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 87.83.1.34
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: DE | vmess-2192394706
-  network: tcp
-  port: 11371
-  server: 151.242.31.195
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: DE | vmess-2195657078
-  network: tcp
-  port: 11371
-  server: 151.242.31.78
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: DE | vmess-2207506552
-  network: tcp
-  port: 1270
-  server: 151.242.31.179
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: DE | vless-2181579257
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 151.242.31.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: LT | vless-2181958710
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 87.86.208.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: DE | vless-2191158537
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 151.242.31.106
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: DE | vmess-2199360280
-  network: tcp
-  port: 11371
-  server: 151.242.31.114
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: DE | vmess-2200069399
-  network: tcp
-  port: 11371
-  server: 151.242.31.42
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: GB | vmess-2177314643
-  network: tcp
-  port: 11371
-  server: 87.83.1.6
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: DE | vmess-2185579800
-  network: tcp
-  port: 11371
-  server: 151.242.31.168
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: DE | vmess-2197143596
-  network: tcp
-  port: 11371
-  server: 151.242.31.132
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: DE | vmess-2203622471
-  network: tcp
-  port: 1270
-  server: 151.242.31.188
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: DE | vmess-2205541185
-  network: tcp
-  port: 11371
-  server: 151.242.31.87
-  servername: xmfhlpy.com
-  skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
@@ -2754,6 +2150,32 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2206892222
+  network: tcp
+  port: 1270
+  server: 87.83.1.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: DE | vless-2181578555
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 151.242.31.52
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: DE | vless-2183562474
@@ -2763,6 +2185,100 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   server: 151.242.31.169
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: GB | vless-2186688393
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 87.83.1.16
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: LT | vless-2170750373
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 87.86.208.16
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: DE | vless-2182075503
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 151.242.31.79
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: DE | vmess-2197143596
+  network: tcp
+  port: 11371
+  server: 151.242.31.132
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2200069401
+  network: tcp
+  port: 11371
+  server: 87.83.1.33
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: DE | vless-2211064477
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 151.242.31.16
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: DE | vless-2180000244
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 151.242.31.151
   servername: cloudflare.com
   tls: true
   type: vless
@@ -2784,13 +2300,13 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: DE | vless-2197034548
+  name: DE | vless-2199092791
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 151.242.31.61
+  server: 151.242.31.97
   servername: cloudflare.com
   tls: true
   type: vless
@@ -2798,10 +2314,176 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: DE | vmess-2199360259
+  name: DE | vmess-2205459714
   network: tcp
   port: 11371
-  server: 151.242.31.51
+  server: 151.242.31.141
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: GB | vless-2206797084
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 87.83.1.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: LT | vmess-2176634247
+  network: tcp
+  port: 1270
+  server: 87.86.208.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: DE | vless-2177797457
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 151.242.31.142
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: DE | vmess-2185579800
+  network: tcp
+  port: 11371
+  server: 151.242.31.168
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: DE | vless-2181579257
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 151.242.31.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: DE | vmess-2200069399
+  network: tcp
+  port: 11371
+  server: 151.242.31.42
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: DE | vless-2175294653
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 151.242.31.34
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: DE | vmess-2197143587
+  network: tcp
+  port: 11371
+  server: 151.242.31.186
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: DE | vmess-2203622471
+  network: tcp
+  port: 1270
+  server: 151.242.31.188
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: DE | vmess-2205459710
+  network: tcp
+  port: 1270
+  server: 151.242.31.134
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: DE | vless-2207631680
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 151.242.31.196
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: DE | vmess-2195657071
+  network: tcp
+  port: 11371
+  server: 151.242.31.69
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: DE | vmess-2199360280
+  network: tcp
+  port: 11371
+  server: 151.242.31.114
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -2820,26 +2502,12 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: DE | vless-2189474234
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 151.242.31.160
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: EG | vmess-2171046771
+  name: GB | vmess-2181958717
   network: tcp
-  port: 11371
-  server: 87.83.235.6
+  port: 1270
+  server: 87.83.1.35
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -2848,49 +2516,37 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: DE | vmess-2176747092
+  name: DE | vmess-2187746256
   network: tcp
   port: 1270
-  server: 151.242.31.197
+  server: 151.242.31.80
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: DE | vmess-2206892170
+  network: tcp
+  port: 1270
+  server: 151.242.31.98
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: DE | vmess-2207506600
-  network: tcp
-  port: 1270
-  server: 151.242.31.17
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: EG | vmess-2170934348
-  network: tcp
-  port: 1270
-  server: 87.83.235.8
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: random
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: DE | vless-2175294653
+  name: DE | vless-2211064480
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 151.242.31.34
+  server: 151.242.31.133
   servername: cloudflare.com
   tls: true
   type: vless
@@ -2910,14 +2566,108 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: DE | vless-2189474234
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 151.242.31.160
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: DE | vless-2176030747
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 151.242.31.115
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: DE | vmess-2189788039
+  name: DE | vmess-2207506567
   network: tcp
   port: 11371
-  server: 151.242.31.150
+  server: 151.242.31.159
   servername: xmfhlpy.com
   skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: DE | vmess-2207506600
+  network: tcp
+  port: 1270
+  server: 151.242.31.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US | 🇺🇸US_1090|528KB/s|C001-260618 [8152263500b2]
+  type: ss
+  server: 23.175.145.21
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- alterId: 0
+  cipher: auto
+  name: DE | vmess-2207506552
+  network: tcp
+  port: 1270
+  server: 151.242.31.179
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: DE | vmess-2207880713
+  network: tcp
+  port: 1270
+  server: 151.242.31.89
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: DE | vmess-2195657078
+  network: tcp
+  port: 11371
+  server: 151.242.31.78
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: DE | vmess-2176747092
+  network: tcp
+  port: 1270
+  server: 151.242.31.197
+  servername: xmfhlpy.com
+  skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
@@ -2936,6 +2686,54 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
+  name: DE | vmess-2199360259
+  network: tcp
+  port: 11371
+  server: 151.242.31.51
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: DE | vmess-2184104645
+  network: tcp
+  port: 11371
+  server: 151.242.31.123
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: DE | vmess-2210456633
+  network: tcp
+  port: 1270
+  server: 151.242.31.143
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: DE | vmess-2205541185
+  network: tcp
+  port: 11371
+  server: 151.242.31.87
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
   name: DE | vmess-2179945421
   network: tcp
   port: 11371
@@ -2946,15 +2744,51 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: random
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2196883738
+  network: tcp
+  port: 11371
+  server: 87.83.1.42
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: DE | vmess-2207506612
+  network: tcp
+  port: 11371
+  server: 151.242.31.96
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: DE | vmess-2189788039
+  network: tcp
+  port: 11371
+  server: 151.242.31.150
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: DE | vless-2181578555
+  name: GB | vless-2181958711
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 151.242.31.52
+  server: 87.83.1.25
   servername: cloudflare.com
   tls: true
   type: vless
@@ -2962,30 +2796,199 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: DE | vmess-2205459710
+  name: DE | vmess-2192394706
   network: tcp
-  port: 1270
-  server: 151.242.31.134
+  port: 11371
+  server: 151.242.31.195
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
+- alterId: 0
+  cipher: auto
+  name: DE | vmess-2187746260
+  network: tcp
+  port: 11371
+  server: 151.242.31.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: DE | vless-2182075503
+  name: DE | vless-2191158537
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 151.242.31.79
+  server: 151.242.31.106
   servername: cloudflare.com
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2178649178
+  network: tcp
+  port: 1270
+  server: 87.83.1.44
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US | 🇺🇸US_1|2.1MB/s
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2177314643
+  network: tcp
+  port: 11371
+  server: 87.83.1.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: NL | 🇳🇱NL_2|1.3MB/s
+  password: None
+  port: 9002
+  server: 84.17.47.125
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: NL | 🇳🇱NL_1|1.1MB/s
+  port: 9002
+  server: 84.17.47.125
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: NL | 🇳🇱NL_5|1.1MB/s
+  password: None
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: NL | 🇳🇱NL_4|1.7MB/s
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: NL | 🇳🇱NL_6|1.2MB/s
+  port: 9002
+  server: 84.17.47.146
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- cipher: aes-256-gcm
+  name: LK | shadowsocks-2206938448
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 95.134.118.18
+  type: ss
+  udp: true
+- name: NL | 🇳🇱NL_7|860KB/s
+  port: 9002
+  server: 84.17.47.149
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: NL | 🇳🇱NL_3|748KB/s
+  port: 9002
+  server: 84.17.47.150
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: PT | 🇵🇹PT_1|2.2MB/s
+  port: 443
+  server: 149.22.86.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: US | 🇺🇸US_1917|899KB/s|A004-260618 [46bb4624247e]
+  type: ss
+  server: 38.64.138.199
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: RO | 🇷🇴RO_8|556KB/s
+  port: 9002
+  server: 193.176.84.32
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: RO | 🇷🇴RO_1|687KB/s
+  port: 9002
+  server: 193.176.84.35
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: RO | 🇷🇴RO_4|1.4MB/s
+  port: 9002
+  server: 193.176.84.20
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: RO | 🇷🇴RO_5|733KB/s
+  password: None
+  port: 9002
+  server: 193.176.84.31
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US | 🇺🇸US_1641|817KB/s|M003-260806 [1b9755b3a2d6]
+  type: ss
+  server: 38.91.101.220
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: RO | 🇷🇴RO_3|2.0MB/s
+  port: 9002
+  server: 193.176.84.25
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: RO | 🇷🇴RO_2|661KB/s
+  port: 9002
+  server: 193.176.84.17
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: RO | 🇷🇴RO_7|1.2MB/s
+  port: 9002
+  server: 193.176.84.27
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: DE | vless-2205479664
@@ -3000,309 +3003,368 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: RO | 🇷🇴RO_9|1.5MB/s
+  port: 9002
+  server: 193.176.84.39
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: LK | vmess-2193746940
+  network: tcp
+  port: 11371
+  server: 95.134.118.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: LK | vless-2207880595
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 95.134.118.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: HK | vmess-2174593270
+  network: tcp
+  port: 1270
+  server: 87.83.171.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: LK | vless-2207670797
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 95.134.118.16
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 proxy-groups:
 - name: 1D 普通兜底
   type: select
   proxies:
-  - US | 🇺🇸 United States 002
-  - US | 🇺🇸 United States 049
-  - US | shadowsocks-2174909825
-  - US | shadowsocks-2175252784
-  - US | 🇺🇸US_634|1.3MB/s|F003-260618 [11507ec34119]
-  - US | 🇺🇸US_1558|676KB/s|A004-260618 [68eae9567d27]
-  - US | shadowsocks-2186688439
   - US | 🇺🇸 United States 008
-  - US | 🇺🇸US_1482|974KB/s|A004-260618 [aaffc562982a]
-  - US | 🇺🇸US_1503|843KB/s|A004-260618 [d386940baab4]
-  - US | shadowsocks-2200069460
-  - US | 🇺🇸US_1883|900KB/s|A004-260618 [08c7e20ec56d]
-  - US | 🇺🇸US_1289|1.3MB/s|A004-260618 [f59a227495b8]
-  - US | 🇺🇸US_1346|743KB/s|A004-260618 [1cba9b2bf004]
-  - US | 🇺🇸US_1857|1.1MB/s|M003-260806 [ff69dea109e1]
-  - US | 🇺🇸US_1529|1.1MB/s|A004-260618 [a331dc1582ca]
-  - US | 🇺🇸US_1957|1.1MB/s|S001-260618 [f8c718436913]
-  - US | 🇺🇸US_1943|693KB/s|M003-260806 [36ed6fd0ff95]
-  - US | shadowsocks-2178649205
-  - US | 🇺🇸US_1555|1022KB/s|A004-260618 [c44ee0a776a9]
-  - US | shadowsocks-2179486742
-  - US | 🇺🇸US_459|932KB/s|A004-260618 [55a69de2839e]
-  - CA | shadowsocks-2178649116
-  - US | shadowsocks-2185170230
-  - US | 🇺🇸 United States 042
-  - CA | shadowsocks-2207506550
-  - US | shadowsocks-2186688389
-  - CA | shadowsocks-2185170207
-  - US | 🇺🇸US_1844|1021KB/s|M003-260806 [24319fb7b1d5]
-  - US | 🇺🇸US_1326|1.0MB/s|A004-260618 [755f7af9f408]
-  - US | shadowsocks-2185170088
-  - CA | shadowsocks-2183395313
-  - US | shadowsocks-2174909890
-  - US | 🇺🇸 United States 035
-  - US | 🇺🇸US_1444|1.0MB/s|M003-260806 [86374909ebd1]
-  - US | shadowsocks-2172650394
-  - US | vless-2183401082
-  - US | 🇺🇸US_1696|829KB/s|A004-260618 [8ee9ff695dfe]
-  - US | shadowsocks-2174909808
-  - CA | shadowsocks-2179486667
-  - CA | vmess-2145244262
-  - CA | shadowsocks-2176857901
-  - US | shadowsocks-2174909776
-  - US | shadowsocks-2185170141
+  - US | 🇺🇸 United States 040
+  - US | shadowsocks-2203086912
+  - US | 🇺🇸US_634|1.3MB/s|F003-260618 [11507ec34119]
+  - US | shadowsocks-2179486746
+  - US | shadowsocks-2185170199
+  - US | shadowsocks-2203086915
+  - US | [601ms] 🇺🇸US_674|929KB/s|B007-260618 [f455d7b695
+  - US | 🇺🇸US_1670|753KB/s|M003-260806 [f8e7ce26edaf]
+  - US | shadowsocks-2188307196
+  - US | shadowsocks-2178648826
+  - US | 🇺🇸US_672|1.1MB/s|B007-260618 [c2c08f7fd875]
   - US | 🇺🇸US_1526|1.0MB/s|A004-260618 [f834a54a71a7]
-  - US | 🇺🇸US_1818|747KB/s|A004-260618 [2264e8f32de8]
-  - US | 🇺🇸US_1390|845KB/s|F003-260618 [24ece8e7f2cd]
-  - US | shadowsocks-2178649026
-  - US | shadowsocks-2174909743
-  - US | 🇺🇸US_1686|1.2MB/s|M003-260806 [906b38059dd5]
-  - US | shadowsocks-2179486744
-  - US | shadowsocks-2174909761
-  - US | 🇺🇸US_1292|739KB/s|A004-260618 [1905a75ce4ad]
-  - US | shadowsocks-2178648893
-  - US | shadowsocks-2178649196
-  - US | 🇺🇸US_1941|811KB/s|M003-260806 [be21b4bffd2f]
-  - US | 🇺🇸US_525|1.2MB/s|A004-260618 [1736d2ec8cda]
-  - US | vless-2182187926
-  - US | 🇺🇸US_1801|1.1MB/s|A004-260618 [63a32d328800]
-  - US | 🇺🇸US_1810|891KB/s|A004-260618 [dc448cbc12ef]
-  - US | shadowsocks-2186688425
-  - US | 🇺🇸US_438|733KB/s|A004-260618 [548b36d34fee]
-  - US | 🇺🇸US_1641|817KB/s|M003-260806 [1b9755b3a2d6]
-  - US | shadowsocks-2178649180
-  - US | shadowsocks-2179487666
+  - US | shadowsocks-2178648895
+  - US | shadowsocks-2186688362
+  - US | 🇺🇸US_1346|743KB/s|A004-260618 [1cba9b2bf004]
+  - US | 🇺🇸 United States 026
+  - US | 🇺🇸 United States 043
+  - US | vless-2188811113
+  - US | shadowsocks-2178649205
+  - US | shadowsocks-2185170283
+  - US | [122ms] 🇺🇸US_206|1.2MB/s|M003-260806 [65d7adb16d
+  - US | 🇺🇸US_1558|676KB/s|A004-260618 [68eae9567d27]
   - US | 🇺🇸US_872|1.1MB/s|A004-260618 [174b52a4c880]
-  - US | 🇺🇸US_1876|1.0MB/s|A004-260618 [6bcd9c5780cf]
-  - US | shadowsocks-2178649313
-  - US | shadowsocks-2178648820
-  - US | 🇺🇸US_1959|1.3MB/s|A004-260618 [c9bd972ea6ba]
-  - US | shadowsocks-2185170163
-  - US | shadowsocks-2186688342
-  - US | vless-2185574456
-  - US | 🇺🇸US_511|807KB/s|A004-260618 [1759c1d0f015]
-  - CA | 🇨🇦CA_162|1.1MB/s|A004-260618 [d6cd5cd10bc9]
-  - US | 🇺🇸US_1442|1.1MB/s|M003-260806 [413e6a04264f]
-  - US | shadowsocks-2179487665
-  - US | 🇺🇸US_1090|528KB/s|C001-260618 [8152263500b2]
-  - US | shadowsocks-2174909869
-  - US | 🇺🇸US_1520|828KB/s|A004-260618 [5085f4a27496]
-  - CA | 🇨🇦CA_205|1.1MB/s|M003-260806 [e076c3281cdc]
-  - US | shadowsocks-2179486806
-  - US | 🇺🇸US_926|927KB/s|A004-260618 [301adcbe79ab]
-  - CA | 🇨🇦CA_202|1.1MB/s|C001-260618 [f37bf56cd747]
-  - US | shadowsocks-2178648898
-  - US | shadowsocks-2174909778
-  - CA | 🇨🇦CA_200|1.0MB/s|A004-260618 [aa7a88836416]
-  - US | shadowsocks-2179487669
-  - US | 🇺🇸US_1508|667KB/s|M003-260806 [71cc8eb1f53a]
-  - US | shadowsocks-2175252796
-  - CA | shadowsocks-2178649225
-  - US | shadowsocks-2176858575
-  - US | 🇺🇸US_95|703KB/s|A004-260618 [e7594b307d7f]
-  - US | vless-2182420443
-  - US | shadowsocks-2178649048
-  - US | 🇺🇸US_1524|819KB/s|A004-260618 [f7624d4a18b5]
-  - US | 🇺🇸US_1894|1.0MB/s|A001-260618 [a25c206262f0]
-  - US | 🇺🇸US_1592|805KB/s|M003-260806 [0af5486abc7a]
+  - US | 🇺🇸 美国 | USA 11
+  - US | 🇺🇸US_1503|843KB/s|A004-260618 [d386940baab4]
+  - US | 🇺🇸 United States 048
+  - CA | shadowsocks-2207506550
   - US | 🇺🇸US_2006|1.1MB/s|B007-260618 [ea614aea86ba]
-  - US | shadowsocks-2178648993
-  - US | shadowsocks-2208015653
-  - US | shadowsocks-2179486820
-  - US | shadowsocks-2174909821
-  - CA | 🇨🇦CA_208|1.0MB/s|M003-260806 [110be7e69b30]
-  - US | 🇺🇸US_941|797KB/s|A004-260618 [3e9191fffe8c]
-  - US | 🇺🇸US_1197|1.3MB/s|A004-260618 [4a09481d62df]
-  - US | vless-2183556599
-  - US | shadowsocks-2174909876
-  - US | 🇺🇸US_413|626KB/s|A004-260618 [790d2980e496]
-  - US | 🇺🇸US_1900|1.3MB/s|A004-260618 [ee162256eeb8]
-  - US | shadowsocks-2174909837
-  - US | 🇺🇸US_1223|947KB/s|A004-260618 [276be16916cb]
-  - CA | 🇨🇦CA_139|1.0MB/s|A004-260618 [2140672048ec]
-  - US | vmess-2181617952
-  - US | 🇺🇸US_954|1.1MB/s|A004-260618 [dbccbc338233]
-  - US | vless-2189695750
+  - US | shadowsocks-2186688367
+  - CA | shadowsocks-2176857901
+  - US | 🇺🇸US_1894|1.0MB/s|A001-260618 [a25c206262f0]
+  - CA | shadowsocks-2185170207
+  - US | shadowsocks-2181825009
+  - US | shadowsocks-2172055623
+  - CA | vmess-2170079037
+  - US | shadowsocks-2178648823
+  - US | 🇺🇸US_511|807KB/s|A004-260618 [1759c1d0f015]
+  - US | shadowsocks-2178548166
   - US | vless-2192590970
-  - US | 🇺🇸US_587|892KB/s|A004-260618 [8cec947b30be]
-  - US | 🇺🇸US_1525|977KB/s|A004-260618 [934d99821197]
-  - US | vless-2191241761
-  - US | 🇺🇸US_941|758KB/s|B007-260618 [58e8ec0a3538]
-  - US | 🇺🇸US_1352|776KB/s|A004-260618 [1d50c323ba41]
+  - CA | shadowsocks-2175423710
+  - CA | vmess-2169877293
+  - US | 🇺🇸US_1896|710KB/s|A004-260618 [33a52178c3aa]
+  - US | shadowsocks-2174909841
+  - CA | CA 🇨🇦 | @Raydikalx | 259670
+  - US | 🇺🇸US_1292|739KB/s|A004-260618 [1905a75ce4ad]
+  - CA | shadowsocks-2178649096
+  - US | 🇺🇸US_750|1.1MB/s|F003-260618 [0ac9bb87d82f]
+  - CA | shadowsocks-2175423695
+  - US | shadowsocks-2178648820
+  - US | shadowsocks-2178648819
+  - US | 🇺🇸US_1876|1.0MB/s|A004-260618 [6bcd9c5780cf]
+  - US | [661ms] 🇺🇸US_1423|1.1MB/s|F003-260618 [bbf19d2d1
+  - US | shadowsocks-2179486781
+  - US | US 🇺🇸 | @Raydikalx | 806C8B
+  - US | vless-2176583526
+  - CA | 🇨🇦 Canada 01
+  - US | shadowsocks-2195766514
+  - US | [2706ms] 🇺🇸US_1267|1.3MB/s|A004-260618 [2a257a27
+  - US | 🇺🇸US_438|733KB/s|A004-260618 [548b36d34fee]
+  - US | 🇺🇸US_1994|1000KB/s|A001-260618 [1e60f572e00b]
+  - US | shadowsocks-2179486775
+  - US | shadowsocks-2178649026
+  - CA | shadowsocks-2198289836
+  - US | shadowsocks-2178649229
+  - US | shadowsocks-2174437919
+  - US | US 🇺🇸 | @Raydikalx | 124284
+  - US | 🇺🇸US_95|703KB/s|A004-260618 [e7594b307d7f]
+  - US | US 🇺🇸 | @Raydikalx | 7F3E87
+  - CA | 🇨🇦CA_162|1.1MB/s|A004-260618 [d6cd5cd10bc9]
+  - CA | 🇨🇦CA_202|1.1MB/s|C001-260618 [f37bf56cd747]
+  - US | shadowsocks-2178649162
+  - CA | 🇨🇦CA_205|1.1MB/s|M003-260806 [e076c3281cdc]
+  - US | 🇺🇸US_1482|974KB/s|A004-260618 [aaffc562982a]
+  - US | 🇺🇸US_1979|1.3MB/s|B007-260618 [512a0d74a630]
+  - US | US 🇺🇸 | @Raydikalx | F6405A
+  - CA | 🇨🇦 Canada 05
+  - CA | 🇨🇦CA_201|1.1MB/s|A004-260618 [e45ae0086482]
+  - US | shadowsocks-2174909808
+  - CA | 🇨🇦CA_208|1.0MB/s|M003-260806 [110be7e69b30]
+  - US | shadowsocks-2178649262
+  - US | vless-2180353794
+  - CA | vmess-2190021306
   - US | 🇺🇸US_1807|893KB/s|A004-260618 [5a469dc96947]
-  - US | 🇺🇸US_783|1.0MB/s|M003-260806 [4d1ca736bd7b]
-  - US | shadowsocks-2200069453
-  - US | 🇺🇸US_1873|897KB/s|A004-260618 [b9335716991d]
-  - US | 🇺🇸US_134|951KB/s|A004-260618 [f8226b9bf0bd]
-  - US | 🇺🇸US_2006|1.1MB/s|A004-260618 [949997a56364]
-  - US | 🇺🇸US_467|603KB/s|A004-260618 [6e4fcf461af1]
-  - US | 🇺🇸US_2033|954KB/s|M003-260806 [31db5accf943]
-  - US | 🇺🇸US_1385|724KB/s|M003-260806 [70ec7f8be76b]
-  - US | 🇺🇸US_1718|983KB/s|A004-260618 [572c4734ddcc]
-  - US | 🇺🇸US_1373|932KB/s|F003-260618 [6636f9d07496]
-  - CA | shadowsocks-2208013758
+  - CA | 🇨🇦CA_186|1.0MB/s|M003-260806 [148f60de78d1]
+  - US | US 🇺🇸 | @Raydikalx | FE3946
+  - US | 🇺🇸US_1957|1.1MB/s|S001-260618 [f8c718436913]
+  - US | shadowsocks-2185170088
+  - US | US 🇺🇸 | @Raydikalx | EE1916
+  - US | shadowsocks-2179486738
+  - US | vless-2180458805
+  - US | 🇺🇸US_160|1.1MB/s|M003-260806 [b4d09e7b2cc7]
+  - US | US 🇺🇸 | @Raydikalx | 09E5A3
+  - US | shadowsocks-2174909823
+  - US | shadowsocks-2178649202
+  - US | [114ms] 🇺🇸US_1334|875KB/s|A004-260618 [339122b83
+  - US | 🇺🇸US_587|892KB/s|A004-260618 [8cec947b30be]
+  - US | US 🇺🇸 | @Raydikalx | 96F8AC
+  - US | vless-2192825814
+  - US | US 🇺🇸 | @Raydikalx | 892DAD
+  - US | US 🇺🇸 | @Raydikalx | 78BD53
+  - US | US 🇺🇸 | @Raydikalx | 66919B
+  - US | shadowsocks-2178649048
+  - US | vmess-2195657081
+  - US | shadowsocks-2181825001
+  - US | vless-2178548759
+  - US | 🇺🇸US_1017|1.2MB/s|A004-260618 [348dded8dcce]
+  - US | shadowsocks-2174909837
+  - US | vless-2189695750
   - US | 🇺🇸US_1850|1022KB/s|M003-260806 [e51a004705f6]
-  - CA | 🇨🇦CA_145|1.0MB/s|F003-260618 [9fd3369590a7]
-  - CA | 🇨🇦CA_187|814KB/s|A001-260618 [c4fae0dd13a3]
-  - US | 🇺🇸US_1840|947KB/s|M003-260806 [348f84c3c57b]
-  - US | shadowsocks-2182187921
-  - US | 🇺🇸US_1988|951KB/s|M003-260806 [fc04d735bdc0]
-  - US | 🇺🇸 美国 | USA
-  - US | vmess-2200903971
+  - US | vless-2179881500
+  - US | US 🇺🇸 | @Raydikalx | 1CCB4D
+  - US | 🇺🇸US_467|603KB/s|A004-260618 [6e4fcf461af1]
+  - US | 🇺🇸US_50|800KB/s|A004-260618 [04b4f758e5a8]
+  - US | vless-2181972865
+  - US | 🇺🇸US_1581|1006KB/s|A001-260618 [31172cdab2db]
+  - US | 🇺🇸US_1552|932KB/s|A004-260618 [1e6c548e6f66]
+  - US | 🇺🇸US_1373|932KB/s|F003-260618 [6636f9d07496]
   - US | 🇺🇸US_1738|969KB/s|M003-260806 [b281d18eefec]
-  - US | US 🇺🇸 | @Raydikalx | 638286
-  - US | 🇺🇸US_1944|593KB/s|M003-260806 [ecfba627725c]
-  - US | vmess-2193746979
-  - US | US 🇺🇸 | @Raydikalx | BA922B
-  - US | US 🇺🇸 | @Raydikalx | 0B75DB
-  - US | US 🇺🇸 | @Raydikalx | 0DB42E
-  - US | US 🇺🇸 | @Raydikalx | AEB6FE
-  - US | 🇺🇸US_1937|791KB/s|M003-260806 [2c011b273908]
-  - US | 🇺🇸US_1100|923KB/s|F003-260618 [71dea51a40ea]
-  - US | US 🇺🇸 | @Raydikalx | FE4EC3
-  - US | US 🇺🇸 | @Raydikalx | 290106
-  - US | shadowsocks-2178648913
-  - US | US 🇺🇸 | @Raydikalx | 846432
-  - US | 🇺🇸US_1396|919KB/s|F003-260618 [b7f570972911]
-  - US | vmess-2200698734
-  - US | US 🇺🇸 | @Raydikalx | 27386D
-  - US | US 🇺🇸 | @Raydikalx | AC3669
-  - US | US 🇺🇸 | @Raydikalx | 701EA8
-  - US | US 🇺🇸 | @Raydikalx | 9066F5
+  - US | vless-2181972897
+  - US | 🇺🇸US_1817|1.0MB/s|A004-260618 [2c716813873b]
+  - US | 🇺🇸US_954|1.1MB/s|A004-260618 [dbccbc338233]
+  - US | 🇺🇸US_1840|947KB/s|M003-260806 [348f84c3c57b]
   - US | 🇺🇸US_1755|813KB/s|A004-260618 [6bb4abd9dad2]
-  - US | shadowsocks-2178649136
-  - US | US 🇺🇸 | @Raydikalx | 8A5B7F
-  - US | US 🇺🇸 | @Raydikalx | B3B9DA
-  - US | 🇺🇸US_1804|867KB/s|A004-260618 [cfdc1da9afbf]
-  - US | US 🇺🇸 | @Raydikalx | 518C7A
-  - US | US 🇺🇸 | @Raydikalx | E59A6E
-  - US | US 🇺🇸 | @Raydikalx | CEB60E
-  - US | shadowsocks-2174909870
-  - US | US 🇺🇸 | @Raydikalx | 62CA60
+  - US | US 🇺🇸 | @Raydikalx | 8F4457
+  - US | shadowsocks-2178648882
+  - US | 🇺🇸US_1570|910KB/s|A004-260618 [17fad1eda415]
+  - US | US 🇺🇸 | @Raydikalx | D5C829
+  - US | 🇺🇸US_941|758KB/s|B007-260618 [58e8ec0a3538]
+  - US | 🇺🇸US_1808|1.0MB/s|A004-260618 [4936a767aa40]
+  - US | US 🇺🇸 | @Raydikalx | 3A5833
+  - US | US 🇺🇸 | @Raydikalx | C9207D
+  - US | 🇺🇸US_1396|919KB/s|F003-260618 [b7f570972911]
+  - US | 🇺🇸US_1847|768KB/s|M003-260806 [7ad1d5394979]
+  - US | 🇺🇸US_1352|776KB/s|A004-260618 [1d50c323ba41]
+  - US | 🇺🇸US_2006|1.1MB/s|A004-260618 [949997a56364]
+  - US | 🇺🇸US_7|872KB/s|A004-260618 [9902fbc3a321]
+  - US | shadowsocks-2179486696
+  - US | 🇺🇸US_1988|951KB/s|M003-260806 [fc04d735bdc0]
+  - US | US 🇺🇸 | @Raydikalx | 8D218B
+  - US | 🇺🇸US_2032|879KB/s|M003-260806 [1ace5d967aa8]
+  - US | 🇺🇸US_1944|593KB/s|M003-260806 [ecfba627725c]
+  - US | US 🇺🇸 | @Raydikalx | FE4EC3
+  - US | 🇺🇸US_1816|1.1MB/s|A004-260618 [abdaf5c1a536]
+  - US | 🇺🇸US_979|847KB/s|A004-260618 [e6898c2a3ed4]
+  - US | US 🇺🇸 | @Raydikalx | AEB6FE
+  - US | US 🇺🇸 | @Raydikalx | 930A88
+  - US | 🇺🇸US_2033|954KB/s|M003-260806 [31db5accf943]
   - US | 🇺🇸US_1978|1.3MB/s|B007-260618 [6c9b0b5e53cf]
-  - US | US 🇺🇸 | @Raydikalx | 7D432A
-  - US | US 🇺🇸 | @Raydikalx | 74EF54
-  - US | US 🇺🇸 | @Raydikalx | CEBAF1
-  - GB | GB 🇬🇧 | @Raydikalx | A2A9ED
-  - US | 🇺🇸US_1834|1.1MB/s|C001-260618 [7811eab71bf5]
-  - US | US 🇺🇸 | @Raydikalx | 4ACF26
-  - US | vless-2182420433
-  - US | US 🇺🇸 | @Raydikalx | 3C42DD
-  - GB | GB 🇬🇧 | @Raydikalx | F5B325
-  - US | US 🇺🇸 | @Raydikalx | C5A5C0
-  - US | US 🇺🇸 | @Raydikalx | 84746D
-  - US | US 🇺🇸 | @Raydikalx | ACA24A
-  - US | US 🇺🇸 | @Raydikalx | EF6ABD
-  - US | US 🇺🇸 | @Raydikalx | FF9A54
-  - US | US 🇺🇸 | @Raydikalx | E3E00E
-  - US | US 🇺🇸 | @Raydikalx | DC0D87
-  - RS | shadowsocks-2205942968
+  - US | 🇺🇸US_1500|730KB/s|A004-260618 [2768e5c3627b]
+  - US | 🇺🇸US_941|797KB/s|A004-260618 [3e9191fffe8c]
+  - US | 🇺🇸US_1937|791KB/s|M003-260806 [2c011b273908]
+  - US | shadowsocks-2178649136
+  - US | 🇺🇸US_943|818KB/s|B007-260618 [ebb459ce6e6e]
+  - US | 🇺🇸US_1981|918KB/s|B007-260618 [2b1c794449c1]
+  - US | 🇺🇸US_1718|983KB/s|A004-260618 [572c4734ddcc]
+  - US | 🇺🇸US_1618|1.0MB/s|A004-260618 [f0a5fb99e2ae]
+  - US | 🇺🇸US_1397|891KB/s|F003-260618 [496755a6d288]
   - LT | shadowsocks-2186688353
-  - US | US 🇺🇸 | @Raydikalx | 96E6D4
-  - US | US 🇺🇸 | @Raydikalx | 4D2A59
-  - US | US 🇺🇸 | @Raydikalx | 928E30
+  - LV | shadowsocks-2189582247
+  - LT | shadowsocks-2189697496
+  - RS | shadowsocks-2205942968
   - EG | shadowsocks-2169828292
-  - US | US 🇺🇸 | @Raydikalx | D03085
-  - US | US 🇺🇸 | @Raydikalx | 43BD68
-  - DE | shadowsocks-2206727268
-  - US | US 🇺🇸 | @Raydikalx | 94351B
-  - US | US 🇺🇸 | @Raydikalx | 95FE6F
-  - DE | shadowsocks-2171699233
-  - DE | shadowsocks-2176747102
-  - DE | shadowsocks-2190925628
   - DE | shadowsocks-2195380859
   - DE | shadowsocks-2206892165
-  - US | US 🇺🇸 | @Raydikalx | 685EC0
-  - DE | shadowsocks-2199003694
-  - US | US 🇺🇸 | @Raydikalx | 5799FF
-  - LV | shadowsocks-2189582247
-  - DE | shadowsocks-2203622463
-  - DE | shadowsocks-2200069390
-  - DE | shadowsocks-2207506577
-  - US | US 🇺🇸 | @Raydikalx | 511A77
-  - DE | shadowsocks-2174437880
-  - DE | shadowsocks-2187133952
-  - LT | shadowsocks-2189697496
-  - DE | shadowsocks-2199003692
-  - DE | shadowsocks-2209579102
-  - US | US 🇺🇸 | @Raydikalx | 3EBA16
-  - DE | shadowsocks-2183395311
+  - DE | shadowsocks-2171699233
+  - DE | shadowsocks-2176747102
   - DE | shadowsocks-2187435785
-  - US | US 🇺🇸 | @Raydikalx | C887C1
-  - DE | shadowsocks-2184104655
-  - US | US 🇺🇸 | @Raydikalx | 1060AD
-  - DE | shadowsocks-2203622470
-  - US | vmess-2172650384
-  - US | US 🇺🇸 | @Raydikalx | 358271
-  - DE | shadowsocks-2192394692
-  - US | US 🇺🇸 | @Raydikalx | CC8AE9
-  - US | US 🇺🇸 | @Raydikalx | 66830B
-  - US | US 🇺🇸 | @Raydikalx | 0FF398
+  - DE | shadowsocks-2199003694
+  - DE | shadowsocks-2183395311
   - GB | shadowsocks-2205256189
-  - US | US 🇺🇸 | @Raydikalx | 1AC7A9
-  - US | 🇺🇸US_1847|768KB/s|M003-260806 [7ad1d5394979]
+  - DE | shadowsocks-2209579102
+  - DE | shadowsocks-2190925628
+  - DE | shadowsocks-2206727268
+  - DE | shadowsocks-2207506577
+  - DE | shadowsocks-2211064499
+  - DE | shadowsocks-2200069390
+  - DE | shadowsocks-2203622463
+  - DE | shadowsocks-2203622470
+  - DE | shadowsocks-2174437880
+  - DE | shadowsocks-2199003692
+  - DE | shadowsocks-2184104655
+  - DE | shadowsocks-2187133952
+  - DE | shadowsocks-2192394692
+  - US | 🇺🇸US_972|901KB/s|B004-260618 [cb5e1a6b2455]
+  - US | 🇺🇸US_1520|828KB/s|A004-260618 [5085f4a27496]
+  - US | 🇺🇸US_1524|819KB/s|A004-260618 [f7624d4a18b5]
+  - US | shadowsocks-2186688395
   - US | vmess-2178649134
   - FR | vmess-2191158521
-  - GB | vmess-2196883738
-  - EG | vmess-2183620502
   - FR | vmess-2184714889
+  - GB | vmess-2181958730
+  - US | 🇺🇸US_1844|1021KB/s|M003-260806 [24319fb7b1d5]
   - LV | vmess-2169787312
-  - LV | vless-2169848526
-  - GB | vmess-2185170101
   - RS | vmess-2207069612
+  - RS | vless-2180000256
+  - EG | vless-2180000261
   - GB | vmess-2181958728
-  - RS | vless-2191116090
-  - GB | vless-2206797084
+  - GB | vmess-2192160172
   - LV | vmess-2169787319
   - RS | vmess-2176435342
-  - RS | vless-2180000256
+  - LT | vless-2181958710
+  - EG | vmess-2183620502
   - EG | vless-2198998190
-  - EG | vless-2180000261
+  - EG | vmess-2210453984
+  - GB | vless-2189333886
+  - GB | vless-2072377524
   - RS | vmess-2183268819
-  - GB | vmess-2206892222
   - LV | vless-2178649311
   - LV | vmess-2186688442
-  - GB | vmess-2181958730
-  - GB | vmess-2192160172
-  - LT | vmess-2176634247
-  - DE | vless-2176678190
-  - DE | vmess-2195657071
-  - DE | vless-2199092791
-  - GB | vmess-2200069401
-  - LV | vmess-2190002474
-  - DE | vmess-2197143587
-  - DE | vmess-2205459714
-  - DE | vless-2177797457
-  - GB | vless-2189333886
-  - DE | vmess-2192394706
-  - DE | vmess-2195657078
-  - DE | vmess-2207506552
-  - DE | vless-2181579257
-  - LT | vless-2181958710
-  - DE | vless-2191158537
-  - DE | vmess-2199360280
-  - DE | vmess-2200069399
-  - GB | vmess-2177314643
-  - DE | vmess-2185579800
-  - DE | vmess-2197143596
-  - DE | vmess-2203622471
-  - DE | vmess-2205541185
-  - LT | vmess-2171046757
-  - DE | vless-2183562474
-  - GB | vless-2193746953
-  - DE | vless-2197034548
-  - DE | vmess-2199360259
-  - DE | vmess-2176278120
-  - DE | vless-2189474234
   - EG | vmess-2171046771
-  - DE | vmess-2176747092
-  - DE | vmess-2207506600
+  - RS | vless-2191116090
   - EG | vmess-2170934348
-  - DE | vless-2175294653
-  - DE | vless-2184104639
-  - DE | vmess-2189788039
-  - DE | vmess-2207506603
-  - DE | vmess-2179945421
+  - GB | vmess-2185170101
+  - FR | vless-2181958715
+  - LV | vless-2169848526
+  - DE | vless-2176678190
+  - LV | vmess-2190002474
+  - LT | vmess-2171046757
+  - GB | vmess-2206892222
   - DE | vless-2181578555
-  - DE | vmess-2205459710
+  - DE | vless-2183562474
+  - GB | vless-2186688393
+  - LT | vless-2170750373
   - DE | vless-2182075503
+  - DE | vmess-2197143596
+  - GB | vmess-2200069401
+  - DE | vless-2211064477
+  - DE | vless-2180000244
+  - GB | vless-2193746953
+  - DE | vless-2199092791
+  - DE | vmess-2205459714
+  - GB | vless-2206797084
+  - LT | vmess-2176634247
+  - DE | vless-2177797457
+  - DE | vmess-2185579800
+  - DE | vless-2181579257
+  - DE | vmess-2200069399
+  - DE | vless-2175294653
+  - DE | vmess-2197143587
+  - DE | vmess-2203622471
+  - DE | vmess-2205459710
+  - DE | vless-2207631680
+  - DE | vmess-2195657071
+  - DE | vmess-2199360280
+  - DE | vmess-2176278120
+  - GB | vmess-2181958717
+  - DE | vmess-2187746256
+  - DE | vmess-2206892170
+  - DE | vless-2211064480
+  - DE | vless-2184104639
+  - DE | vless-2189474234
+  - DE | vless-2176030747
+  - DE | vmess-2207506567
+  - DE | vmess-2207506600
+  - US | 🇺🇸US_1090|528KB/s|C001-260618 [8152263500b2]
+  - DE | vmess-2207506552
+  - DE | vmess-2207880713
+  - DE | vmess-2195657078
+  - DE | vmess-2176747092
+  - DE | vmess-2207506603
+  - DE | vmess-2199360259
+  - DE | vmess-2184104645
+  - DE | vmess-2210456633
+  - DE | vmess-2205541185
+  - DE | vmess-2179945421
+  - GB | vmess-2196883738
+  - DE | vmess-2207506612
+  - DE | vmess-2189788039
+  - GB | vless-2181958711
+  - DE | vmess-2192394706
+  - DE | vmess-2187746260
+  - DE | vless-2191158537
+  - GB | vmess-2178649178
+  - US | 🇺🇸US_1|2.1MB/s
+  - GB | vmess-2177314643
+  - NL | 🇳🇱NL_2|1.3MB/s
+  - NL | 🇳🇱NL_1|1.1MB/s
+  - NL | 🇳🇱NL_5|1.1MB/s
+  - NL | 🇳🇱NL_4|1.7MB/s
+  - NL | 🇳🇱NL_6|1.2MB/s
+  - LK | shadowsocks-2206938448
+  - NL | 🇳🇱NL_7|860KB/s
+  - NL | 🇳🇱NL_3|748KB/s
+  - PT | 🇵🇹PT_1|2.2MB/s
+  - US | 🇺🇸US_1917|899KB/s|A004-260618 [46bb4624247e]
+  - RO | 🇷🇴RO_8|556KB/s
+  - RO | 🇷🇴RO_1|687KB/s
+  - RO | 🇷🇴RO_4|1.4MB/s
+  - RO | 🇷🇴RO_5|733KB/s
+  - US | 🇺🇸US_1641|817KB/s|M003-260806 [1b9755b3a2d6]
+  - RO | 🇷🇴RO_3|2.0MB/s
+  - RO | 🇷🇴RO_2|661KB/s
+  - RO | 🇷🇴RO_7|1.2MB/s
   - DE | vless-2205479664
+  - RO | 🇷🇴RO_9|1.5MB/s
+  - LK | vmess-2193746940
+  - LK | vless-2207880595
+  - HK | vmess-2174593270
+  - LK | vless-2207670797
 rules:
 - MATCH,1D 普通兜底
