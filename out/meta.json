@@ -1,31 +1,31 @@
 {
- "updated_utc": "2026-12-21T18:26:38Z",
- "updated_cst": "2026-12-22 02:26 CST",
+ "updated_utc": "2026-12-22T00:26:32Z",
+ "updated_cst": "2026-12-22 08:26 CST",
  "mode": "verify",
  "chain_enabled": true,
  "verify_ran": true,
  "funnel": {
-  "raw": 25352,
+  "raw": 25380,
   "deduped": 4000,
-  "tcp_alive": 3830,
-  "verified_alive": 618,
-  "published_total": 768
+  "tcp_alive": 3838,
+  "verified_alive": 934,
+  "published_total": 880
  },
  "counts": {
   "1a-us-home": 14,
-  "1b-other-home": 49,
-  "1c-dc": 192,
+  "1b-other-home": 51,
+  "1c-dc": 300,
   "1d-general": 300,
   "2-fast": 150,
   "3a-us-home-chain": 14,
-  "3b-other-home-chain": 49
+  "3b-other-home-chain": 51
  },
  "txt_skipped_no_uri": 0,
  "sources": [
   {
    "name": "Au1rxx-isp",
    "ok": true,
-   "parsed": 1175
+   "parsed": 1203
   },
   {
    "name": "OgdenThomas-us-resi",
@@ -93,7 +93,7 @@
    "parsed": 640
   }
  ],
- "runtime_sec": 211,
+ "runtime_sec": 205,
  "notes": [
   "流水线运行在海外主机（Enzonic 免费服务器，美国节点）上：存活与延迟均为海外视角实测。",
   "国内直连可达性无法从海外实测，未做验证，请勿把本订阅当作已验证国内直连。",

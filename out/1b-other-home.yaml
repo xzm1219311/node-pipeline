@@ -1,17 +1,4 @@
 proxies:
-- client-fingerprint: firefox
-  name: HK | vless-2167232309
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
-    short-id: ca82ffe0b09674f2
-  server: 210.0.244.253
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
 - cipher: aes-256-gcm
   name: VN | shadowsocks-2169848529
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -386,6 +373,20 @@ proxies:
   type: vless
   udp: true
   uuid: 45e66283-51ea-4184-8104-bef27b73b989
+- client-fingerprint: qq
+  flow: xtls-rprx-vision
+  name: RU | vless-2201767724
+  network: tcp
+  port: 2096
+  reality-opts:
+    public-key: 5RwC7HbgNOHdpe3n8T817LvEBKVfe0uOJ9xRkZBG9Gw
+    short-id: 4565f20886bc1c73
+  server: 83.141.95.186
+  servername: www.tretyakovgallery.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
 - name: DE | vless-2206267253
   network: tcp
   port: 443
@@ -553,11 +554,24 @@ proxies:
   server: 87.82.61.117
   type: ss
   udp: true
+- cipher: aes-256-gcm
+  name: GB | shadowsocks-2208264286
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.82.61.108
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: GB | shadowsocks-2208264287
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.82.61.81
+  type: ss
+  udp: true
 proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
   proxies:
-  - HK | vless-2167232309
   - VN | shadowsocks-2169848529
   - TR | vless-2169903545
   - GB | vless-2172650360
@@ -589,6 +603,7 @@ proxy-groups:
   - GB | vless-2193746942
   - GB | vless-2195380852
   - TR | vless-2201142306
+  - RU | vless-2201767724
   - DE | vless-2206267253
   - GB | vmess-2207506565
   - GB | vmess-2207506573
@@ -606,5 +621,7 @@ proxy-groups:
   - GB | shadowsocks-2208014750
   - GB | shadowsocks-2208014751
   - GB | shadowsocks-2208015667
+  - GB | shadowsocks-2208264286
+  - GB | shadowsocks-2208264287
 rules:
 - MATCH,1B 其他国家家宽+原生
