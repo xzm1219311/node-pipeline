@@ -6,20 +6,6 @@ proxies:
   server: 123.31.38.177
   type: ss
   udp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: TR | vless-2169903545
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
-  server: 38.17.64.196
-  servername: 6eceedt.tr2.safetunn.shop
-  tls: true
-  type: vless
-  udp: true
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: GB | vless-2172650360
@@ -560,24 +546,7 @@ proxies:
   - http/1.1
   client-fingerprint: chrome
   flow: ''
-  name: RU | [4397ms] U⚪🏳️ukn[🎮🔍]_dokng.com_ae57fbdd
-  network: ws
-  port: 443
-  server: cdn.playremote.stream
-  servername: cdn.playremote.stream
-  tls: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  ws-opts:
-    headers:
-      Host: cdn.playremote.stream
-    path: /session-ws
-  x-toolall-mihomo: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  flow: ''
-  name: RU | [4406ms] U⚪🏳️ukn[🎮🔍]_dokng.com_99f80890
+  name: RU | [1077ms] U⚪🏳️ukn[🎮🔍]_dokng.com_99f80890
   network: ws
   port: 443
   server: cdn.dobrotogether.fun
@@ -590,32 +559,28 @@ proxies:
       Host: cdn.dobrotogether.fun
     path: /session-ws
   x-toolall-mihomo: true
-- name: MX | 🇲🇽MX_12|980KB/s|P002-260618 [e51cb2321d7e]
-  type: vmess
-  server: 151.242.20.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  flow: ''
+  name: RU | [3285ms] U⚪🏳️ukn[🎮🔍]_dokng.com_ae57fbdd
+  network: ws
+  port: 443
+  server: cdn.playremote.stream
+  servername: cdn.playremote.stream
   tls: true
-  servername: xmfhlpy.com
-- name: MX | 🇲🇽MX_11|958KB/s|M003-260806 [f39927af82e2]
-  type: vmess
-  server: 151.242.20.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  ws-opts:
+    headers:
+      Host: cdn.playremote.stream
+    path: /session-ws
+  x-toolall-mihomo: true
 proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
   proxies:
   - VN | shadowsocks-2169848529
-  - TR | vless-2169903545
   - GB | vless-2172650360
   - GB | vless-2174437922
   - GB | vmess-2174518156
@@ -664,9 +629,7 @@ proxy-groups:
   - GB | shadowsocks-2208264286
   - GB | shadowsocks-2208264287
   - GB | vmess-2210616726
-  - RU | [4397ms] U⚪🏳️ukn[🎮🔍]_dokng.com_ae57fbdd
-  - RU | [4406ms] U⚪🏳️ukn[🎮🔍]_dokng.com_99f80890
-  - MX | 🇲🇽MX_12|980KB/s|P002-260618 [e51cb2321d7e]
-  - MX | 🇲🇽MX_11|958KB/s|M003-260806 [f39927af82e2]
+  - RU | [1077ms] U⚪🏳️ukn[🎮🔍]_dokng.com_99f80890
+  - RU | [3285ms] U⚪🏳️ukn[🎮🔍]_dokng.com_ae57fbdd
 rules:
 - MATCH,1B 其他国家家宽+原生
