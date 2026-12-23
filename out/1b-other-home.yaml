@@ -6,6 +6,20 @@ proxies:
   server: 123.31.38.177
   type: ss
   udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: TR | vless-2169903545
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+  server: 38.17.64.196
+  servername: 6eceedt.tr2.safetunn.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: GB | vless-2172650360
@@ -542,45 +556,12 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  flow: ''
-  name: RU | [1077ms] U⚪🏳️ukn[🎮🔍]_dokng.com_99f80890
-  network: ws
-  port: 443
-  server: cdn.dobrotogether.fun
-  servername: cdn.dobrotogether.fun
-  tls: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  ws-opts:
-    headers:
-      Host: cdn.dobrotogether.fun
-    path: /session-ws
-  x-toolall-mihomo: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  flow: ''
-  name: RU | [3285ms] U⚪🏳️ukn[🎮🔍]_dokng.com_ae57fbdd
-  network: ws
-  port: 443
-  server: cdn.playremote.stream
-  servername: cdn.playremote.stream
-  tls: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  ws-opts:
-    headers:
-      Host: cdn.playremote.stream
-    path: /session-ws
-  x-toolall-mihomo: true
 proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
   proxies:
   - VN | shadowsocks-2169848529
+  - TR | vless-2169903545
   - GB | vless-2172650360
   - GB | vless-2174437922
   - GB | vmess-2174518156
@@ -629,7 +610,5 @@ proxy-groups:
   - GB | shadowsocks-2208264286
   - GB | shadowsocks-2208264287
   - GB | vmess-2210616726
-  - RU | [1077ms] U⚪🏳️ukn[🎮🔍]_dokng.com_99f80890
-  - RU | [3285ms] U⚪🏳️ukn[🎮🔍]_dokng.com_ae57fbdd
 rules:
 - MATCH,1B 其他国家家宽+原生
