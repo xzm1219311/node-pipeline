@@ -1,17 +1,23 @@
 proxies:
+- name: SG | SG新加坡(mibei77.com 米贝节点分享)
+  type: vless
+  server: 43.174.195.1
+  port: 443
+  uuid: 24916ad0-847d-4522-9e17-f4347dee57fd
+  network: ws
+  tls: true
+  servername: kv.074167.xyz
+  ws-opts:
+    path: /
+    headers:
+      Host: kv.074167.xyz
 - cipher: aes-256-gcm
-  name: US | shadowsocks-2174437906
+  name: US | shadowsocks-2178649217
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 172.111.38.69
+  server: 216.106.176.239
   type: ss
   udp: true
-- name: US | 🇺🇸US_1620|886KB/s|A004-260618 [c946f23c6521]
-  type: ss
-  server: 172.111.38.157
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - cipher: aes-256-gcm
   name: US | shadowsocks-2205942977
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -19,28 +25,15 @@ proxies:
   server: 67.220.95.197
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2174909889
+- name: US | [1651ms] 🇺🇸US_1004|1.1MB/s|A004-260618 [37381b0e
+  cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 216.106.176.109
+  server: 142.202.49.109
+  sub_tag: A004-260618
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2179486721
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.154.136.22
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2181825016
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.38.206
-  type: ss
-  udp: true
-- name: US | 🇺🇸US_770|1.0MB/s|F003-260618 [93a56161d38c]
+- name: US | [1510ms] 🇺🇸US_770|1.0MB/s|F003-260618 [93a56161d
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -48,9 +41,24 @@ proxies:
   sub_tag: F003-260618
   type: ss
   udp: true
-- name: US | 🇺🇸US_1940|1.2MB/s|M003-260806 [a333adc77538]
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2185170234
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.111.38.157
   type: ss
-  server: 172.111.38.133
+  udp: true
+- name: US | [1671ms] 🇺🇸US_1735|1.3MB/s|M003-260806 [b68d4fff
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 67.220.95.127
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: US | 🇺🇸US_1655|1.2MB/s|A004-260618 [6b2b11f9eb96]
+  type: ss
+  server: 172.111.38.55
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -661,20 +669,78 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   dialer-proxy: FRONT
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  flow: ''
+  name: RU | [4397ms] U⚪🏳️ukn[🎮🔍]_dokng.com_ae57fbdd
+  network: ws
+  port: 443
+  server: cdn.playremote.stream
+  servername: cdn.playremote.stream
+  tls: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  ws-opts:
+    headers:
+      Host: cdn.playremote.stream
+    path: /session-ws
+  x-toolall-mihomo: true
+  dialer-proxy: FRONT
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  flow: ''
+  name: RU | [4406ms] U⚪🏳️ukn[🎮🔍]_dokng.com_99f80890
+  network: ws
+  port: 443
+  server: cdn.dobrotogether.fun
+  servername: cdn.dobrotogether.fun
+  tls: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  ws-opts:
+    headers:
+      Host: cdn.dobrotogether.fun
+    path: /session-ws
+  x-toolall-mihomo: true
+  dialer-proxy: FRONT
+- name: MX | 🇲🇽MX_12|980KB/s|P002-260618 [e51cb2321d7e]
+  type: vmess
+  server: 151.242.20.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+  dialer-proxy: FRONT
+- name: MX | 🇲🇽MX_11|958KB/s|M003-260806 [f39927af82e2]
+  type: vmess
+  server: 151.242.20.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+  dialer-proxy: FRONT
 proxy-groups:
 - name: FRONT
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - US | shadowsocks-2174437906
-  - US | 🇺🇸US_1620|886KB/s|A004-260618 [c946f23c6521]
+  - SG | SG新加坡(mibei77.com 米贝节点分享)
+  - US | shadowsocks-2178649217
   - US | shadowsocks-2205942977
-  - US | shadowsocks-2174909889
-  - US | shadowsocks-2179486721
-  - US | shadowsocks-2181825016
-  - US | 🇺🇸US_770|1.0MB/s|F003-260618 [93a56161d38c]
-  - US | 🇺🇸US_1940|1.2MB/s|M003-260806 [a333adc77538]
+  - US | [1651ms] 🇺🇸US_1004|1.1MB/s|A004-260618 [37381b0e
+  - US | [1510ms] 🇺🇸US_770|1.0MB/s|F003-260618 [93a56161d
+  - US | shadowsocks-2185170234
+  - US | [1671ms] 🇺🇸US_1735|1.3MB/s|M003-260806 [b68d4fff
+  - US | 🇺🇸US_1655|1.2MB/s|A004-260618 [6b2b11f9eb96]
 - name: 3B 其他家宽硬骨头(链式)
   type: select
   proxies:
@@ -728,5 +794,9 @@ proxy-groups:
   - GB | shadowsocks-2208264286
   - GB | shadowsocks-2208264287
   - GB | vmess-2210616726
+  - RU | [4397ms] U⚪🏳️ukn[🎮🔍]_dokng.com_ae57fbdd
+  - RU | [4406ms] U⚪🏳️ukn[🎮🔍]_dokng.com_99f80890
+  - MX | 🇲🇽MX_12|980KB/s|P002-260618 [e51cb2321d7e]
+  - MX | 🇲🇽MX_11|958KB/s|M003-260806 [f39927af82e2]
 rules:
 - MATCH,3B 其他家宽硬骨头(链式)

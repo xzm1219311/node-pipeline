@@ -556,6 +556,60 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  flow: ''
+  name: RU | [4397ms] U⚪🏳️ukn[🎮🔍]_dokng.com_ae57fbdd
+  network: ws
+  port: 443
+  server: cdn.playremote.stream
+  servername: cdn.playremote.stream
+  tls: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  ws-opts:
+    headers:
+      Host: cdn.playremote.stream
+    path: /session-ws
+  x-toolall-mihomo: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  flow: ''
+  name: RU | [4406ms] U⚪🏳️ukn[🎮🔍]_dokng.com_99f80890
+  network: ws
+  port: 443
+  server: cdn.dobrotogether.fun
+  servername: cdn.dobrotogether.fun
+  tls: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  ws-opts:
+    headers:
+      Host: cdn.dobrotogether.fun
+    path: /session-ws
+  x-toolall-mihomo: true
+- name: MX | 🇲🇽MX_12|980KB/s|P002-260618 [e51cb2321d7e]
+  type: vmess
+  server: 151.242.20.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: MX | 🇲🇽MX_11|958KB/s|M003-260806 [f39927af82e2]
+  type: vmess
+  server: 151.242.20.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
@@ -610,5 +664,9 @@ proxy-groups:
   - GB | shadowsocks-2208264286
   - GB | shadowsocks-2208264287
   - GB | vmess-2210616726
+  - RU | [4397ms] U⚪🏳️ukn[🎮🔍]_dokng.com_ae57fbdd
+  - RU | [4406ms] U⚪🏳️ukn[🎮🔍]_dokng.com_99f80890
+  - MX | 🇲🇽MX_12|980KB/s|P002-260618 [e51cb2321d7e]
+  - MX | 🇲🇽MX_11|958KB/s|M003-260806 [f39927af82e2]
 rules:
 - MATCH,1B 其他国家家宽+原生
