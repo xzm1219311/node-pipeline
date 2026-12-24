@@ -128,23 +128,43 @@ proxies:
   type: vmess
   udp: true
   uuid: fdb9b176-6c0b-4a30-8302-f8960ae508a7
-- client-fingerprint: chrome
+- name: US | 🇺🇸US_763|1.1MB/s|F003-260618 [e595831314a3]
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.175.145.150
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- name: US | 🇺🇸US_924|1.0MB/s|A004-260618 [082c9276368e]
+  type: vless
+  server: 82.148.230.249
+  port: 443
+  uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
+  network: raw
+  tls: true
+  servername: www.apple.com
   flow: xtls-rprx-vision
-  name: US | vless-2171900581
+  client-fingerprint: random
+  reality-opts:
+    public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
+    short-id: ae003b493b7cb759
+- name: US | 🇺🇸US_861|592KB/s|M003-260806 [f8197646da6e]
+  type: vless
+  server: 142.214.215.218
+  port: 8443
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
-  port: 52014
+  tls: true
+  servername: adfstat.yandex.ru
+  flow: xtls-rprx-vision
+  client-fingerprint: random
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 142.214.215.218
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: US | 🇺🇸US_2025|1.3MB/s|A004-260618 [534faaa6ff48]
+- name: US | 🇺🇸US_2241|1.3MB/s|A004-260618 [4e16f73f706c]
   type: ss
-  server: 140.150.199.26
+  server: 109.104.152.52
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -163,7 +183,9 @@ proxy-groups:
   - US | vmess-2210456526
   - US | vmess-2210456539
   - US | vmess-2210456540
-  - US | vless-2171900581
-  - US | 🇺🇸US_2025|1.3MB/s|A004-260618 [534faaa6ff48]
+  - US | 🇺🇸US_763|1.1MB/s|F003-260618 [e595831314a3]
+  - US | 🇺🇸US_924|1.0MB/s|A004-260618 [082c9276368e]
+  - US | 🇺🇸US_861|592KB/s|M003-260806 [f8197646da6e]
+  - US | 🇺🇸US_2241|1.3MB/s|A004-260618 [4e16f73f706c]
 rules:
 - MATCH,1A 美国家宽+原生

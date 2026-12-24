@@ -361,20 +361,6 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: RU | vless-2200523049
-  network: tcp
-  port: 2053
-  reality-opts:
-    public-key: -ltOozMhPSDXt7fcQXzDmp_2BgbJRxpHVFa5UWOSww4
-    short-id: 1500918ca9948d24
-  server: 83.141.95.186
-  servername: www.tretyakovgallery.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
   name: TR | vless-2201142306
   network: tcp
   port: 443
@@ -570,32 +556,20 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: IT | IT 🇮🇹 | @Raydikalx | B8C0A5
+- name: IT | NL 🇳🇱 | @Raydikalx | 7702A8
   type: vless
-  server: 82.24.154.211
+  server: 82.24.154.37
   port: 443
-  uuid: 2fd63417-41cd-49a4-837f-19b897ac218f
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
   network: tcp
   tls: true
-  servername: 1907f0t.pl14.hopnode.icu
+  servername: 3635cct.nl20.h1clayd.shop
+  flow: xtls-rprx-vision
   client-fingerprint: firefox
   reality-opts:
-    public-key: N4reaIrvthnhHKlvFBOOzwmGl9nUVG-TKbaINVlKWXc
-    short-id: a617e095283c19d1
-- name: RU | RU 🇷🇺 | @Raydikalx | D01626
-  type: vless
-  server: cdn.playremote.stream
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  network: ws
-  tls: true
-  servername: cdn.playremote.stream
-  client-fingerprint: chrome
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.playremote.stream
-- name: RU | RU 🇷🇺 | @Raydikalx | 8028FB
+    public-key: 3NaCOBUb50z09hFJyI2X3RyW-FNEiC2PDxP8BssY-2c
+    short-id: ba451acdec853fb8
+- name: RU | NL 🇳🇱 | @Raydikalx | 8028FB
   type: vless
   server: cdn.dobrotogether.fun
   port: 443
@@ -608,6 +582,31 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.dobrotogether.fun
+- name: IT | PL 🇵🇱 | @Raydikalx | B8C0A5
+  type: vless
+  server: 82.24.154.211
+  port: 443
+  uuid: 2fd63417-41cd-49a4-837f-19b897ac218f
+  network: tcp
+  tls: true
+  servername: 1907f0t.pl14.hopnode.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: N4reaIrvthnhHKlvFBOOzwmGl9nUVG-TKbaINVlKWXc
+    short-id: a617e095283c19d1
+- name: RU | FI 🇫🇮 | @Raydikalx | D01626
+  type: vless
+  server: cdn.playremote.stream
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  network: ws
+  tls: true
+  servername: cdn.playremote.stream
+  client-fingerprint: chrome
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.playremote.stream
 proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
@@ -642,7 +641,6 @@ proxy-groups:
   - GB | vmess-2193746931
   - GB | vless-2193746942
   - GB | vless-2195380852
-  - RU | vless-2200523049
   - TR | vless-2201142306
   - GB | vmess-2207506565
   - GB | vmess-2207506573
@@ -663,8 +661,9 @@ proxy-groups:
   - GB | shadowsocks-2208264286
   - GB | shadowsocks-2208264287
   - GB | vmess-2210616726
-  - IT | IT 🇮🇹 | @Raydikalx | B8C0A5
-  - RU | RU 🇷🇺 | @Raydikalx | D01626
-  - RU | RU 🇷🇺 | @Raydikalx | 8028FB
+  - IT | NL 🇳🇱 | @Raydikalx | 7702A8
+  - RU | NL 🇳🇱 | @Raydikalx | 8028FB
+  - IT | PL 🇵🇱 | @Raydikalx | B8C0A5
+  - RU | FI 🇫🇮 | @Raydikalx | D01626
 rules:
 - MATCH,1B 其他国家家宽+原生
