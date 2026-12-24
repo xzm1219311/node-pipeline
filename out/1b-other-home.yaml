@@ -559,18 +559,17 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  flow: ''
-  name: RU | [1639ms] U⚪🏳️ukn[🎮🔍]_dokng.com_99f80890
+  name: RU | [1615ms] U⚪🏳️ukn[🎮🔍]_dokng.com_dee47700
   network: ws
   port: 443
-  server: cdn.dobrotogether.fun
-  servername: cdn.dobrotogether.fun
+  server: cdn.playremote.stream
+  servername: cdn.playremote.stream
   tls: true
   type: vless
   uuid: 00000000-0000-0001-0000-000000000000
   ws-opts:
     headers:
-      Host: cdn.dobrotogether.fun
+      Host: cdn.playremote.stream
     path: /session-ws
   x-toolall-mihomo: true
 proxy-groups:
@@ -627,6 +626,6 @@ proxy-groups:
   - GB | shadowsocks-2208264286
   - GB | shadowsocks-2208264287
   - GB | vmess-2210616726
-  - RU | [1639ms] U⚪🏳️ukn[🎮🔍]_dokng.com_99f80890
+  - RU | [1615ms] U⚪🏳️ukn[🎮🔍]_dokng.com_dee47700
 rules:
 - MATCH,1B 其他国家家宽+原生
