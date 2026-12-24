@@ -373,6 +373,20 @@ proxies:
   type: vless
   udp: true
   uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: TR | vless-2201142306
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+  server: 38.17.64.132
+  servername: 6eceedt.tr2.safetunn.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
 - alterId: 0
   cipher: auto
   name: GB | vmess-2207506565
@@ -556,6 +570,44 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: IT | IT 🇮🇹 | @Raydikalx | B8C0A5
+  type: vless
+  server: 82.24.154.211
+  port: 443
+  uuid: 2fd63417-41cd-49a4-837f-19b897ac218f
+  network: tcp
+  tls: true
+  servername: 1907f0t.pl14.hopnode.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: N4reaIrvthnhHKlvFBOOzwmGl9nUVG-TKbaINVlKWXc
+    short-id: a617e095283c19d1
+- name: RU | RU 🇷🇺 | @Raydikalx | D01626
+  type: vless
+  server: cdn.playremote.stream
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  network: ws
+  tls: true
+  servername: cdn.playremote.stream
+  client-fingerprint: chrome
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.playremote.stream
+- name: RU | RU 🇷🇺 | @Raydikalx | 8028FB
+  type: vless
+  server: cdn.dobrotogether.fun
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  network: ws
+  tls: true
+  servername: cdn.dobrotogether.fun
+  client-fingerprint: chrome
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.dobrotogether.fun
 proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
@@ -591,6 +643,7 @@ proxy-groups:
   - GB | vless-2193746942
   - GB | vless-2195380852
   - RU | vless-2200523049
+  - TR | vless-2201142306
   - GB | vmess-2207506565
   - GB | vmess-2207506573
   - GB | vless-2207631662
@@ -610,5 +663,8 @@ proxy-groups:
   - GB | shadowsocks-2208264286
   - GB | shadowsocks-2208264287
   - GB | vmess-2210616726
+  - IT | IT 🇮🇹 | @Raydikalx | B8C0A5
+  - RU | RU 🇷🇺 | @Raydikalx | D01626
+  - RU | RU 🇷🇺 | @Raydikalx | 8028FB
 rules:
 - MATCH,1B 其他国家家宽+原生
