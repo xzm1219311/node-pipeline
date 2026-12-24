@@ -128,58 +128,19 @@ proxies:
   type: vmess
   udp: true
   uuid: fdb9b176-6c0b-4a30-8302-f8960ae508a7
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2205943009
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 140.150.199.26
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: US | vless-2173362357
-  network: tcp
+- name: US | vless-2173362357
+  type: vless
+  server: 82.148.230.250
   port: 443
+  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
+  network: tcp
+  tls: true
+  servername: www.apple.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
   reality-opts:
     public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
     short-id: 34d522eb873ccc55
-  server: 82.148.230.250
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
-- name: US | [798ms] 🇺🇸US_763|1.1MB/s|F003-260618 [e595831314
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.175.145.150
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- name: US | 🇺🇸US_1704|1.2MB/s|A004-260618 [00212c77f2b7]
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 1270
-  server: 140.150.199.50
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
-- name: US | 🇺🇸US_1003|1.2MB/s|A004-260618 [75dc559b2167]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 140.150.199.50
-  sub_tag: A004-260618
-  type: ss
-  udp: true
 - name: US | 🇺🇸US_924|1.0MB/s|A004-260618 [082c9276368e]
   type: vless
   server: 82.148.230.249
@@ -193,19 +154,6 @@ proxies:
   reality-opts:
     public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
     short-id: ae003b493b7cb759
-- name: US | 🇺🇸US_825|954KB/s|A004-260618 [7e8ee5732853]
-  type: vless
-  server: 142.214.215.218
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
 proxy-groups:
 - name: 1A 美国家宽+原生
   type: select
@@ -221,12 +169,7 @@ proxy-groups:
   - US | vmess-2210456526
   - US | vmess-2210456539
   - US | vmess-2210456540
-  - US | shadowsocks-2205943009
   - US | vless-2173362357
-  - US | [798ms] 🇺🇸US_763|1.1MB/s|F003-260618 [e595831314
-  - US | 🇺🇸US_1704|1.2MB/s|A004-260618 [00212c77f2b7]
-  - US | 🇺🇸US_1003|1.2MB/s|A004-260618 [75dc559b2167]
   - US | 🇺🇸US_924|1.0MB/s|A004-260618 [082c9276368e]
-  - US | 🇺🇸US_825|954KB/s|A004-260618 [7e8ee5732853]
 rules:
 - MATCH,1A 美国家宽+原生
