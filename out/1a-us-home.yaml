@@ -27,16 +27,6 @@ proxies:
   type: vless
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-- name: US | vless-2135168959
-  network: tcp
-  port: 443
-  server: 154.36.141.5
-  servername: tt.hysenvedio.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
 - alterId: 0
   cipher: auto
   name: US | vmess-2193746956
@@ -128,13 +118,89 @@ proxies:
   type: vmess
   udp: true
   uuid: fdb9b176-6c0b-4a30-8302-f8960ae508a7
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2205943009
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 140.150.199.26
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2213750797
+  password: m13uRzJs5YfZXFkaPTuxYdI8Ee+4nvvg
+  port: 8443
+  server: 16.8.9.3
+  type: ss
+  udp: true
+- name: US | [692ms] 🇺🇸US_763|1.1MB/s|F003-260618 [e595831314
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.175.145.150
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- name: US | 🇺🇸US_1606|1.2MB/s|A004-260618 [1814c54475d8]
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 140.150.199.18
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: US | 🇺🇸US_449|1.2MB/s|C001-260618 [eee0eb0be59d]
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 142.214.215.218
+  sub_tag: C001-260618
+  type: ss
+  udp: true
+- name: US | 🇺🇸US_924|1.0MB/s|A004-260618 [082c9276368e]
+  type: vless
+  server: 82.148.230.249
+  port: 443
+  uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
+  network: raw
+  tls: true
+  servername: www.apple.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
+    short-id: ae003b493b7cb759
+- name: US | 🇺🇸US_338|687KB/s|B006-260618 [d59c320e892a]
+  type: anytls
+  server: 72.249.200.68
+  port: 8443
+  password: afacef5b14b6e315f63a996d
+  sni: 72.249.200.68
+- name: US | 🇺🇸US_861|592KB/s|M003-260806 [f8197646da6e]
+  type: vless
+  server: 142.214.215.218
+  port: 8443
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: adfstat.yandex.ru
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 proxy-groups:
 - name: 1A 美国家宽+原生
   type: select
   proxies:
   - US | vless-2115983729
   - US | vless-2115983736
-  - US | vless-2135168959
   - US | vmess-2193746956
   - US | vmess-2203622487
   - US | vless-2207352493
@@ -143,5 +209,13 @@ proxy-groups:
   - US | vmess-2210456526
   - US | vmess-2210456539
   - US | vmess-2210456540
+  - US | shadowsocks-2205943009
+  - US | shadowsocks-2213750797
+  - US | [692ms] 🇺🇸US_763|1.1MB/s|F003-260618 [e595831314
+  - US | 🇺🇸US_1606|1.2MB/s|A004-260618 [1814c54475d8]
+  - US | 🇺🇸US_449|1.2MB/s|C001-260618 [eee0eb0be59d]
+  - US | 🇺🇸US_924|1.0MB/s|A004-260618 [082c9276368e]
+  - US | 🇺🇸US_338|687KB/s|B006-260618 [d59c320e892a]
+  - US | 🇺🇸US_861|592KB/s|M003-260806 [f8197646da6e]
 rules:
 - MATCH,1A 美国家宽+原生

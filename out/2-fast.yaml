@@ -1,119 +1,38 @@
 proxies:
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2178649217
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 216.106.176.239
+- name: US | 🇺🇸 United States 005
   type: ss
-  udp: true
-- name: US | shadowsocks-2185170060
-  type: ss
-  server: 23.154.136.231
+  server: 216.106.176.197
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - cipher: aes-256-gcm
-  name: US | shadowsocks-2170854297
+  name: US | shadowsocks-2179486685
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 23.154.136.130
+  server: 38.86.135.112
   type: ss
   udp: true
-- name: US | 🇺🇸US_1716|892KB/s|A004-260618 [628ee9de6daf]
-  type: vless
-  server: 216.106.176.123
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: US | [1359ms] 🇺🇸US_1955|1.1MB/s|M003-260806 [52835c4b
-  alterId: '0'
-  cipher: auto
+  name: US | vless-2171701680
   network: tcp
-  port: 1270
-  server: 38.107.226.205
-  skip-cert-verify: false
-  sub_tag: M003-260806
+  port: 443
+  reality-opts:
+    public-key: IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk
+    short-id: f79125b987dc2e81
+  server: 5.161.29.23
+  servername: www.python.org
   tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
-- name: US | 🇺🇸US_942|721KB/s|B007-260618 [3f42ce886148]
   type: vless
-  server: 216.106.176.28
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: US | 🇺🇸US_822|830KB/s|A004-260618 [1c1c2fffbd4e]
-  type: vless
-  server: 172.111.38.60
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2185170062
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.38.55
-  type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2212457738
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 68.67.199.153
-  type: ss
-  udp: true
-- name: US | [3330ms] 🇺🇸US_525|1.1MB/s|A004-260618 [a339fc942
+  uuid: cdb5ab76-8610-45d9-b22d-dbb351e2b135
+- name: US | [360ms] 🇺🇸US_482|1.2MB/s|A001-260618 [462d9837b9
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 66.163.123.20
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: US | 🇺🇸US_2223|1.6MB/s|A004-260618 [1ccdd72271fb]
-  type: ss
-  server: 216.122.186.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2174233272
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 68.67.199.126
-  type: ss
-  udp: true
-- name: US | [2062ms] 🇺🇸US_1931|805KB/s|M003-260806 [6f26617f
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.154.136.233
-  sub_tag: M003-260806
+  server: 172.111.38.69
+  sub_tag: A001-260618
   type: ss
   udp: true
 - name: US | 🇺🇸US_1404|1.1MB/s|F003-260618 [a6d5d6c8f68d]
@@ -129,38 +48,115 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: US | 🇺🇸US_2322|1.4MB/s|A004-260618 [231bacce18ad]
+- name: US | [592ms] 🇺🇸US_768|894KB/s|F003-260618 [fc1fd4a29d
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.86.135.96
+  sub_tag: F003-260618
   type: ss
-  server: 68.67.199.180
+  udp: true
+- name: US | 🇺🇸US_822|830KB/s|A004-260618 [1c1c2fffbd4e]
+  type: vless
+  server: 172.111.38.60
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | shadowsocks-2186688380
+  type: ss
+  server: 23.154.136.13
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2208015671
+- name: US | 🇺🇸US_1716|892KB/s|A004-260618 [628ee9de6daf]
+  type: vless
+  server: 216.106.176.123
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | 🇺🇸US_1522|752KB/s|A004-260618 [1005a7a235f5]
+  type: vless
+  server: 38.107.226.141
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | [681ms] 🇺🇸US_1731|835KB/s|M003-260806 [08ccee055
+  cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 68.67.199.99
+  server: 169.197.141.32
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: US | shadowsocks-2175423015
+  type: ss
+  server: 68.67.199.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | shadowsocks-2205943008
+  type: ss
+  server: 216.152.155.195
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | 🇺🇸US_736|1.2MB/s|F003-260618 [70210e240dbc]
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 216.152.149.158
+  sub_tag: F003-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: US | shadowsocks-2175252794
+  name: CA | shadowsocks-2221305227
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 23.154.136.167
+  server: 38.111.114.86
   type: ss
   udp: true
-- name: US | 🇺🇸US_828|1.1MB/s|A004-260618 [00f7f4182f43]
+- name: US | 🇺🇸 United States 024
   type: ss
-  server: 38.91.101.98
+  server: 38.128.66.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 'US | 🇺🇸[www.v2nodes.com] ss-US-1626... #2'
-  type: ss
-  server: 38.99.82.25
-  port: 19999
-  cipher: aes-256-gcm
+  udp: true
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2177314651
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.64.138.108
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2221321724
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 162.251.61.146
+  type: ss
+  udp: true
 - name: US | 🇺🇸US_1557|1.1MB/s|A004-260618 [e34f6c727318]
   type: vless
   server: 216.106.176.180
@@ -174,42 +170,6 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: US | US 🇺🇸 | @Raydikalx | 177435
-  type: vless
-  server: aws26-31bb.ir-learn.com
-  port: 443
-  uuid: 61d7b154-0477-475c-9a3c-bb5947ffad55
-  network: ws
-  tls: true
-  servername: aws26-31bb.ir-learn.com
-  client-fingerprint: chrome
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=liodfjh5z6sct8q5vtfstmyphcbpugn4luykgiyf4c9sah378e4egolt19xu3o5g
-    headers:
-      Host: ''
-- name: US | 🇺🇸US_219|980KB/s|B004-260618 [4144bb7a537c]
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  network: ws
-  port: 2083
-  server: 172.66.157.141
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: d21d1bf2-206a-41c6-a40c-49bdd1f6f3be
-  ws-opts:
-    headers:
-      Host: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/56.0.2924.87 Safari/537.36
-    path: /c216a10ece89acba
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-  xudp: true
-  packet-encoding: xudp
-  servername: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
 - name: US | US 🇺🇸 | @Raydikalx | 5F0414
   type: vless
   server: aws17-c3e7.ir-learn.com
@@ -223,149 +183,36 @@ proxies:
     path: /Cpanel/Api/Logs/key=t2pbubf3irftgbja1x7eh2o9i52nh6mi8z19uoz5p4jo5423x8550yywrdf3yove
     headers:
       Host: ''
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: US | vless-2115983736
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
-    short-id: 472c65f5eb2cec18
-  server: 38.125.120.177
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2174909828
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.121.43.82
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2220571778
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.64.138.184
-  type: ss
-  udp: true
-- name: US | [1363ms] 🇺🇸US_1493|1.2MB/s|A004-260618 [7fea55a6
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.99.82.231
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: US | shadowsocks-2175423707
-  type: ss
-  server: 68.67.199.135
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: CA | 🇺🇸US_1094|1.6MB/s|B004-260618 [3d0fb7beed5b]
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 2083
-  server: 162.159.236.202
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: iok990.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/58.0.3029.81 Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: iok990.pages.dev
-- name: US | shadowsocks-2174909855
-  type: ss
-  server: 216.106.178.79
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US | 🇺🇸US_2305|612KB/s|M003-260806 [1ca77433c35c]
-  type: vless
-  server: 172.64.145.202
-  port: 2083
-  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
-  network: ws
-  tls: true
-  servername: newwk1.f1w.de5.net
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: newwk1.f1w.de5.net
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2179486677
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 216.106.178.234
-  type: ss
-  udp: true
-- name: US | 🇺🇸US_1178|2.8MB/s|B004-260618 [33a223771e9e]
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 2096
-  server: 104.18.35.158
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: hhh-73a.pages.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; FIG-LX3) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.80 Mobile Safari/537.36
-    path: /user/proxyip=ProxyIP.JP.CMLiussss.net
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-  xudp: true
-  packet-encoding: xudp
-  servername: hhh-73a.pages.dev
-- name: CA | FR法国(mibei77.com 米贝节点分享)
-  type: vless
-  server: 188.114.97.6
-  port: 443
-  uuid: 63ec2a82-e47c-4782-a89e-9aca2baf17ef
-  network: ws
-  tls: true
-  servername: quiz.int.vidio.com.ex33r.eu.cc
-  ws-opts:
-    path: /id-pusat
-    headers:
-      Host: quiz.int.vidio.com.ex33r.eu.cc
-- name: US | 🇺🇸US_78|4.1MB/s|B004-260618 [c3a16bde840c]
-  network: ws
-  port: 80
-  server: www.hcaptcha.com
-  sub_tag: B004-260618
-  type: vless
-  udp: true
-  uuid: 2ef30a82-2f35-42a7-8908-da4b6124f293
-  ws-opts:
-    headers:
-      Host: worker3.jiyaho8345.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/60.0.3112.90 Safari/537.36
-    path: /gkOut3g6sZDs9hSO
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-  xudp: true
-  packet-encoding: xudp
-- name: US | 🇺🇸US_1691|1.4MB/s|A004-260618 [023985135c71]
+- name: US | vmess-2189787982
   type: vmess
-  server: 68.67.199.177
+  server: 216.122.186.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2178649076
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.64.138.103
+  type: ss
+  udp: true
+- name: US | vmess-2203293640
+  type: vmess
+  server: 68.67.199.143
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: raw
+  tls: true
+  servername: xmfhlpy.com
+- name: US | vmess-2214923747
+  type: vmess
+  server: 68.67.199.24
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -373,208 +220,200 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: AU | 🇺🇸US_233|1.1MB/s|M003-260806 [b2f88ff7d3b2]
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 443
-  server: 192.65.217.123
-  sub_tag: M003-260806
-  tls: true
-  type: vless
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2212138536
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 173.232.182.180
+  type: ss
   udp: true
-  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
-  ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      Host: notls.lukongtou.eu.org
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.110 Safari/537.36
-    max-early-data: 2560
-    path: /Telegram-WangCai2
-  xudp: true
-  packet-encoding: xudp
-  servername: notls.lukongtou.eu.org
-- name: CA | 🇺🇸US_1096|965KB/s|B004-260618 [17c130b39376]
-  alpn:
-  - http/1.1
-  encryption: none
-  network: ws
-  port: 443
-  server: 188.114.98.0
-  sub_tag: B004-260618
-  tls: true
-  type: vless
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2172650393
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 162.251.61.239
+  type: ss
   udp: true
-  uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
-  ws-opts:
-    headers:
-      Host: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/64.0.3282.186 Safari/537.36
-    path: /vl/SaXqikbSPA3ImtmZKAFin
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-  xudp: true
-  packet-encoding: xudp
-  servername: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
-- name: US | 🇺🇸US_1717|1.2MB/s|M003-260806 [10d14e432988]
-  type: vmess
-  server: 216.122.186.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: US | 🇺🇸US_1909|857KB/s|A004-260618 [e45cafefc57c]
+  type: vless
+  server: 38.128.66.63
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
   tls: true
-  servername: xmfhlpy.com
-- name: CA | 🇺🇸US_2001|1.2MB/s|B007-260618 [314eec38fc27]
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
   client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 443
-  server: 188.114.97.6
-  sub_tag: B007-260618
-  tls: true
-  type: vless
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2178649052
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 173.232.182.45
+  type: ss
   udp: true
-  uuid: 4bde8d55-d91c-45e9-9b36-e6448a194527
-  ws-opts:
-    headers:
-      Host: dfsuporte.garena.com.ex33r.eu.cc
-      User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_12_6) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/61.0.3163.100 Safari/537.36
-    path: /sg-amz
-  xudp: true
-  packet-encoding: xudp
-  servername: dfsuporte.garena.com.ex33r.eu.cc
-- name: US | 🇺🇸US_1221|680KB/s|M003-260806 [757e79f53083]
-  client-fingerprint: chrome
-  network: ws
-  port: 443
-  server: 172.66.0.118
-  sub_tag: M003-260806
-  tls: true
-  type: vless
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2208015674
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 173.232.182.171
+  type: ss
   udp: true
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  ws-opts:
-    headers:
-      Host: v1n3.11676767.xyz
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/57.0.2987.133 Safari/537.36
-    path: /%2Fpicture%2Flessons
-  xudp: true
-  packet-encoding: xudp
-  servername: v1n3.11676767.xyz
-- name: CA | 🇺🇸US_77|780KB/s|M003-260806 [c8186c5fc9de]
-  alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  network: ws
-  port: 443
-  server: 188.114.97.6
-  sub_tag: M003-260806
-  tls: true
-  type: vless
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2178649256
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 68.67.199.144
+  type: ss
   udp: true
-  uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
-  ws-opts:
-    headers:
-      Host: ezaccess-project-f62c30.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/36.0.1985.143 Safari/537.36
-    path: /eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
-  xudp: true
-  packet-encoding: xudp
-  servername: ezaccess-project-f62c30.pages.dev
-- name: US | 🇺🇸US_2313|2.6MB/s|M003-260806 [1b188759a1a3]
-  type: vless
-  server: 104.16.251.179
-  port: 443
-  uuid: fceb3200-2516-47d2-8e28-d04ecde9427a
-  network: ws
-  tls: true
-  servername: edge-fef90023.pages.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: edge-fef90023.pages.dev
-- name: US | 🇺🇸US_1673|1.4MB/s|A004-260618 [29b327d8b878]
-  type: vmess
-  server: 68.67.199.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: US | [2680ms] 🇺🇸US_813|1.3MB/s|A001-260618 [2251ebd3d
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2174909815
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 216.152.155.211
+  type: ss
+  udp: true
+- name: US | 🇺🇸US_773|1.1MB/s|F003-260618 [2b47a657faad]
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 216.106.178.224
-  sub_tag: A001-260618
+  server: 68.233.32.20
+  sub_tag: F003-260618
   type: ss
   udp: true
-- name: 'US | 🏳[www.v2nodes.com] vless- #4'
-  type: vless
-  server: 104.18.109.147
-  port: 2052
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
-  network: ws
-  ws-opts:
-    path: /Telegram-XV2ry2?ed=2048
-    headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-- name: US | 🇸🇬[www.v2nodes.com] vless-SG-3...
-  type: vless
-  server: 104.26.13.31
-  port: 8080
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
-  network: ws
-  servername: ip.sb
-  ws-opts:
-    path: /
-    headers:
-      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-- name: US | 🇺🇸US_2019|1.8MB/s|M003-260806 [37259734a892]
-  client-fingerprint: chrome
-  network: ws
-  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
-  port: 443
-  server: 172.67.69.156
-  skip-cert-verify: false
-  sni: musetest.pages.dev
-  sub_tag: M003-260806
-  type: trojan
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2185170275
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.88.62.206
+  type: ss
   udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/57.0.2987.133 Safari/537.36
-    path: /
-- name: US | 🇺🇸US_1239|2.9MB/s|M003-260806 [53dba97e1217]
-  client-fingerprint: chrome
-  network: ws
-  port: 2096
-  server: 104.18.35.46
-  sub_tag: M003-260806
+- name: US | vmess-2212938713
+  type: vmess
+  server: 68.67.199.249
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
   tls: true
-  type: vless
+  servername: xmfhlpy.com
+- name: US | 🇺🇸US_449|1.2MB/s|C001-260618 [eee0eb0be59d]
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 142.214.215.218
+  sub_tag: C001-260618
+  type: ss
   udp: true
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-  ws-opts:
-    headers:
-      Host: 1-5l3.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.110 Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: 1-5l3.pages.dev
+- name: US | vmess-2178649066
+  type: vmess
+  server: 68.67.199.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: US | vmess-2204849586
+  type: vmess
+  server: 185.215.132.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2213750797
+  password: m13uRzJs5YfZXFkaPTuxYdI8Ee+4nvvg
+  port: 8443
+  server: 16.8.9.3
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2205256191
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 169.197.140.220
+  type: ss
+  udp: true
+- name: US | vless-2196135772
+  type: vless
+  server: 185.215.132.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | vless-2181972864
+  type: vless
+  server: 68.67.199.106
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | vless-2205497508
+  type: vless
+  server: 68.67.199.142
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2174909840
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.114.121.145
+  type: ss
+  udp: true
+- name: US | vless-2182420448
+  type: vless
+  server: 68.67.199.223
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | vless-2176839722
+  type: vless
+  server: 216.122.186.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 - name: US | 🇺🇸US_374|5.3MB/s|K001-260618 [b2de528b4ce5]
   password: ''
   port: 443
@@ -585,1100 +424,150 @@ proxies:
   type: http
   username: ''
   udp: true
-- name: HK | 🇺🇸US_2536|817KB/s|M003-260806 [08eea04bc716]
+- name: US | 🇺🇸US_1872|911KB/s|A004-260618 [67a4c4d48e8e]
   type: vless
-  server: 45.192.223.123
-  port: 443
-  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
-  network: ws
+  server: 169.197.141.37
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
   tls: true
-  servername: notls.lukongtou.eu.org
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
   client-fingerprint: chrome
-  ws-opts:
-    path: /telegram-wangcai2🇨🇳
-    headers:
-      Host: notls.lukongtou.eu.org
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2178649076
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.64.138.103
-  type: ss
-  udp: true
-- name: CA | 🇺🇸US_295|946KB/s|B004-260618 [0e323e7dc9db]
-  alpn:
-  - http/1.1
-  network: ws
-  port: 443
-  server: 188.114.98.0
-  sub_tag: B004-260618
-  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | 🇺🇸US_1501|911KB/s|A004-260618 [e8b8a019f9c1]
   type: vless
-  udp: true
-  uuid: b135a1e0-ebdb-4d46-b3fa-bd1e78580244
-  ws-opts:
-    headers:
-      Host: wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.67 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-  packet-encoding: xudp
-  servername: wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev
-- name: US | 🇺🇸US_1689|1.2MB/s|A004-260618 [2504e9721241]
+  server: 68.67.199.160
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | vless-2184939793
+  type: vless
+  server: 67.220.73.115
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | vless-2181972862
+  type: vless
+  server: 68.67.199.43
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | vmess-2183268810
   type: vmess
-  server: 68.67.199.17
-  port: 1270
+  server: 68.67.199.141
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: US | 🇺🇸US_412|2.6MB/s|M003-260806 [38597a0de254]
-  client-fingerprint: chrome
-  network: ws
+- name: US | US 🇺🇸 | @Raydikalx | 177435
+  type: vless
+  server: aws26-31bb.ir-learn.com
   port: 443
-  server: 104.17.0.5
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: f0d6aa7c-0b34-4b68-9af8-1ea5e0b39bdc
-  ws-opts:
-    headers:
-      Host: ssj-wkg.pages.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 7.1.1; CPH1723 Build/N6F26Q) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/61.0.3163.98 Mobile Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: ssj-wkg.pages.dev
-- name: US | 🇺🇸US_787|3.2MB/s|M003-260806 [9de691e874a9]
-  network: ws
-  port: 443
-  server: 172.66.137.96
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 87c467e9-f0af-4b03-8fbd-65fd375d3a26
-  ws-opts:
-    headers:
-      Host: pmpmppm.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/50.0.2661.102 Safari/537.36
-    path: /
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2048
-  xudp: true
-  packet-encoding: xudp
-  servername: pmpmppm.pages.dev
-- name: US | 🇺🇸US_1088|2.1MB/s|B004-260618 [0eb422ce951b]
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 2083
-  server: 104.20.30.241
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: hhh-73a.pages.dev
-      User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US) AppleWebKit/534.3
-        (KHTML, like Gecko) Chrome/6.0.472.63 Safari/534.3
-    path: /ad/collect/proxyip=ProxyIP.JP.CMLiussss.net
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-  xudp: true
-  packet-encoding: xudp
-  servername: hhh-73a.pages.dev
-- name: CA | 🇺🇸US_1083|3.5MB/s|B004-260618 [317fb611e518]
-  client-fingerprint: chrome
-  network: ws
-  port: 2087
-  server: 162.159.152.58
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  ws-opts:
-    headers:
-      Host: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; ANE-LX3 Build/HUAWEIANE-LX3)
-        AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
-- name: US | 🇺🇸US_1134|2.8MB/s|B004-260618 [336a40db59cc]
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 2087
-  server: 172.67.67.89
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  ws-opts:
-    headers:
-      Host: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; TRT-LX3 Build/HUAWEITRT-LX3) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
-- name: CA | 🇺🇸US_1125|3.2MB/s|B004-260618 [11cb7e90a5e5]
-  alpn:
-  - http/1.1
-  encryption: none
-  network: ws
-  port: 443
-  server: 188.114.98.0
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  ws-opts:
-    headers:
-      Host: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/53.0.2785.143 Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
-- name: US | 🇺🇸US_1|6.6MB/s|K001-260618 [002f760ee26f]
-  password: ''
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  username: ''
-  udp: true
-- name: CA | 🇺🇸US_124|1.2MB/s|M003-260806 [083baa29c43f]
-  client-fingerprint: chrome
-  network: ws
-  port: 443
-  server: medium.com
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: f2a73750-3087-48ff-a763-1348c15dce68
-  ws-opts:
-    headers:
-      Host: rayan-007.maxima.dpdns.org
-      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; Redmi 4A Build/MMB29M; wv) AppleWebKit/537.36
-        (KHTML, like Gecko) Version/4.0 Chrome/60.0.3112.116 Mobile Safari/537.36
-    path: /
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-  xudp: true
-  packet-encoding: xudp
-  servername: rayan-007.maxima.dpdns.org
-- name: US | 🇺🇸US_406|1.0MB/s|M003-260806 [2d0e62e2724b]
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 443
-  server: super-union-c1de.tyjdt4yy.workers.dev
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2b985fc4-7112-4165-af5f-a94ccaabe5f7
-  ws-opts:
-    headers:
-      Host: super-union-c1de.tyjdt4yy.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/68.0.3440.106 Safari/537.36
-    path: /
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2048
-  xudp: true
-  packet-encoding: xudp
-  servername: super-union-c1de.tyjdt4yy.workers.dev
-- name: US | 🇺🇸US_1757|3.3MB/s|B007-260618 [911085527f95]
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 443
-  server: 8.6.112.0
-  sub_tag: B007-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: eac64826-e281-49c2-88bf-cd0078675b09
-  ws-opts:
-    headers:
-      Host: worker3.cexewob845.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/62.0.3202.94 Safari/537.36
-    path: /Nu2VsE5wrioADb0C
-  xudp: true
-  packet-encoding: xudp
-  servername: worker3.cexewob845.workers.dev
-- name: US | 🇺🇸US_386|1012KB/s|M003-260806 [96499ba5aa39]
-  alpn:
-  - h3
-  client-fingerprint: chrome
-  network: ws
-  password: bpb-trojan
-  port: 443
-  server: 172.67.71.122
-  skip-cert-verify: false
-  sni: kargar001.pages.dev
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/62.0.3202.94 Safari/537.36
-    path: /tr
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-- name: CA | 🇺🇸US_784|975KB/s|M003-260806 [2a89f66a6d1a]
-  client-fingerprint: chrome
-  network: ws
-  port: 443
-  server: 188.114.97.3
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 72f10005-8849-4072-b081-db3258c1350f
-  ws-opts:
-    headers:
-      Host: xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/57.0.2987.133 Safari/537.36
-    path: /fp=chrome
-  xudp: true
-  packet-encoding: xudp
-  servername: xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev
-- name: US | 🇺🇸US_1078|2.8MB/s|B004-260618 [53fe2c7b55a7]
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 8443
-  server: 104.18.35.32
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: hhh-73a.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/35.0.1916.153 Safari/537.36
-    path: /detail/player/series/proxyip=ProxyIP.JP.CMLiussss.net
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-  xudp: true
-  packet-encoding: xudp
-  servername: hhh-73a.pages.dev
-- name: US | 🇺🇸US_2289|1.8MB/s|M003-260806 [0e5a15dc7655]
-  type: vless
-  server: 104.18.40.121
-  port: 2096
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  uuid: 61d7b154-0477-475c-9a3c-bb5947ffad55
   network: ws
   tls: true
-  servername: dfdgxdf.pages.dev
+  servername: aws26-31bb.ir-learn.com
   client-fingerprint: chrome
   ws-opts:
-    path: /
-    headers:
-      Host: dfdgxdf.pages.dev
-- name: US | 🇺🇸US_410|575KB/s|M003-260806 [884a35478c7b]
-  client-fingerprint: chrome
-  network: ws
-  port: 2087
-  server: 104.16.183.101
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: dbbed131-4ae8-4297-a102-438a2e19b0d9
-  ws-opts:
-    headers:
-      Host: ghzo7q51sn2b5e2i1670v7dmx.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/55.0.2883.87 Safari/537.36
-    path: /vl/c5R0DRvdSoEZO90UjW3StIJxLpFWZod
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-  xudp: true
-  packet-encoding: xudp
-  servername: ghzo7q51sn2b5e2i1670v7dmx.pages.dev
-- name: CA | 🇺🇸US_103|755KB/s|M003-260806 [a1f70be38ca2]
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  network: ws
-  port: 443
-  server: 188.114.97.6
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 87c467e9-f0af-4b03-8fbd-65fd375d3a26
-  ws-opts:
-    headers:
-      Host: pmpmppm.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/51.0.2704.103 Safari/537.36
-    path: /
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2048
-  xudp: true
-  packet-encoding: xudp
-  servername: pmpmppm.pages.dev
-- name: US | 🇺🇸US_239|907KB/s|M003-260806 [fc98d2c1bf54]
-  client-fingerprint: chrome
-  network: ws
-  port: 2083
-  server: 104.19.44.174
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 56e4896e-90a9-4fe0-8480-90d3d68b9928
-  ws-opts:
-    headers:
-      Host: go.iranfree.de5.net
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/58.0.3029.110 Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: go.iranfree.de5.net
-- name: US | US美国(mibei77.com 米贝节点分享)
-  type: vless
-  server: 8.35.211.73
-  port: 2087
-  uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
-  network: ws
-  tls: true
-  servername: d39333476.pages.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /resource
-    headers:
-      Host: d39333476.pages.dev
-- name: CA | 🇺🇸US_382|1.1MB/s|M003-260806 [0384b42ef5f7]
-  alpn:
-  - http/1.1
-  encryption: none
-  network: ws
-  port: 443
-  server: 188.114.98.0
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 92720ee3-27b3-4204-ad2f-d5c8570a4404
-  ws-opts:
-    headers:
-      Host: auth-api-fbb93f-gw.dev-team-63276e.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/35.0.1916.153 Safari/537.36
-    path: /0df6c30383d404f8
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-  xudp: true
-  packet-encoding: xudp
-  servername: auth-api-fbb93f-gw.dev-team-63276e.workers.dev
-- name: US | 🇺🇸US_1135|1.1MB/s|B004-260618 [42bbd9002ee9]
-  client-fingerprint: chrome
-  network: ws
-  port: 443
-  server: 172.64.146.111
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
-  ws-opts:
-    headers:
-      Host: mhox6xz96zge3qv5hisufj9b.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/53.0.2785.143 Safari/537.36
-    path: /vl/SaXqikbSPA3ImtmZKAFin
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-  xudp: true
-  packet-encoding: xudp
-  servername: mhox6xz96zge3qv5hisufj9b.pages.dev
-- name: US | NL荷兰(mibei77.com 米贝节点分享)
-  type: vless
-  server: 104.17.140.24
-  port: 2053
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  network: ws
-  tls: true
-  servername: tvvtvtv.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: tvvtvtv.pages.dev
-- name: US | 🇺🇸US_1710|1.2MB/s|M003-260806 [0475a794d179]
-  type: vless
-  server: 104.18.37.116
-  port: 8080
-  uuid: 2500e602-671c-4654-a602-c518b7282167
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 2639w-throbbing-band-3840.xphnn6jp.workers.dev
-- name: US | 🇺🇸US_2352|984KB/s|M003-260806 [0aa754e7d15f]
-  type: vless
-  server: 172.66.169.34
-  port: 443
-  uuid: 22424ee2-6fe3-42ca-9749-6d4c5a8acc82
-  network: ws
-  tls: true
-  servername: tn1r.eu.cc
-  client-fingerprint: chrome
-  ws-opts:
-    path: /id-pusat
-    headers:
-      Host: tn1r.eu.cc
-- name: CA | 🇺🇸US_2307|2.4MB/s|M003-260806 [1920c5c4759d]
-  type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
-  network: ws
-  tls: true
-  servername: wk1.f1w.de5.net
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: wk1.f1w.de5.net
-- name: US | 🇺🇸US_1713|2.6MB/s|M003-260806 [2a70ad3c9fe6]
-  type: vless
-  server: www.speedtest.net
-  port: 443
-  uuid: 85550ebf-fd43-42dd-9801-bda528fea2fc
-  network: ws
-  tls: true
-  servername: wallweb5.pages.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb5.pages.dev
-- name: CA | 🇺🇸US_644|1.1MB/s|B004-260618 [787b09a51450]
-  alpn:
-  - http/1.1
-  encryption: none
-  network: ws
-  port: 443
-  server: 188.114.98.0
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 775c9d67-2ef3-47e8-8e23-656b68333da8
-  ws-opts:
-    headers:
-      Host: web-flow-263808-gw.poryya22o.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/34.0.1847.131 Safari/537.36
-    path: /1e0b190b5bbf9d36
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-  xudp: true
-  packet-encoding: xudp
-  servername: web-flow-263808-gw.poryya22o.workers.dev
-- name: US | 🇺🇸US_309|1.2MB/s|M003-260806 [326ed3e2b8e3]
-  network: ws
-  port: 443
-  server: 172.66.44.200
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3dc83518-4002-485e-a066-d3bbcaaa2b2e
-  ws-opts:
-    headers:
-      Host: k9-85j.pages.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; Moto G (5) Build/NPPS25.137-93-14)
-        AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /1WWzkWgNslKTcceU
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-  xudp: true
-  packet-encoding: xudp
-  servername: K9-85J.paGEs.Dev
-- name: US | 🇺🇸US_1162|3.0MB/s|B004-260618 [3380180a245d]
-  client-fingerprint: chrome
-  network: ws
-  port: 2053
-  server: 104.18.35.41
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  ws-opts:
-    headers:
-      Host: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.67 Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
-- name: CA | 🇺🇸US_1188|581KB/s|B007-260618 [2adce1677bf5]
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 443
-  server: 188.114.96.9
-  sub_tag: B007-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2e305ebe-f6e6-4689-b32f-cd04ab5ff541
-  ws-opts:
-    headers:
-      Host: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 7.1; Mi A1 Build/N2G47H) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/58.0.3029.83 Mobile Safari/537.36
-    path: /vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrj
-  xudp: true
-  packet-encoding: xudp
-  servername: IdB8ONMVbntuYT5t7t6cEJfw8vLrb.paGEs.DeV
-- name: US | 🇺🇸US_301|1.5MB/s|B004-260618 [33864644f873]
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 2053
-  server: 172.66.129.144
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: hhh-73a.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/64.0.3282.167 Safari/537.36
-    path: /items/proxyip=ProxyIP.JP.CMLiussss.net
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-  xudp: true
-  packet-encoding: xudp
-  servername: hhh-73a.pages.dev
-- name: US | 🇺🇸US_1107|3.3MB/s|B004-260618 [132d947c167a]
-  client-fingerprint: chrome
-  network: ws
-  port: 2096
-  server: 104.16.144.104
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  ws-opts:
-    headers:
-      Host: ahmad99hoseini.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/52.0.2743.116 Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: ahmad99hoseini.pages.dev
-- name: US | 🇺🇸US_1076|2.6MB/s|B004-260618 [1fe18b6eb7f2]
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 2087
-  server: 104.19.59.172
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: iok990.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/57.0.2987.133 Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: iok990.pages.dev
-- name: US | 🇺🇸US_218|2.6MB/s|M003-260806 [173a639302f0]
-  client-fingerprint: firefox
-  network: ws
-  port: 2087
-  server: 172.66.0.118
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  ws-opts:
-    headers:
-      Host: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 5.1.1; A37fw Build/LMY47V) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
-- name: US | 🇺🇸US_2288|810KB/s|M003-260806 [0862e782a5c7]
-  type: vless
-  server: 104.17.160.163
-  port: 2053
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  network: ws
-  tls: true
-  servername: jghj-4yv.pages.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /app/api/proxyip=ProxyIP.US.CMLiussss.net
-    headers:
-      Host: jghj-4yv.pages.dev
-- name: US | 🇺🇸US_408|1.0MB/s|M003-260806 [361e3a55b6dd]
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  network: ws
-  port: 443
-  server: www.speedtest.net
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2b985fc4-7112-4165-af5f-a94ccaabe5f7
-  ws-opts:
-    headers:
-      Host: super-union-c1de.tyjdt4yy.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/34.0.1847.131 Safari/537.36
-    path: /
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2048
-  xudp: true
-  packet-encoding: xudp
-  servername: super-union-c1de.tyjdt4yy.workers.dev
-- name: US | 🇺🇸US_645|941KB/s|B004-260618 [4080d1a95102]
-  client-fingerprint: chrome
-  network: ws
-  port: 443
-  server: netra-28e601.ruzgarsis053gmailcomsaccount.workers.dev
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: ccaa9413-2163-466e-a915-29c215b0be0a
-  ws-opts:
-    headers:
-      Host: nEtRa-28e601.rUZgArSiS053GmAIlCoMsaccOunT.WORKERs.DEV
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/56.0.2924.87 Safari/537.36
-    path: /vl/D1utewa490l8iCymueVABy77F5t
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-  xudp: true
-  packet-encoding: xudp
-  servername: nEtRa-28e601.rUZgArSiS053GmAIlCoMsaccOunT.WORKERs.DEV
-- name: US | 🇺🇸US_1184|1.1MB/s|B006-260618 [a35c120c50ff]
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 443
-  server: 172.67.75.172
-  sub_tag: B006-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 386d67dc-bf88-49fd-a570-301cbb013a33
-  ws-opts:
-    headers:
-      Host: 9t94roac1ew8n93sdrq.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/66.0.3359.117 Safari/537.36
-    path: /vl/x1qQUZWxHs5IRVeRUjz7AteYS
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-  xudp: true
-  packet-encoding: xudp
-  servername: 9t94rOaC1ew8n93SdrQ.pAgeS.DEV
-- name: US | 🇺🇸US_318|1.2MB/s|M003-260806 [e7e8433ab108]
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 443
-  server: 104.21.209.174
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 92720ee3-27b3-4204-ad2f-d5c8570a4404
-  ws-opts:
-    headers:
-      Host: auth-api-fbb93f-gw.dev-team-63276e.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/54.0.2840.99 Safari/537.36
-    path: /0df6c30383d404f8
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-  xudp: true
-  packet-encoding: xudp
-  servername: auth-api-fbb93f-gw.dev-team-63276e.workers.dev
-- name: US | 🇺🇸US_1141|1.1MB/s|B004-260618 [68249ca5ee2b]
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  network: ws
-  port: 2087
-  server: 104.16.82.253
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: d21d1bf2-206a-41c6-a40c-49bdd1f6f3be
-  ws-opts:
-    headers:
-      Host: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.77 Safari/537.36
-    path: /c216a10ece89acba
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-  xudp: true
-  packet-encoding: xudp
-  servername: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
-- name: CA | 🇺🇸US_1068|1.2MB/s|B004-260618 [e61418883ede]
-  network: ws
-  port: 8080
-  server: 188.114.97.6
-  sub_tag: B004-260618
-  type: vless
-  udp: true
-  uuid: b9ede7a5-5b4b-4aee-ac37-2c307e587e47
-  ws-opts:
-    headers:
-      Host: courses.mftplus.qzz.io
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/49.0.2623.112 Safari/537.36
-    path: /eyJqdW5rIjoidVkzQm1ROUg4dyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
-  xudp: true
-  packet-encoding: xudp
-- name: US | 🇺🇸US_1242|3.2MB/s|M003-260806 [0da64cb98038]
-  client-fingerprint: chrome
-  network: ws
-  port: 2096
-  server: 104.19.17.55
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-  ws-opts:
-    headers:
-      Host: 1-5l3.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/49.0.2623.112 Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: 1-5l3.pages.dev
-- name: US | 🇺🇸US_864|2.6MB/s|M003-260806 [0e3e236141d9]
-  client-fingerprint: chrome
-  network: ws
-  port: 443
-  server: www.speedtest.net
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: ec23f217-23a1-4f62-b98d-ba56070de89c
-  ws-opts:
-    headers:
-      Host: wallweb4.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.77 Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: wallweb4.pages.dev
-- name: CA | 🇺🇸US_1176|1.1MB/s|B004-260618 [236858ab5ce2]
-  alpn:
-  - http/1.1
-  encryption: none
-  network: ws
-  port: 443
-  server: 188.114.98.0
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2e305ebe-f6e6-4689-b32f-cd04ab5ff541
-  ws-opts:
-    headers:
-      Host: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; WAS-LX3 Build/HUAWEIWAS-LX3)
-        AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrj
-  xudp: true
-  packet-encoding: xudp
-  servername: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
-- name: US | 🇺🇸US_2027|3.2MB/s|M003-260806 [3a1e73ce60bd]
-  client-fingerprint: chrome
-  network: ws
-  port: 2096
-  server: 104.17.129.74
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  ws-opts:
-    headers:
-      Host: mohammad38526.pages.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; FIG-LX3) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.80 Mobile Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: mohammad38526.pages.dev
-- name: US | 🇺🇸US_1084|3.0MB/s|B004-260618 [01c18f5b937e]
-  client-fingerprint: chrome
-  network: ws
-  port: 2096
-  server: 172.67.251.210
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  ws-opts:
-    headers:
-      Host: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.67 Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
-- name: US | 🇺🇸US_1091|966KB/s|B004-260618 [053dc9ed168c]
-  alpn:
-  - h3
-  client-fingerprint: chrome
-  network: ws
-  password: bpb-trojan
-  port: 443
-  server: 104.26.5.57
-  skip-cert-verify: false
-  sni: kargar001.pages.dev
-  sub_tag: B004-260618
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/41.0.2272.101 Safari/537.36
-    path: /tr
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-- name: US | 🇺🇸US_2038|936KB/s|M003-260806 [25cd903ff6f2]
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  network: ws
-  port: 443
-  server: 104.21.43.115
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: ccaa9413-2163-466e-a915-29c215b0be0a
-  ws-opts:
-    headers:
-      Host: netra-28e601.ruzgarsis053gmailcomsaccount.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/65.0.3325.181 Safari/537.36
-    path: /vl/77fpEQtFkK8EbA8c6?ed
-  xudp: true
-  packet-encoding: xudp
-  servername: netra-28e601.ruzgarsis053gmailcomsaccount.workers.dev
-- name: CA | 🇺🇸US_1779|2.4MB/s|M003-260806 [2dc22c7586c3]
-  client-fingerprint: chrome
-  network: ws
-  port: 443
-  server: 162.159.130.234
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  ws-opts:
-    headers:
-      Host: vp5.1145678.xyz
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/65.0.3325.181 Safari/537.36
-    path: /servicefp
-  xudp: true
-  packet-encoding: xudp
-  servername: vp5.1145678.xyz
-- name: CA | 🇺🇸US_387|955KB/s|M003-260806 [382077d3750b]
-  alpn:
-  - http/1.1
-  network: ws
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  port: 443
-  server: 188.114.98.0
-  skip-cert-verify: false
-  sni: jiangjc.pages.dev
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/58.0.3029.81 Safari/537.36
-    path: /
-- name: US | 🇺🇸US_111|890KB/s|B004-260618 [7494eefcff11]
-  client-fingerprint: chrome
-  network: ws
-  port: 443
-  server: 104.26.0.1
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
-  ws-opts:
-    headers:
-      Host: ezaccess-project-f62c30.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/41.0.2272.118 Safari/537.36
-    path: /eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
-  xudp: true
-  packet-encoding: xudp
-  servername: ezaccess-project-f62c30.pages.dev
-- name: US | 🇺🇸US_1074|3.2MB/s|B004-260618 [7c8b29099f22]
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 2053
-  server: 104.17.155.244
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-  ws-opts:
-    headers:
-      Host: 1-5l3.pages.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; Moto C Build/NRD90M.059) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: 1-5l3.pages.dev
-- name: US | 🇺🇸US_2286|3.5MB/s|M003-260806 [03c6adcc3051]
-  type: trojan
-  server: 172.64.148.177
-  port: 443
-  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
-  sni: musetest.pages.dev
-  network: ws
-  ws-opts:
-    path: /
+    path: /Cpanel/Api/Logs/key=liodfjh5z6sct8q5vtfstmyphcbpugn4luykgiyf4c9sah378e4egolt19xu3o5g
     headers:
       Host: ''
-- name: US | 🇺🇸US_2433|915KB/s|M003-260806 [223c06f0219a]
+- name: US | 🇺🇸US_1754|977KB/s|A004-260618 [32f52b413284]
   type: vless
-  server: 68.67.199.97
+  server: 216.122.186.43
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: raw
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: CA | CA 🇨🇦 | @Raydikalx | A27592
+  type: vless
+  server: aws12-4383.ir-learn.com
+  port: 443
+  uuid: 117a1ac9-67ed-4857-afe0-b71e36df2e1c
+  network: ws
+  tls: true
+  servername: aws12-4383.ir-learn.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=sw7wa5hd23h6tpdg5zyyjhz29te2p1kubcufs7bati9w26sxmad21onibouzqu39
+    headers:
+      Host: ''
+- name: CA | CA 🇨🇦 | @Raydikalx | 371439
+  type: vless
+  server: aws21-d83b.ir-learn.com
+  port: 443
+  uuid: f08dd7d5-13d4-4bfa-9796-248feb4d1796
+  network: ws
+  tls: true
+  servername: aws21-d83b.ir-learn.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=42hmzzz2v1kyfm8bfyhl8vmo8g4969y3upt3qkqvxzbv7lots91lap980apo24b2
+    headers:
+      Host: ''
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2205942994
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 162.251.60.67
+  type: ss
+  udp: true
+- name: US | 🇺🇸US_1753|1.3MB/s|A004-260618 [1fc9f5aff375]
+  type: vless
+  server: 68.67.199.7
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
   tls: true
   servername: cloudflare.com
   flow: xtls-rprx-vision
-  client-fingerprint: random
+  client-fingerprint: chrome
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: US | vless-2221095764
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 38.128.66.93
-  servername: cloudflare.com
-  tls: true
-  type: vless
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2205943009
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 140.150.199.26
+  type: ss
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: US | 🇺🇸US_411|3.1MB/s|M003-260806 [4016c394450c]
-  client-fingerprint: firefox
-  network: ws
-  port: 443
-  server: 8.6.112.0
-  sub_tag: M003-260806
-  tls: true
+- name: US | 🇺🇸US_1949|1014KB/s|M003-260806 [c30670f65afc]
   type: vless
-  udp: true
-  uuid: e324f793-580c-43b7-9d23-58119efbcc9d
-  ws-opts:
-    headers:
-      Host: worker3.cexop17836.workers.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G610M Build/NRD90M) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: worker3.cexop17836.workers.dev
-- name: US | 芬兰(mibei77.com 米贝节点分享)
-  type: vless
-  server: web-tomcat.pages.dev
-  port: 443
-  uuid: 2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac
-  network: ws
-  tls: true
-  servername: web-tomcat.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: web-tomcat.pages.dev
-- name: US | 🇺🇸US_2432|1.1MB/s|M003-260806 [06ad120b3235]
-  type: vless
-  server: 216.122.186.7
+  server: 68.67.199.79
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
@@ -1702,399 +591,59 @@ proxies:
     path: /Cpanel/Api/Logs/key=r8324wmvfdr2r5jzl5sd0dhxwu19h6dlpdw3xztiay6crnxjsblm2wo6bhhryulu
     headers:
       Host: ''
-- name: CA | 🇺🇸US_863|908KB/s|M003-260806 [248ae3bcdda3]
-  client-fingerprint: chrome
-  network: ws
-  port: 443
-  server: 188.114.97.3
-  sub_tag: M003-260806
-  tls: true
+- name: CA | US 🇺🇸 | @Raydikalx | 49779E
   type: vless
-  udp: true
-  uuid: e7727c1e-c5a7-4810-b31a-2eeb22f95d6d
-  ws-opts:
-    headers:
-      Host: kjjwrmfezmelh9amswcvmuscxxuuqdzzgw9khj7cfgcp59yju9edrihsssssss6.oh7mn.workers.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-J730GM Build/NRD90M) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/63.0.3239.111 Mobile Safari/537.36
-    path: /telegram+channel+:+@pandavpntc
-  xudp: true
-  packet-encoding: xudp
-  servername: kjjwrmfezmelh9amswcvmuscxxuuqdzzgw9khj7cfgcp59yju9edrihsssssss6.oh7mn.workers.dev
-- name: CA | 🇺🇸US_858|1.9MB/s|M003-260806 [47fb21de4a61]
-  client-fingerprint: android
-  network: ws
-  port: 2053
   server: saas.sin.fan
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  ws-opts:
-    headers:
-      Host: vp21.1145678.xyz
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/50.0.2661.102 Safari/537.36
-    path: /items/downloads
-  xudp: true
-  packet-encoding: xudp
-  servername: vp21.1145678.xyz
-- name: US | 🇺🇸US_235|1013KB/s|M003-260806 [7607b6242095]
-  alpn:
-  - h2
-  - http/1.1
-  encryption: none
-  network: ws
   port: 443
-  server: k9-85j.pages.dev
-  sub_tag: M003-260806
+  uuid: 474562b1-efd0-48db-a751-fb34d034da5f
+  network: ws
   tls: true
-  type: vless
-  udp: true
-  uuid: 3dc83518-4002-485e-a066-d3bbcaaa2b2e
-  ws-opts:
-    headers:
-      Host: k9-85j.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/54.0.2840.99 Safari/537.36
-    path: /1WWzkWgNslKTcceU
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-  xudp: true
-  packet-encoding: xudp
-  servername: K9-85J.paGEs.Dev
-- name: US | 🇺🇸US_1116|3.1MB/s|B004-260618 [deee0f7f9ec5]
+  servername: c882303c.fortitude.ccwu.cc
   client-fingerprint: chrome
-  network: ws
-  port: 443
-  server: 8.39.125.64
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
   ws-opts:
-    headers:
-      Host: ahmad99hoseini.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/54.0.2840.99 Safari/537.36
-    path: /fp=chrome
-  xudp: true
-  packet-encoding: xudp
-  servername: ahmad99hoseini.pages.dev
-- name: CA | US美国(mibei77.com 米贝节点分享)
-  type: vless
-  server: 188.114.98.112
-  port: 80
-  uuid: 0991a0c4-0ee5-4213-af89-7ad589f853f3
-  network: ws
-  ws-opts:
-    path: /ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY?ed=2560
-    headers:
-      Host: elenaaaaaaaaaa.cloudns.pro.
-- name: US | 🇺🇸US_1077|2.3MB/s|B004-260618 [16111c3a21ad]
-  client-fingerprint: chrome
-  network: ws
-  port: 443
-  server: 172.66.129.65
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: jghj-4yv.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/34.0.1847.131 Safari/537.36
-    path: /documents/sort/proxyip=ProxyIP.US.CMLiussss.net
-  xudp: true
-  packet-encoding: xudp
-  servername: jghj-4yv.pages.dev
-- name: CA | 🇺🇸US_1069|846KB/s|B004-260618 [57a68ee5bca1]
-  encryption: none
-  network: ws
-  port: 443
-  server: 188.114.97.6
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: b9ede7a5-5b4b-4aee-ac37-2c307e587e47
-  ws-opts:
-    headers:
-      Host: courses.mftplus.qzz.io
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.102 Safari/537.36
-    path: /eyJqdW5rIjoidVkzQm1ROUg4dyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
-  xudp: true
-  packet-encoding: xudp
-  servername: courses.mftplus.qzz.io
-- name: US | 🇺🇸US_317|4.2MB/s|M003-260806 [f29abdeee489]
-  client-fingerprint: chrome
-  network: ws
-  port: 2083
-  server: 172.66.47.45
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
-  ws-opts:
-    headers:
-      Host: wk1.f1w.de5.net
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/55.0.2883.87 Safari/537.36
-    path: /fp=chrome
-  xudp: true
-  packet-encoding: xudp
-  servername: wk1.f1w.de5.net
-- name: US | 🇺🇸US_71|2.6MB/s|M003-260806 [01a252059459]
-  client-fingerprint: firefox
-  encryption: none
-  network: ws
-  port: 443
-  server: 8.6.112.0
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 68a0181c-8264-4e10-bccc-a4771036ad44
-  ws-opts:
-    headers:
-      Host: worker3.fonep7558.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/36.0.1985.125 Safari/537.36
-    path: /FVY1GD1e5FxKmN08
-  xudp: true
-  packet-encoding: xudp
-  servername: worker3.fonep7558.workers.dev
-- name: US | 🇺🇸US_407|1.1MB/s|M003-260806 [18b5f13f3214]
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  network: ws
-  port: 2053
-  server: www.speedtest.net
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2b985fc4-7112-4165-af5f-a94ccaabe5f7
-  ws-opts:
-    headers:
-      Host: super-union-c1de.tyjdt4yy.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.77 Safari/537.36
     path: /
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2048
-  xudp: true
-  packet-encoding: xudp
-  servername: super-union-c1de.tyjdt4yy.workers.dev
-- name: US | 🇺🇸US_1182|1.8MB/s|B004-260618 [231fbb0c44cb]
-  client-fingerprint: chrome
-  network: ws
-  port: 2053
-  server: 8.39.125.207
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  ws-opts:
     headers:
-      Host: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/55.0.2883.87 Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
-- name: CA | 🇺🇸US_102|1.1MB/s|M003-260806 [416cac2153c7]
-  client-fingerprint: chrome
-  network: ws
-  port: 2053
-  server: 162.159.135.234
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  ws-opts:
-    headers:
-      Host: vp4.1145678.xyz
-      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; CPH1607 Build/MMB29M; wv) AppleWebKit/537.36
-        (KHTML, like Gecko) Version/4.0 Chrome/63.0.3239.111 Mobile Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: vp4.1145678.xyz
-- name: US | 🇺🇸US_110|1.1MB/s|B004-260618 [113a40c2e8e0]
-  client-fingerprint: chrome
-  network: ws
-  port: 443
-  server: 104.17.3.81
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
-  ws-opts:
-    headers:
-      Host: nautica-cff.kloningstrife002.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/65.0.3325.162 Safari/537.36
-    path: /47.74.254.191-8900
-  xudp: true
-  packet-encoding: xudp
-  servername: nautica-cff.kloningstrife002.workers.dev
-- name: US | 🇺🇸US_1224|1.0MB/s|M003-260806 [3dc143f8ee39]
-  client-fingerprint: chrome
-  network: ws
-  port: 8443
-  server: 104.21.32.240
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 70bd7e36-518b-4ff7-a185-9085d220bdda
-  ws-opts:
-    headers:
-      Host: dry-snow-82af.xncncnxnnsnz.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/62.0.3202.94 Safari/537.36
-    path: /
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-  xudp: true
-  packet-encoding: xudp
-  servername: dry-snow-82af.xncncnxnnsnz.workers.dev
-- name: US | 🇺🇸US_1245|3.7MB/s|M003-260806 [4a4a59a9c562]
-  client-fingerprint: chrome
-  network: ws
-  port: 2096
-  server: 172.66.214.95
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-  ws-opts:
-    headers:
-      Host: 1-5l3.pages.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 4.4.2; de-de; SAMSUNG GT-I9195 Build/KOT49H)
-        AppleWebKit/537.36 (KHTML, like Gecko) Version/1.5 Chrome/28.0.1500.94 Mobile
-        Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: 1-5l3.pages.dev
-- name: US | 🇺🇸US_1950|857KB/s|B007-260618 [0204455ba02d]
-  type: vmess
-  server: 87.249.134.163
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+      Host: c882303c.fortitude.ccwu.cc
+- name: US | [748ms] 🇺🇸US_2012|930KB/s|B007-260618 [3101d7afb
   alterId: 0
   cipher: auto
+  client-fingerprint: chrome
   network: tcp
+  port: 1270
+  server: 68.233.32.20
+  sub_tag: B007-260618
   tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
   servername: xmfhlpy.com
-- name: US | 🇺🇸US_1233|725KB/s|M003-260806 [04867f16686f]
-  client-fingerprint: chrome
-  network: ws
-  port: 443
-  server: 104.24.30.89
-  sub_tag: M003-260806
+- name: US | 🇺🇸US_273|1.3MB/s|A001-260618 [c5f091690c33]
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 67.220.71.124
+  sub_tag: A001-260618
+  type: ss
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: US | vless-2221095764
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 38.128.66.93
+  servername: cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
-  ws-opts:
-    headers:
-      Host: rAyAn-007.nAsTaRaN.DpDnS.OrG
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.110 Safari/537.36
-    path: /fp=chrome
-  xudp: true
-  packet-encoding: xudp
-  servername: rAyAn-007.nAsTaRaN.DpDnS.OrG
-- name: US | 🇺🇸US_1070|824KB/s|B004-260618 [9701e6fa8206]
-  client-fingerprint: chrome
-  network: ws
-  port: 2053
-  server: 172.64.229.156
-  sub_tag: B004-260618
-  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: US | vless-2192171181
   type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: dfdgxdf.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.110 Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: dfdgxdf.pages.dev
-- name: CA | 🇺🇸US_397|3.5MB/s|M003-260806 [b088d4dae8ba]
-  alpn:
-  - http/1.1
-  encryption: none
-  network: ws
-  port: 443
-  server: 188.114.98.0
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 65d3f9b3-d289-4a8e-9c87-90bba156de30
-  ws-opts:
-    headers:
-      Host: ld.235231.xyz
-      User-Agent: Mozilla/5.0 (Linux; Android 6.0; CAM-L03 Build/HUAWEICAM-L03) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: ld.235231.xyz
-- name: US | 🇺🇸US_1247|2.0MB/s|M003-260806 [d44b7c39841b]
-  client-fingerprint: chrome
-  network: ws
-  port: 2053
-  server: 8.39.125.162
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-  ws-opts:
-    headers:
-      Host: 1-5l3.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/68.0.3440.75 Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: 1-5l3.pages.dev
-- name: CA | CA 🇨🇦 | @Raydikalx | A27592
-  type: vless
-  server: aws12-4383.ir-learn.com
-  port: 443
-  uuid: 117a1ac9-67ed-4857-afe0-b71e36df2e1c
-  network: ws
-  tls: true
-  servername: aws12-4383.ir-learn.com
-  client-fingerprint: chrome
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=sw7wa5hd23h6tpdg5zyyjhz29te2p1kubcufs7bati9w26sxmad21onibouzqu39
-    headers:
-      Host: ''
-- name: US | vless-2175515893
-  type: vless
-  server: 38.114.121.53
+  server: 68.67.199.124
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
@@ -2105,451 +654,1069 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: US | 🇺🇸US_396|864KB/s|M003-260806 [07eb8d13d94c]
+- name: US | 🇺🇸US_1948|883KB/s|M003-260806 [9c1dc05a1bf3]
+  type: vless
+  server: 68.67.199.25
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2219933984
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.108.41.83
+  type: ss
+  udp: true
+- name: US | 🇺🇸US_478|1.4MB/s|A001-260618 [2fe9cf7624bc]
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 162.211.120.107
+  sub_tag: A001-260618
+  type: ss
+  udp: true
+- name: US | 🇺🇸US_1504|933KB/s|A004-260618 [3d42f4df5819]
+  type: vless
+  server: 216.122.186.61
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | vless-2187414092
+  type: vless
+  server: 38.64.138.108
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | vless-2212542360
+  type: vless
+  server: 216.122.186.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
   client-fingerprint: chrome
-  network: ws
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2213886456
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 95.173.217.116
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2178648991
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 67.220.73.147
+  type: ss
+  udp: true
+- name: US | 🇺🇸US_1502|1.2MB/s|A004-260618 [87afc450ae74]
+  type: vless
+  server: 68.67.199.178
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | 🇺🇸US_1388|747KB/s|F003-260618 [4f6da8403665]
+  type: vless
+  server: 68.67.199.214
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | 🇺🇸US_1440|722KB/s|M003-260806 [41d2061b7b0b]
+  type: vless
+  server: 169.197.141.238
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | 🇺🇸US_1556|952KB/s|A004-260618 [ce9b5a53ada5]
+  type: vless
+  server: 142.202.48.22
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: US | vless-2211063724
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.106
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: US | vless-2183388560
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.160
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: US | vless-2115983736
+  network: tcp
   port: 443
-  server: 104.21.1.78
-  sub_tag: M003-260806
+  reality-opts:
+    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
+    short-id: 472c65f5eb2cec18
+  server: 38.125.120.177
+  servername: www.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: 65d3f9b3-d289-4a8e-9c87-90bba156de30
-  ws-opts:
-    headers:
-      Host: ld.235231.xyz
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/54.0.2840.99 Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: ld.235231.xyz
-- name: US | 🇺🇸US_1080|3.2MB/s|B004-260618 [2a5f07c99988]
-  client-fingerprint: chrome
-  network: ws
-  port: 2053
-  server: 172.67.163.208
-  sub_tag: B004-260618
+  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
+- name: US | 🇺🇸US_1938|741KB/s|M003-260806 [484160cea6ea]
+  type: vless
+  server: 169.197.141.29
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
   tls: true
-  type: vless
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2205942976
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 204.12.213.66
+  type: ss
   udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  ws-opts:
-    headers:
-      Host: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/41.0.2228.0 Safari/537.36
-    path: /%2F
-  xudp: true
-  packet-encoding: xudp
-  servername: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
-- name: CA | 🇺🇸US_1113|879KB/s|B004-260618 [4ea8ad3cf2c1]
-  alpn:
-  - http/1.1
-  network: ws
-  port: 443
-  server: 188.114.98.0
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
-  ws-opts:
-    headers:
-      Host: nautica-cff.kloningstrife002.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/69.0.3497.100 Safari/537.36
-    path: /138.2.74.219-28616
-  xudp: true
-  packet-encoding: xudp
-  servername: nautica-cff.kloningstrife002.workers.dev
-- name: US | 🇺🇸US_1144|683KB/s|B004-260618 [58161c395765]
-  encryption: none
-  network: ws
-  port: 8080
-  server: 104.19.173.68
-  sub_tag: B004-260618
-  type: vless
-  udp: true
-  uuid: 2500e602-671c-4654-a602-c518b7282167
-  ws-opts:
-    headers:
-      Host: 2639w-throbbing-band-3840.xphnn6jp.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/70.0.3538.102 Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-- name: CA | 🇺🇸US_462|969KB/s|M003-260806 [6951d6d598e7]
-  alpn:
-  - http/1.1
-  network: ws
-  port: 443
-  server: 188.114.98.0
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 55d9ec38-1b8a-454b-981a-6acfe8f56d8c
-  ws-opts:
-    headers:
-      Host: fu.baiproxy.us.ci
-      User-Agent: Mozilla/5.0 (Windows NT 5.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/46.0.2490.71 Safari/537.36
-    path: /
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-  xudp: true
-  packet-encoding: xudp
-  servername: fu.baiproxy.us.ci
-- name: US | 🇺🇸US_2287|1.1MB/s|M003-260806 [0f47e511dfa4]
-  type: vless
-  server: 104.17.187.57
-  port: 443
-  uuid: 0c492b73-98de-4ad2-bbe9-eb25661d17ac
-  network: ws
-  tls: true
-  servername: byyzz.pages.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /?proxyip=proxyip.oracle.cmliussss.net
-    headers:
-      Host: byyzz.pages.dev
-- name: 'US | 🇸🇬[www.v2nodes.com] trojan-SG-... #3'
-  type: trojan
-  server: www.wto.org
-  port: 8443
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  sni: jiangjc.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: jiangjc.pages.dev
-  skip-cert-verify: true
-- name: CA | 🇺🇸US_1243|1.4MB/s|M003-260806 [252a69286cfe]
-  client-fingerprint: chrome
-  network: ws
-  port: 443
-  server: 162.159.158.100
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-  ws-opts:
-    headers:
-      Host: 1-5l3.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/39.0.2171.95 Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: 1-5l3.pages.dev
-- name: CA | 🇺🇸US_290|2.4MB/s|B004-260618 [29beb3adff43]
-  client-fingerprint: chrome
-  network: ws
-  port: 8443
-  server: 162.159.152.114
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: iok990.pages.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 7.1.2; Redmi Note 5A Build/N2G47H; wv)
-        AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/63.0.3239.111 Mobile
-        Safari/537.36
-    path: /fp=chrome
-  xudp: true
-  packet-encoding: xudp
-  servername: iok990.pages.dev
-- name: US | 🇺🇸US_232|3.3MB/s|M003-260806 [719cf1bf1f78]
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 2083
-  server: 172.67.251.219
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: hhh-73a.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/68.0.3440.75 Safari/537.36
-    path: /movies/live/proxyip=ProxyIP.JP.CMLiussss.net
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-  xudp: true
-  packet-encoding: xudp
-  servername: hhh-73a.pages.dev
-- name: CA | 🇺🇸US_244|1.0MB/s|M003-260806 [b01589a38cbc]
-  alpn:
-  - http/1.1
-  encryption: none
-  network: ws
-  port: 443
-  server: 188.114.98.0
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: ccf77c73-e06f-4bca-8fa7-08806ada8360
-  ws-opts:
-    headers:
-      Host: micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/51.0.2704.106 Safari/537.36
-    path: /ef76a487a3a6a1fb
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-  xudp: true
-  packet-encoding: xudp
-  servername: micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev
-- name: US | 🇺🇸US_1165|3.4MB/s|B004-260618 [fd3c33a2bbf8]
-  client-fingerprint: chrome
-  network: ws
-  port: 2087
-  server: 172.64.159.105
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  ws-opts:
-    headers:
-      Host: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/68.0.3440.75 Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
-- name: US | 🇺🇸US_2020|874KB/s|A004-260618 [2a73865c5b4f]
-  type: vmess
-  server: 38.64.138.103
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US | 🇺🇸US_1606|1.2MB/s|A004-260618 [1814c54475d8]
   alterId: 0
   cipher: auto
   network: tcp
+  port: 1270
+  server: 140.150.199.18
+  skip-cert-verify: false
+  sub_tag: A004-260618
   tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
   servername: xmfhlpy.com
-- name: CA | 🇺🇸US_2041|1.2MB/s|M003-260806 [026fd9fae7dd]
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2219168271
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.91.100.181
+  type: ss
+  udp: true
+- name: US | vless-2178548757
+  type: vless
+  server: 38.64.138.146
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
   client-fingerprint: chrome
-  network: ws
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | 🇺🇸US_1391|1.2MB/s|F003-260618 [7e6bb8e64d2a]
+  type: vless
+  server: 68.67.199.133
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | 🇺🇸US_1887|1.2MB/s|M003-260806 [c164ea463303]
+  type: vless
+  server: 68.67.199.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2175252815
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 173.208.209.34
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2181825019
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 66.185.30.132
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2179946337
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 208.110.83.234
+  type: ss
+  udp: true
+- name: US | 🇺🇸US_1635|1.3MB/s|A004-260618 [691dc6ab8985]
+  type: vless
+  server: 68.67.199.205
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: raw
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: US | vless-2182421148
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.178
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: US | 🇺🇸US_2016|1.2MB/s|M003-260806 [feef97e54218]
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 157.254.251.9
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2213886461
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 173.208.189.234
+  type: ss
+  udp: true
+- name: US | 🇺🇸US_1|6.6MB/s|K001-260618 [002f760ee26f]
+  password: ''
   port: 443
-  server: 188.114.97.6
-  sub_tag: M003-260806
+  server: 172.64.69.89
+  skip-cert-verify: true
+  sub_tag: K001-260618
   tls: true
-  type: vless
+  type: http
+  username: ''
   udp: true
-  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
-  ws-opts:
-    headers:
-      Host: nautica-cff.kloningstrife002.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/49.0.2623.87 Safari/537.36
-    path: /138.2.74.219-28616
-  xudp: true
-  packet-encoding: xudp
-  servername: nautica-cff.kloningstrife002.workers.dev
-- name: US | 🇺🇸US_1133|2.5MB/s|B004-260618 [4688cf49025c]
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2178649022
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 69.30.254.115
+  type: ss
+  udp: true
+- name: US | 🇺🇸US_1719|1.1MB/s|A004-260618 [0d09c1a7f111]
+  type: vless
+  server: 68.67.199.250
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: raw
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
   client-fingerprint: chrome
-  network: ws
-  port: 2053
-  server: 104.18.42.160
-  sub_tag: B004-260618
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: US | vless-2192590972
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.142
+  servername: cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  ws-opts:
-    headers:
-      Host: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/63.0.3239.84 Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
-- name: US | 🇺🇸US_308|687KB/s|M003-260806 [a6adb70225ba]
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: US | 🇺🇸US_1382|868KB/s|F003-260618 [18af0800d9c0]
+  type: vless
+  server: 68.67.199.70
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | 🇺🇸US_1563|1.2MB/s|M003-260806 [5e262202d4c8]
+  type: vless
+  server: 68.67.199.52
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
   client-fingerprint: firefox
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | 🇺🇸US_1046|862KB/s|A004-260618 [90a91bf36528]
+  type: vless
+  server: 38.64.138.149
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | 🇺🇸US_1523|951KB/s|A004-260618 [7be203ad6fa2]
+  type: vless
+  server: 216.122.186.25
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2175252786
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 69.197.129.51
+  type: ss
+  udp: true
+- name: US | US 🇺🇸 | @Raydikalx | D2D56B
+  type: vless
+  server: aws16-beee.ir-learn.com
+  port: 443
+  uuid: fd609c20-40c8-4ac8-a294-28f8a40bc6ad
   network: ws
-  port: 2083
-  server: 104.21.3.133
+  tls: true
+  servername: aws16-beee.ir-learn.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=j5y3isv065cz6h8lyfhtqk5dsfianl9dilnlatetn8bx1mre0tahl7gc6z3zszve
+    headers:
+      Host: ''
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: US | vless-2181972898
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.52
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: US | vmess-2210456540
+  network: tcp
+  port: 31377
+  server: 38.244.32.211
+  type: vmess
+  udp: true
+  uuid: fdb9b176-6c0b-4a30-8302-f8960ae508a7
+- name: US | 🇺🇸US_1892|1.3MB/s|M003-260806 [c00fac07d5fd]
+  alterId: '0'
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 68.67.199.53
+  skip-cert-verify: false
   sub_tag: M003-260806
   tls: true
-  type: vless
+  type: vmess
   udp: true
-  uuid: 2b8738de-1af5-4267-b101-c05707769ed4
-  ws-opts:
-    headers:
-      Host: fans.liverpool.qzz.io
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/55.0.2883.87 Safari/537.36
-    path: /eyJqdW5rIjoiY0Y0cENQUmxsNyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   packet-encoding: xudp
-  servername: fans.liverpool.qzz.io
+  servername: xmfhlpy.com
+- name: US | 🇺🇸US_1562|1.2MB/s|M003-260806 [6a00523257f0]
+  type: vless
+  server: 68.67.199.151
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: US | vless-2186803448
+  network: raw
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.115
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: US | 🇺🇸US_404|887KB/s|A004-260618 [ca93f89b2a65]
+  type: vless
+  server: 198.46.187.31
+  port: 52001
+  uuid: 408f08d0-898a-43ab-80b8-574c739ecfb1
+  network: tcp
+  tls: true
+  servername: www.cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: BlGA_6mnhd_yhrrlaD48mnFsp4oZaI-TCC1RNoYSuis
+    short-id: ef48b69e71f89afb
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2178649098
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 67.220.73.115
+  type: ss
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: US | vless-2182283905
+  network: raw
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.34
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: US | vmess-2179945415
+  network: tcp
+  port: 1270
+  server: 208.110.83.234
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US | 🇺🇸US_1802|818KB/s|A004-260618 [4c7cd8b551ec]
+  type: vless
+  server: 176.116.35.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | 🇺🇸US_1637|834KB/s|A004-260618 [75af5d8e2bda]
+  type: vless
+  server: 38.110.1.250
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | 🇺🇸US_940|963KB/s|B007-260618 [5e71ee29e143]
+  type: vless
+  server: 169.197.141.210
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | 🇺🇸US_914|812KB/s|A004-260618 [7add6ea06fe9]
+  type: vless
+  server: 157.254.251.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- cipher: aes-256-gcm
+  name: GB | shadowsocks-2208014745
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.82.61.72
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: GB | shadowsocks-2208015667
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.82.61.117
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: GB | shadowsocks-2208014748
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.82.61.99
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: GB | shadowsocks-2208264286
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.82.61.108
+  type: ss
+  udp: true
+- name: US | 🇺🇸US_1698|1.2MB/s|A004-260618 [08e402884cd4]
+  type: vless
+  server: 68.67.199.115
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: raw
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- cipher: aes-256-gcm
+  name: GB | shadowsocks-2208014750
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.82.61.126
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: GB | shadowsocks-2208014749
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.82.61.18
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: GB | shadowsocks-2208014751
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.82.61.63
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: GB | shadowsocks-2208014741
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.82.61.54
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: GB | shadowsocks-2208014743
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.82.61.9
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: GB | shadowsocks-2208014744
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.82.61.90
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: GB | shadowsocks-2208264287
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.82.61.81
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: US | vless-2184795085
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.43
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: US | vless-2115983729
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
+    short-id: 93923204863bd5bd
+  server: 154.40.137.87
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
+- cipher: aes-256-gcm
+  name: DE | shadowsocks-2206951418
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 62.41.37.9
+  type: ss
+  udp: true
+- name: FR | DE 🇩🇪 | @Raydikalx | 806034
+  type: ss
+  server: 13.38.12.96
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+- alterId: 0
+  cipher: auto
+  name: US | vmess-2210456526
+  network: ws
+  port: 45586
+  server: 38.244.32.211
+  type: vmess
+  udp: true
+  uuid: c6324926-4c7e-46c6-df83-6feb94b441e2
+- alterId: 0
+  cipher: auto
+  name: US | vmess-2210456539
+  network: ws
+  port: 57447
+  server: 38.244.32.211
+  type: vmess
+  udp: true
+  uuid: fbb697c2-6466-4b1d-bb7b-a4a77315ed13
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2178649149
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 142.202.49.108
+  type: ss
+  udp: true
+- name: US | 🇺🇸US_924|1.0MB/s|A004-260618 [082c9276368e]
+  type: vless
+  server: 82.148.230.249
+  port: 443
+  uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
+  network: raw
+  tls: true
+  servername: www.apple.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
+    short-id: ae003b493b7cb759
+- cipher: aes-256-gcm
+  name: GB | shadowsocks-2175423031
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.82.61.36
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: GB | shadowsocks-2175423697
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.82.61.27
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: GB | shadowsocks-2179486730
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.82.61.45
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2210616726
+  network: tcp
+  port: 11371
+  server: 87.82.61.87
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2207506565
+  network: tcp
+  port: 1270
+  server: 87.82.61.35
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: US | vless-2207879757
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 38.128.66.157
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: US | 🇺🇸US_338|687KB/s|B006-260618 [d59c320e892a]
+  type: anytls
+  server: 72.249.200.68
+  port: 8443
+  password: afacef5b14b6e315f63a996d
+  sni: 72.249.200.68
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2181958712
+  network: tcp
+  port: 1270
+  server: 87.82.61.125
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2185170112
+  network: tcp
+  port: 11371
+  server: 87.82.61.42
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2207506573
+  network: tcp
+  port: 11371
+  server: 87.82.61.78
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: GB | vless-2207880541
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 87.82.61.52
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: GB | vless-2207880729
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 87.82.61.70
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: GB | vless-2207880544
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 87.82.61.79
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 proxy-groups:
 - name: 2 高速稳定
   type: select
   proxies:
-  - US | shadowsocks-2178649217
-  - US | shadowsocks-2185170060
-  - US | shadowsocks-2170854297
-  - US | 🇺🇸US_1716|892KB/s|A004-260618 [628ee9de6daf]
-  - US | [1359ms] 🇺🇸US_1955|1.1MB/s|M003-260806 [52835c4b
-  - US | 🇺🇸US_942|721KB/s|B007-260618 [3f42ce886148]
-  - US | 🇺🇸US_822|830KB/s|A004-260618 [1c1c2fffbd4e]
-  - US | shadowsocks-2185170062
-  - US | shadowsocks-2212457738
-  - US | [3330ms] 🇺🇸US_525|1.1MB/s|A004-260618 [a339fc942
-  - US | 🇺🇸US_2223|1.6MB/s|A004-260618 [1ccdd72271fb]
-  - US | shadowsocks-2174233272
-  - US | [2062ms] 🇺🇸US_1931|805KB/s|M003-260806 [6f26617f
+  - US | 🇺🇸 United States 005
+  - US | shadowsocks-2179486685
+  - US | vless-2171701680
+  - US | [360ms] 🇺🇸US_482|1.2MB/s|A001-260618 [462d9837b9
   - US | 🇺🇸US_1404|1.1MB/s|F003-260618 [a6d5d6c8f68d]
-  - US | 🇺🇸US_2322|1.4MB/s|A004-260618 [231bacce18ad]
-  - US | shadowsocks-2208015671
-  - US | shadowsocks-2175252794
-  - US | 🇺🇸US_828|1.1MB/s|A004-260618 [00f7f4182f43]
-  - 'US | 🇺🇸[www.v2nodes.com] ss-US-1626... #2'
+  - US | [592ms] 🇺🇸US_768|894KB/s|F003-260618 [fc1fd4a29d
+  - US | 🇺🇸US_822|830KB/s|A004-260618 [1c1c2fffbd4e]
+  - US | shadowsocks-2186688380
+  - US | 🇺🇸US_1716|892KB/s|A004-260618 [628ee9de6daf]
+  - US | 🇺🇸US_1522|752KB/s|A004-260618 [1005a7a235f5]
+  - US | [681ms] 🇺🇸US_1731|835KB/s|M003-260806 [08ccee055
+  - US | shadowsocks-2175423015
+  - US | shadowsocks-2205943008
+  - US | 🇺🇸US_736|1.2MB/s|F003-260618 [70210e240dbc]
+  - CA | shadowsocks-2221305227
+  - US | 🇺🇸 United States 024
+  - US | shadowsocks-2177314651
+  - US | shadowsocks-2221321724
   - US | 🇺🇸US_1557|1.1MB/s|A004-260618 [e34f6c727318]
-  - US | US 🇺🇸 | @Raydikalx | 177435
-  - US | 🇺🇸US_219|980KB/s|B004-260618 [4144bb7a537c]
   - US | US 🇺🇸 | @Raydikalx | 5F0414
-  - US | vless-2115983736
-  - US | shadowsocks-2174909828
-  - US | shadowsocks-2220571778
-  - US | [1363ms] 🇺🇸US_1493|1.2MB/s|A004-260618 [7fea55a6
-  - US | shadowsocks-2175423707
-  - CA | 🇺🇸US_1094|1.6MB/s|B004-260618 [3d0fb7beed5b]
-  - US | shadowsocks-2174909855
-  - US | 🇺🇸US_2305|612KB/s|M003-260806 [1ca77433c35c]
-  - US | shadowsocks-2179486677
-  - US | 🇺🇸US_1178|2.8MB/s|B004-260618 [33a223771e9e]
-  - CA | FR法国(mibei77.com 米贝节点分享)
-  - US | 🇺🇸US_78|4.1MB/s|B004-260618 [c3a16bde840c]
-  - US | 🇺🇸US_1691|1.4MB/s|A004-260618 [023985135c71]
-  - AU | 🇺🇸US_233|1.1MB/s|M003-260806 [b2f88ff7d3b2]
-  - CA | 🇺🇸US_1096|965KB/s|B004-260618 [17c130b39376]
-  - US | 🇺🇸US_1717|1.2MB/s|M003-260806 [10d14e432988]
-  - CA | 🇺🇸US_2001|1.2MB/s|B007-260618 [314eec38fc27]
-  - US | 🇺🇸US_1221|680KB/s|M003-260806 [757e79f53083]
-  - CA | 🇺🇸US_77|780KB/s|M003-260806 [c8186c5fc9de]
-  - US | 🇺🇸US_2313|2.6MB/s|M003-260806 [1b188759a1a3]
-  - US | 🇺🇸US_1673|1.4MB/s|A004-260618 [29b327d8b878]
-  - US | [2680ms] 🇺🇸US_813|1.3MB/s|A001-260618 [2251ebd3d
-  - 'US | 🏳[www.v2nodes.com] vless- #4'
-  - US | 🇸🇬[www.v2nodes.com] vless-SG-3...
-  - US | 🇺🇸US_2019|1.8MB/s|M003-260806 [37259734a892]
-  - US | 🇺🇸US_1239|2.9MB/s|M003-260806 [53dba97e1217]
-  - US | 🇺🇸US_374|5.3MB/s|K001-260618 [b2de528b4ce5]
-  - HK | 🇺🇸US_2536|817KB/s|M003-260806 [08eea04bc716]
+  - US | vmess-2189787982
   - US | shadowsocks-2178649076
-  - CA | 🇺🇸US_295|946KB/s|B004-260618 [0e323e7dc9db]
-  - US | 🇺🇸US_1689|1.2MB/s|A004-260618 [2504e9721241]
-  - US | 🇺🇸US_412|2.6MB/s|M003-260806 [38597a0de254]
-  - US | 🇺🇸US_787|3.2MB/s|M003-260806 [9de691e874a9]
-  - US | 🇺🇸US_1088|2.1MB/s|B004-260618 [0eb422ce951b]
-  - CA | 🇺🇸US_1083|3.5MB/s|B004-260618 [317fb611e518]
-  - US | 🇺🇸US_1134|2.8MB/s|B004-260618 [336a40db59cc]
-  - CA | 🇺🇸US_1125|3.2MB/s|B004-260618 [11cb7e90a5e5]
-  - US | 🇺🇸US_1|6.6MB/s|K001-260618 [002f760ee26f]
-  - CA | 🇺🇸US_124|1.2MB/s|M003-260806 [083baa29c43f]
-  - US | 🇺🇸US_406|1.0MB/s|M003-260806 [2d0e62e2724b]
-  - US | 🇺🇸US_1757|3.3MB/s|B007-260618 [911085527f95]
-  - US | 🇺🇸US_386|1012KB/s|M003-260806 [96499ba5aa39]
-  - CA | 🇺🇸US_784|975KB/s|M003-260806 [2a89f66a6d1a]
-  - US | 🇺🇸US_1078|2.8MB/s|B004-260618 [53fe2c7b55a7]
-  - US | 🇺🇸US_2289|1.8MB/s|M003-260806 [0e5a15dc7655]
-  - US | 🇺🇸US_410|575KB/s|M003-260806 [884a35478c7b]
-  - CA | 🇺🇸US_103|755KB/s|M003-260806 [a1f70be38ca2]
-  - US | 🇺🇸US_239|907KB/s|M003-260806 [fc98d2c1bf54]
-  - US | US美国(mibei77.com 米贝节点分享)
-  - CA | 🇺🇸US_382|1.1MB/s|M003-260806 [0384b42ef5f7]
-  - US | 🇺🇸US_1135|1.1MB/s|B004-260618 [42bbd9002ee9]
-  - US | NL荷兰(mibei77.com 米贝节点分享)
-  - US | 🇺🇸US_1710|1.2MB/s|M003-260806 [0475a794d179]
-  - US | 🇺🇸US_2352|984KB/s|M003-260806 [0aa754e7d15f]
-  - CA | 🇺🇸US_2307|2.4MB/s|M003-260806 [1920c5c4759d]
-  - US | 🇺🇸US_1713|2.6MB/s|M003-260806 [2a70ad3c9fe6]
-  - CA | 🇺🇸US_644|1.1MB/s|B004-260618 [787b09a51450]
-  - US | 🇺🇸US_309|1.2MB/s|M003-260806 [326ed3e2b8e3]
-  - US | 🇺🇸US_1162|3.0MB/s|B004-260618 [3380180a245d]
-  - CA | 🇺🇸US_1188|581KB/s|B007-260618 [2adce1677bf5]
-  - US | 🇺🇸US_301|1.5MB/s|B004-260618 [33864644f873]
-  - US | 🇺🇸US_1107|3.3MB/s|B004-260618 [132d947c167a]
-  - US | 🇺🇸US_1076|2.6MB/s|B004-260618 [1fe18b6eb7f2]
-  - US | 🇺🇸US_218|2.6MB/s|M003-260806 [173a639302f0]
-  - US | 🇺🇸US_2288|810KB/s|M003-260806 [0862e782a5c7]
-  - US | 🇺🇸US_408|1.0MB/s|M003-260806 [361e3a55b6dd]
-  - US | 🇺🇸US_645|941KB/s|B004-260618 [4080d1a95102]
-  - US | 🇺🇸US_1184|1.1MB/s|B006-260618 [a35c120c50ff]
-  - US | 🇺🇸US_318|1.2MB/s|M003-260806 [e7e8433ab108]
-  - US | 🇺🇸US_1141|1.1MB/s|B004-260618 [68249ca5ee2b]
-  - CA | 🇺🇸US_1068|1.2MB/s|B004-260618 [e61418883ede]
-  - US | 🇺🇸US_1242|3.2MB/s|M003-260806 [0da64cb98038]
-  - US | 🇺🇸US_864|2.6MB/s|M003-260806 [0e3e236141d9]
-  - CA | 🇺🇸US_1176|1.1MB/s|B004-260618 [236858ab5ce2]
-  - US | 🇺🇸US_2027|3.2MB/s|M003-260806 [3a1e73ce60bd]
-  - US | 🇺🇸US_1084|3.0MB/s|B004-260618 [01c18f5b937e]
-  - US | 🇺🇸US_1091|966KB/s|B004-260618 [053dc9ed168c]
-  - US | 🇺🇸US_2038|936KB/s|M003-260806 [25cd903ff6f2]
-  - CA | 🇺🇸US_1779|2.4MB/s|M003-260806 [2dc22c7586c3]
-  - CA | 🇺🇸US_387|955KB/s|M003-260806 [382077d3750b]
-  - US | 🇺🇸US_111|890KB/s|B004-260618 [7494eefcff11]
-  - US | 🇺🇸US_1074|3.2MB/s|B004-260618 [7c8b29099f22]
-  - US | 🇺🇸US_2286|3.5MB/s|M003-260806 [03c6adcc3051]
-  - US | 🇺🇸US_2433|915KB/s|M003-260806 [223c06f0219a]
-  - US | vless-2221095764
-  - US | 🇺🇸US_411|3.1MB/s|M003-260806 [4016c394450c]
-  - US | 芬兰(mibei77.com 米贝节点分享)
-  - US | 🇺🇸US_2432|1.1MB/s|M003-260806 [06ad120b3235]
-  - CA | CA 🇨🇦 | @Raydikalx | 70DCF4
-  - CA | 🇺🇸US_863|908KB/s|M003-260806 [248ae3bcdda3]
-  - CA | 🇺🇸US_858|1.9MB/s|M003-260806 [47fb21de4a61]
-  - US | 🇺🇸US_235|1013KB/s|M003-260806 [7607b6242095]
-  - US | 🇺🇸US_1116|3.1MB/s|B004-260618 [deee0f7f9ec5]
-  - CA | US美国(mibei77.com 米贝节点分享)
-  - US | 🇺🇸US_1077|2.3MB/s|B004-260618 [16111c3a21ad]
-  - CA | 🇺🇸US_1069|846KB/s|B004-260618 [57a68ee5bca1]
-  - US | 🇺🇸US_317|4.2MB/s|M003-260806 [f29abdeee489]
-  - US | 🇺🇸US_71|2.6MB/s|M003-260806 [01a252059459]
-  - US | 🇺🇸US_407|1.1MB/s|M003-260806 [18b5f13f3214]
-  - US | 🇺🇸US_1182|1.8MB/s|B004-260618 [231fbb0c44cb]
-  - CA | 🇺🇸US_102|1.1MB/s|M003-260806 [416cac2153c7]
-  - US | 🇺🇸US_110|1.1MB/s|B004-260618 [113a40c2e8e0]
-  - US | 🇺🇸US_1224|1.0MB/s|M003-260806 [3dc143f8ee39]
-  - US | 🇺🇸US_1245|3.7MB/s|M003-260806 [4a4a59a9c562]
-  - US | 🇺🇸US_1950|857KB/s|B007-260618 [0204455ba02d]
-  - US | 🇺🇸US_1233|725KB/s|M003-260806 [04867f16686f]
-  - US | 🇺🇸US_1070|824KB/s|B004-260618 [9701e6fa8206]
-  - CA | 🇺🇸US_397|3.5MB/s|M003-260806 [b088d4dae8ba]
-  - US | 🇺🇸US_1247|2.0MB/s|M003-260806 [d44b7c39841b]
+  - US | vmess-2203293640
+  - US | vmess-2214923747
+  - US | shadowsocks-2212138536
+  - US | shadowsocks-2172650393
+  - US | 🇺🇸US_1909|857KB/s|A004-260618 [e45cafefc57c]
+  - US | shadowsocks-2178649052
+  - US | shadowsocks-2208015674
+  - US | shadowsocks-2178649256
+  - US | shadowsocks-2174909815
+  - US | 🇺🇸US_773|1.1MB/s|F003-260618 [2b47a657faad]
+  - US | shadowsocks-2185170275
+  - US | vmess-2212938713
+  - US | 🇺🇸US_449|1.2MB/s|C001-260618 [eee0eb0be59d]
+  - US | vmess-2178649066
+  - US | vmess-2204849586
+  - US | shadowsocks-2213750797
+  - US | shadowsocks-2205256191
+  - US | vless-2196135772
+  - US | vless-2181972864
+  - US | vless-2205497508
+  - US | shadowsocks-2174909840
+  - US | vless-2182420448
+  - US | vless-2176839722
+  - US | 🇺🇸US_374|5.3MB/s|K001-260618 [b2de528b4ce5]
+  - US | 🇺🇸US_1872|911KB/s|A004-260618 [67a4c4d48e8e]
+  - US | 🇺🇸US_1501|911KB/s|A004-260618 [e8b8a019f9c1]
+  - US | vless-2184939793
+  - US | vless-2181972862
+  - US | vmess-2183268810
+  - US | US 🇺🇸 | @Raydikalx | 177435
+  - US | 🇺🇸US_1754|977KB/s|A004-260618 [32f52b413284]
   - CA | CA 🇨🇦 | @Raydikalx | A27592
-  - US | vless-2175515893
-  - US | 🇺🇸US_396|864KB/s|M003-260806 [07eb8d13d94c]
-  - US | 🇺🇸US_1080|3.2MB/s|B004-260618 [2a5f07c99988]
-  - CA | 🇺🇸US_1113|879KB/s|B004-260618 [4ea8ad3cf2c1]
-  - US | 🇺🇸US_1144|683KB/s|B004-260618 [58161c395765]
-  - CA | 🇺🇸US_462|969KB/s|M003-260806 [6951d6d598e7]
-  - US | 🇺🇸US_2287|1.1MB/s|M003-260806 [0f47e511dfa4]
-  - 'US | 🇸🇬[www.v2nodes.com] trojan-SG-... #3'
-  - CA | 🇺🇸US_1243|1.4MB/s|M003-260806 [252a69286cfe]
-  - CA | 🇺🇸US_290|2.4MB/s|B004-260618 [29beb3adff43]
-  - US | 🇺🇸US_232|3.3MB/s|M003-260806 [719cf1bf1f78]
-  - CA | 🇺🇸US_244|1.0MB/s|M003-260806 [b01589a38cbc]
-  - US | 🇺🇸US_1165|3.4MB/s|B004-260618 [fd3c33a2bbf8]
-  - US | 🇺🇸US_2020|874KB/s|A004-260618 [2a73865c5b4f]
-  - CA | 🇺🇸US_2041|1.2MB/s|M003-260806 [026fd9fae7dd]
-  - US | 🇺🇸US_1133|2.5MB/s|B004-260618 [4688cf49025c]
-  - US | 🇺🇸US_308|687KB/s|M003-260806 [a6adb70225ba]
+  - CA | CA 🇨🇦 | @Raydikalx | 371439
+  - US | shadowsocks-2205942994
+  - US | 🇺🇸US_1753|1.3MB/s|A004-260618 [1fc9f5aff375]
+  - US | shadowsocks-2205943009
+  - US | 🇺🇸US_1949|1014KB/s|M003-260806 [c30670f65afc]
+  - CA | CA 🇨🇦 | @Raydikalx | 70DCF4
+  - CA | US 🇺🇸 | @Raydikalx | 49779E
+  - US | [748ms] 🇺🇸US_2012|930KB/s|B007-260618 [3101d7afb
+  - US | 🇺🇸US_273|1.3MB/s|A001-260618 [c5f091690c33]
+  - US | vless-2221095764
+  - US | vless-2192171181
+  - US | 🇺🇸US_1948|883KB/s|M003-260806 [9c1dc05a1bf3]
+  - US | shadowsocks-2219933984
+  - US | 🇺🇸US_478|1.4MB/s|A001-260618 [2fe9cf7624bc]
+  - US | 🇺🇸US_1504|933KB/s|A004-260618 [3d42f4df5819]
+  - US | vless-2187414092
+  - US | vless-2212542360
+  - US | shadowsocks-2213886456
+  - US | shadowsocks-2178648991
+  - US | 🇺🇸US_1502|1.2MB/s|A004-260618 [87afc450ae74]
+  - US | 🇺🇸US_1388|747KB/s|F003-260618 [4f6da8403665]
+  - US | 🇺🇸US_1440|722KB/s|M003-260806 [41d2061b7b0b]
+  - US | 🇺🇸US_1556|952KB/s|A004-260618 [ce9b5a53ada5]
+  - US | vless-2211063724
+  - US | vless-2183388560
+  - US | vless-2115983736
+  - US | 🇺🇸US_1938|741KB/s|M003-260806 [484160cea6ea]
+  - US | shadowsocks-2205942976
+  - US | 🇺🇸US_1606|1.2MB/s|A004-260618 [1814c54475d8]
+  - US | shadowsocks-2219168271
+  - US | vless-2178548757
+  - US | 🇺🇸US_1391|1.2MB/s|F003-260618 [7e6bb8e64d2a]
+  - US | 🇺🇸US_1887|1.2MB/s|M003-260806 [c164ea463303]
+  - US | shadowsocks-2175252815
+  - US | shadowsocks-2181825019
+  - US | shadowsocks-2179946337
+  - US | 🇺🇸US_1635|1.3MB/s|A004-260618 [691dc6ab8985]
+  - US | vless-2182421148
+  - US | 🇺🇸US_2016|1.2MB/s|M003-260806 [feef97e54218]
+  - US | shadowsocks-2213886461
+  - US | 🇺🇸US_1|6.6MB/s|K001-260618 [002f760ee26f]
+  - US | shadowsocks-2178649022
+  - US | 🇺🇸US_1719|1.1MB/s|A004-260618 [0d09c1a7f111]
+  - US | vless-2192590972
+  - US | 🇺🇸US_1382|868KB/s|F003-260618 [18af0800d9c0]
+  - US | 🇺🇸US_1563|1.2MB/s|M003-260806 [5e262202d4c8]
+  - US | 🇺🇸US_1046|862KB/s|A004-260618 [90a91bf36528]
+  - US | 🇺🇸US_1523|951KB/s|A004-260618 [7be203ad6fa2]
+  - US | shadowsocks-2175252786
+  - US | US 🇺🇸 | @Raydikalx | D2D56B
+  - US | vless-2181972898
+  - US | vmess-2210456540
+  - US | 🇺🇸US_1892|1.3MB/s|M003-260806 [c00fac07d5fd]
+  - US | 🇺🇸US_1562|1.2MB/s|M003-260806 [6a00523257f0]
+  - US | vless-2186803448
+  - US | 🇺🇸US_404|887KB/s|A004-260618 [ca93f89b2a65]
+  - US | shadowsocks-2178649098
+  - US | vless-2182283905
+  - US | vmess-2179945415
+  - US | 🇺🇸US_1802|818KB/s|A004-260618 [4c7cd8b551ec]
+  - US | 🇺🇸US_1637|834KB/s|A004-260618 [75af5d8e2bda]
+  - US | 🇺🇸US_940|963KB/s|B007-260618 [5e71ee29e143]
+  - US | 🇺🇸US_914|812KB/s|A004-260618 [7add6ea06fe9]
+  - GB | shadowsocks-2208014745
+  - GB | shadowsocks-2208015667
+  - GB | shadowsocks-2208014748
+  - GB | shadowsocks-2208264286
+  - US | 🇺🇸US_1698|1.2MB/s|A004-260618 [08e402884cd4]
+  - GB | shadowsocks-2208014750
+  - GB | shadowsocks-2208014749
+  - GB | shadowsocks-2208014751
+  - GB | shadowsocks-2208014741
+  - GB | shadowsocks-2208014743
+  - GB | shadowsocks-2208014744
+  - GB | shadowsocks-2208264287
+  - US | vless-2184795085
+  - US | vless-2115983729
+  - DE | shadowsocks-2206951418
+  - FR | DE 🇩🇪 | @Raydikalx | 806034
+  - US | vmess-2210456526
+  - US | vmess-2210456539
+  - US | shadowsocks-2178649149
+  - US | 🇺🇸US_924|1.0MB/s|A004-260618 [082c9276368e]
+  - GB | shadowsocks-2175423031
+  - GB | shadowsocks-2175423697
+  - GB | shadowsocks-2179486730
+  - GB | vmess-2210616726
+  - GB | vmess-2207506565
+  - US | vless-2207879757
+  - US | 🇺🇸US_338|687KB/s|B006-260618 [d59c320e892a]
+  - GB | vmess-2181958712
+  - GB | vmess-2185170112
+  - GB | vmess-2207506573
+  - GB | vless-2207880541
+  - GB | vless-2207880729
+  - GB | vless-2207880544
 rules:
 - MATCH,2 高速稳定

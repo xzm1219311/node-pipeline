@@ -557,50 +557,31 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
-  name: KR | vless-2221093764
+  flow: xtls-rprx-vision
+  name: HK | vless-2222821191
   network: tcp
   port: 443
   reality-opts:
-    public-key: cE6TcI1vtDNH8Qf1Q9bzS3oVb8NZpHcz7X7b9ltBExk
-    short-id: 17386762087dee01
-  server: 221.168.46.13
-  servername: www.cloudflare.com
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: c6b71ca78e0b8edf
+  server: 191.223.39.79
+  servername: www.17173.com
   tls: true
   type: vless
   udp: true
-  uuid: a7da2b6b-ae4b-4190-b01b-12595b399c1b
-- name: KZ | KZ 🇰🇿 | @Raydikalx | AF4C4B
+  uuid: a406f62a-d043-4660-8ea2-4501462e8032
+- name: IT | NL 🇳🇱 | @Raydikalx | 3D147C
   type: vless
-  server: 5.180.52.135
+  server: 82.24.154.23
   port: 443
-  uuid: b7ee2aa5-f439-4de9-8cda-17bf5c01155d
+  uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
   network: tcp
   tls: true
-  servername: kz1.yndx-game.com
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-- name: IL | DE 🇩🇪 | @Raydikalx | F37DDD
-  type: vless
-  server: c2a3fcg.de27.hopnode.icu
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  network: grpc
-  tls: true
-  servername: c2a3fcg.de27.hopnode.icu
+  servername: 4cbbbbt.nl28.hopnode.icu
   client-fingerprint: firefox
   reality-opts:
-    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
-    short-id: 54a479e84023e8c0
-  grpc-opts:
-    grpc-service-name: 7b9452553f64
-- name: HK | DE 🇩🇪 | @Raydikalx | B9D66C
-  type: vless
-  server: 179.69.116.216
-  port: 2083
-  uuid: f49f19c4-2c6c-42c7-8e28-89110daf3198
-  network: grpc
-  grpc-opts:
-    grpc-service-name: service-b8141146c0a9
+    public-key: udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ
+    short-id: fa70d1e471ada5da
 - name: FI | NL 🇳🇱 | @Raydikalx | 004B9D
   type: vless
   server: b4a5cag.al1.safetunn.shop
@@ -615,18 +596,17 @@ proxies:
     short-id: f1b47d22af96fe55
   grpc-opts:
     grpc-service-name: 03fb56bb7dc2
-- name: DE | NL 🇳🇱 | @Raydikalx | 458460
+- name: PL | DE 🇩🇪 | @Raydikalx | C2AEB3
   type: vless
-  server: node-nl.avara.fit
+  server: 135.126.85.18
   port: 443
-  uuid: fd8ddfc9-1106-4642-9b57-39cc0e0a0f64
-  network: tcp
+  uuid: e4fbe023-396f-4a12-aee7-7ebe84d7dac8
+  network: grpc
   tls: true
-  servername: node-nl.avara.fit
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: jtwwnj2p4FdgQmUliAwTBwG-4RMKTte75LSuVPVkxXQ
+  servername: quill-harbor.cdn.cachefleet.com
+  client-fingerprint: qq
+  grpc-opts:
+    grpc-service-name: 5562b356fd09309f
 - name: RU | FI 🇫🇮 | @Raydikalx | 8028FB
   type: vless
   server: cdn.dobrotogether.fun
@@ -640,6 +620,34 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.dobrotogether.fun
+- name: IT | NL 🇳🇱 | @Raydikalx | EDE582
+  type: vless
+  server: 82.24.154.5
+  port: 443
+  uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
+  network: tcp
+  tls: true
+  servername: 4cbbbbt.nl28.hopnode.icu
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ
+    short-id: fa70d1e471ada5da
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: RU | [1337ms] U⚪🏳️ukn[🎮🔍]_dokng.com_dee47700
+  network: ws
+  port: 443
+  server: cdn.playremote.stream
+  servername: cdn.playremote.stream
+  tls: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  ws-opts:
+    headers:
+      Host: cdn.playremote.stream
+    path: /session-ws
+  x-toolall-mihomo: true
 proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
@@ -694,12 +702,12 @@ proxy-groups:
   - GB | shadowsocks-2208264286
   - GB | shadowsocks-2208264287
   - GB | vmess-2210616726
-  - KR | vless-2221093764
-  - KZ | KZ 🇰🇿 | @Raydikalx | AF4C4B
-  - IL | DE 🇩🇪 | @Raydikalx | F37DDD
-  - HK | DE 🇩🇪 | @Raydikalx | B9D66C
+  - HK | vless-2222821191
+  - IT | NL 🇳🇱 | @Raydikalx | 3D147C
   - FI | NL 🇳🇱 | @Raydikalx | 004B9D
-  - DE | NL 🇳🇱 | @Raydikalx | 458460
+  - PL | DE 🇩🇪 | @Raydikalx | C2AEB3
   - RU | FI 🇫🇮 | @Raydikalx | 8028FB
+  - IT | NL 🇳🇱 | @Raydikalx | EDE582
+  - RU | [1337ms] U⚪🏳️ukn[🎮🔍]_dokng.com_dee47700
 rules:
 - MATCH,1B 其他国家家宽+原生
