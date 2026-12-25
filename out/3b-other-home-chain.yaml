@@ -1,21 +1,41 @@
 proxies:
-- name: US | 🇺🇸 United States 005
+- name: US | shadowsocks-2205942991
   type: ss
-  server: 216.106.176.197
+  server: 67.220.95.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - cipher: aes-256-gcm
-  name: US | shadowsocks-2179486685
+  name: US | shadowsocks-2175252747
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.86.135.112
+  server: 216.106.176.123
   type: ss
   udp: true
-- client-fingerprint: random
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2175252799
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 67.220.95.38
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2205942977
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 67.220.95.197
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2217883995
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.107.226.157
+  type: ss
+  udp: true
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: US | vless-2171701680
+  name: US | vless-2168967991
   network: tcp
   port: 443
   reality-opts:
@@ -27,54 +47,20 @@ proxies:
   type: vless
   udp: true
   uuid: cdb5ab76-8610-45d9-b22d-dbb351e2b135
-- name: US | [360ms] 🇺🇸US_482|1.2MB/s|A001-260618 [462d9837b9
-  cipher: aes-256-gcm
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2175252794
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 172.111.38.69
-  sub_tag: A001-260618
+  server: 23.154.136.167
   type: ss
   udp: true
-- name: US | 🇺🇸US_1404|1.1MB/s|F003-260618 [a6d5d6c8f68d]
-  type: vless
-  server: 172.111.38.129
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: US | [592ms] 🇺🇸US_768|894KB/s|F003-260618 [fc1fd4a29d
-  cipher: aes-256-gcm
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2174909831
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.86.135.96
-  sub_tag: F003-260618
+  server: 38.107.226.37
   type: ss
   udp: true
-- name: US | 🇺🇸US_822|830KB/s|A004-260618 [1c1c2fffbd4e]
-  type: vless
-  server: 172.111.38.60
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: US | shadowsocks-2186688380
-  type: ss
-  server: 23.154.136.13
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - cipher: aes-256-gcm
   name: VN | shadowsocks-2169848529
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -82,21 +68,6 @@ proxies:
   server: 123.31.38.177
   type: ss
   udp: true
-  dialer-proxy: FRONT
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: TR | vless-2169903545
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
-  server: 38.17.64.196
-  servername: 6eceedt.tr2.safetunn.shop
-  tls: true
-  type: vless
-  udp: true
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
   dialer-proxy: FRONT
 - client-fingerprint: random
   flow: xtls-rprx-vision
@@ -407,21 +378,6 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   dialer-proxy: FRONT
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: GB | vless-2187134713
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 87.82.61.124
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  dialer-proxy: FRONT
 - alterId: 0
   cipher: auto
   name: GB | vmess-2193746931
@@ -682,62 +638,31 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   dialer-proxy: FRONT
-- client-fingerprint: chrome
+- name: JP | JP 🇯🇵 | @Raydikalx | CC5C77
+  type: vless
+  server: jp10.mtf.llc
+  port: 443
+  uuid: 8d351be1-e2af-4d0d-84d2-0238b5c3382b
+  network: tcp
+  tls: true
+  servername: www.softbank.jp
   flow: xtls-rprx-vision
-  name: HK | vless-2222821191
-  network: tcp
-  port: 443
+  client-fingerprint: chrome
   reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: c6b71ca78e0b8edf
-  server: 191.223.39.79
-  servername: www.17173.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: a406f62a-d043-4660-8ea2-4501462e8032
+    public-key: xQ7dFzeZdkQcWLK9OOB-ukBxAyC188NknK2-V2aM0Ag
+    short-id: 0d05a12379880183
   dialer-proxy: FRONT
-- name: IT | NL 🇳🇱 | @Raydikalx | 3D147C
+- name: AT | AT 🇦🇹 | @Raydikalx | E7EDEB
   type: vless
-  server: 82.24.154.23
-  port: 443
-  uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
-  network: tcp
+  server: austria3.tofreedom.ru
+  port: 8443
+  uuid: 0cbc7167-5ac4-54f0-a4b9-f5c72dc77bc7
+  network: xhttp
   tls: true
-  servername: 4cbbbbt.nl28.hopnode.icu
+  servername: austria3.tofreedom.ru
   client-fingerprint: firefox
-  reality-opts:
-    public-key: udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ
-    short-id: fa70d1e471ada5da
   dialer-proxy: FRONT
-- name: FI | NL 🇳🇱 | @Raydikalx | 004B9D
-  type: vless
-  server: b4a5cag.al1.safetunn.shop
-  port: 443
-  uuid: fdd021cd-0d98-4fda-bcbd-3617f319c226
-  network: grpc
-  tls: true
-  servername: b4a5cag.al1.safetunn.shop
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: oeeTbPn9yls8qtMsABLLGk43DpeA9fr-9nx6OPdwi2c
-    short-id: f1b47d22af96fe55
-  grpc-opts:
-    grpc-service-name: 03fb56bb7dc2
-  dialer-proxy: FRONT
-- name: PL | DE 🇩🇪 | @Raydikalx | C2AEB3
-  type: vless
-  server: 135.126.85.18
-  port: 443
-  uuid: e4fbe023-396f-4a12-aee7-7ebe84d7dac8
-  network: grpc
-  tls: true
-  servername: quill-harbor.cdn.cachefleet.com
-  client-fingerprint: qq
-  grpc-opts:
-    grpc-service-name: 5562b356fd09309f
-  dialer-proxy: FRONT
-- name: RU | FI 🇫🇮 | @Raydikalx | 8028FB
+- name: RU | NL 🇳🇱 | @Raydikalx | 8028FB
   type: vless
   server: cdn.dobrotogether.fun
   port: 443
@@ -750,19 +675,6 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.dobrotogether.fun
-  dialer-proxy: FRONT
-- name: IT | NL 🇳🇱 | @Raydikalx | EDE582
-  type: vless
-  server: 82.24.154.5
-  port: 443
-  uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
-  network: tcp
-  tls: true
-  servername: 4cbbbbt.nl28.hopnode.icu
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ
-    short-id: fa70d1e471ada5da
   dialer-proxy: FRONT
 - alpn:
   - http/1.1
@@ -787,19 +699,18 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - US | 🇺🇸 United States 005
-  - US | shadowsocks-2179486685
-  - US | vless-2171701680
-  - US | [360ms] 🇺🇸US_482|1.2MB/s|A001-260618 [462d9837b9
-  - US | 🇺🇸US_1404|1.1MB/s|F003-260618 [a6d5d6c8f68d]
-  - US | [592ms] 🇺🇸US_768|894KB/s|F003-260618 [fc1fd4a29d
-  - US | 🇺🇸US_822|830KB/s|A004-260618 [1c1c2fffbd4e]
-  - US | shadowsocks-2186688380
+  - US | shadowsocks-2205942991
+  - US | shadowsocks-2175252747
+  - US | shadowsocks-2175252799
+  - US | shadowsocks-2205942977
+  - US | shadowsocks-2217883995
+  - US | vless-2168967991
+  - US | shadowsocks-2175252794
+  - US | shadowsocks-2174909831
 - name: 3B 其他家宽硬骨头(链式)
   type: select
   proxies:
   - VN | shadowsocks-2169848529
-  - TR | vless-2169903545
   - GB | vless-2172650360
   - GB | vless-2174437922
   - GB | vmess-2174518156
@@ -824,7 +735,6 @@ proxy-groups:
   - GB | vmess-2185170037
   - GB | vmess-2185170112
   - GB | vmess-2185170203
-  - GB | vless-2187134713
   - GB | vmess-2193746931
   - GB | vless-2193746942
   - GB | vless-2195380852
@@ -848,12 +758,9 @@ proxy-groups:
   - GB | shadowsocks-2208264286
   - GB | shadowsocks-2208264287
   - GB | vmess-2210616726
-  - HK | vless-2222821191
-  - IT | NL 🇳🇱 | @Raydikalx | 3D147C
-  - FI | NL 🇳🇱 | @Raydikalx | 004B9D
-  - PL | DE 🇩🇪 | @Raydikalx | C2AEB3
-  - RU | FI 🇫🇮 | @Raydikalx | 8028FB
-  - IT | NL 🇳🇱 | @Raydikalx | EDE582
+  - JP | JP 🇯🇵 | @Raydikalx | CC5C77
+  - AT | AT 🇦🇹 | @Raydikalx | E7EDEB
+  - RU | NL 🇳🇱 | @Raydikalx | 8028FB
   - RU | [1337ms] U⚪🏳️ukn[🎮🔍]_dokng.com_dee47700
 rules:
 - MATCH,3B 其他家宽硬骨头(链式)

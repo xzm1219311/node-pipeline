@@ -6,20 +6,6 @@ proxies:
   server: 123.31.38.177
   type: ss
   udp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: TR | vless-2169903545
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
-  server: 38.17.64.196
-  servername: 6eceedt.tr2.safetunn.shop
-  tls: true
-  type: vless
-  udp: true
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: GB | vless-2172650360
@@ -305,20 +291,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: GB | vless-2187134713
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 87.82.61.124
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
   name: GB | vmess-2193746931
@@ -556,58 +528,29 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
+- name: JP | JP 🇯🇵 | @Raydikalx | CC5C77
+  type: vless
+  server: jp10.mtf.llc
+  port: 443
+  uuid: 8d351be1-e2af-4d0d-84d2-0238b5c3382b
+  network: tcp
+  tls: true
+  servername: www.softbank.jp
   flow: xtls-rprx-vision
-  name: HK | vless-2222821191
-  network: tcp
-  port: 443
+  client-fingerprint: chrome
   reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: c6b71ca78e0b8edf
-  server: 191.223.39.79
-  servername: www.17173.com
-  tls: true
+    public-key: xQ7dFzeZdkQcWLK9OOB-ukBxAyC188NknK2-V2aM0Ag
+    short-id: 0d05a12379880183
+- name: AT | AT 🇦🇹 | @Raydikalx | E7EDEB
   type: vless
-  udp: true
-  uuid: a406f62a-d043-4660-8ea2-4501462e8032
-- name: IT | NL 🇳🇱 | @Raydikalx | 3D147C
-  type: vless
-  server: 82.24.154.23
-  port: 443
-  uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
-  network: tcp
+  server: austria3.tofreedom.ru
+  port: 8443
+  uuid: 0cbc7167-5ac4-54f0-a4b9-f5c72dc77bc7
+  network: xhttp
   tls: true
-  servername: 4cbbbbt.nl28.hopnode.icu
+  servername: austria3.tofreedom.ru
   client-fingerprint: firefox
-  reality-opts:
-    public-key: udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ
-    short-id: fa70d1e471ada5da
-- name: FI | NL 🇳🇱 | @Raydikalx | 004B9D
-  type: vless
-  server: b4a5cag.al1.safetunn.shop
-  port: 443
-  uuid: fdd021cd-0d98-4fda-bcbd-3617f319c226
-  network: grpc
-  tls: true
-  servername: b4a5cag.al1.safetunn.shop
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: oeeTbPn9yls8qtMsABLLGk43DpeA9fr-9nx6OPdwi2c
-    short-id: f1b47d22af96fe55
-  grpc-opts:
-    grpc-service-name: 03fb56bb7dc2
-- name: PL | DE 🇩🇪 | @Raydikalx | C2AEB3
-  type: vless
-  server: 135.126.85.18
-  port: 443
-  uuid: e4fbe023-396f-4a12-aee7-7ebe84d7dac8
-  network: grpc
-  tls: true
-  servername: quill-harbor.cdn.cachefleet.com
-  client-fingerprint: qq
-  grpc-opts:
-    grpc-service-name: 5562b356fd09309f
-- name: RU | FI 🇫🇮 | @Raydikalx | 8028FB
+- name: RU | NL 🇳🇱 | @Raydikalx | 8028FB
   type: vless
   server: cdn.dobrotogether.fun
   port: 443
@@ -620,18 +563,6 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.dobrotogether.fun
-- name: IT | NL 🇳🇱 | @Raydikalx | EDE582
-  type: vless
-  server: 82.24.154.5
-  port: 443
-  uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
-  network: tcp
-  tls: true
-  servername: 4cbbbbt.nl28.hopnode.icu
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ
-    short-id: fa70d1e471ada5da
 - alpn:
   - http/1.1
   client-fingerprint: chrome
@@ -653,7 +584,6 @@ proxy-groups:
   type: select
   proxies:
   - VN | shadowsocks-2169848529
-  - TR | vless-2169903545
   - GB | vless-2172650360
   - GB | vless-2174437922
   - GB | vmess-2174518156
@@ -678,7 +608,6 @@ proxy-groups:
   - GB | vmess-2185170037
   - GB | vmess-2185170112
   - GB | vmess-2185170203
-  - GB | vless-2187134713
   - GB | vmess-2193746931
   - GB | vless-2193746942
   - GB | vless-2195380852
@@ -702,12 +631,9 @@ proxy-groups:
   - GB | shadowsocks-2208264286
   - GB | shadowsocks-2208264287
   - GB | vmess-2210616726
-  - HK | vless-2222821191
-  - IT | NL 🇳🇱 | @Raydikalx | 3D147C
-  - FI | NL 🇳🇱 | @Raydikalx | 004B9D
-  - PL | DE 🇩🇪 | @Raydikalx | C2AEB3
-  - RU | FI 🇫🇮 | @Raydikalx | 8028FB
-  - IT | NL 🇳🇱 | @Raydikalx | EDE582
+  - JP | JP 🇯🇵 | @Raydikalx | CC5C77
+  - AT | AT 🇦🇹 | @Raydikalx | E7EDEB
+  - RU | NL 🇳🇱 | @Raydikalx | 8028FB
   - RU | [1337ms] U⚪🏳️ukn[🎮🔍]_dokng.com_dee47700
 rules:
 - MATCH,1B 其他国家家宽+原生
