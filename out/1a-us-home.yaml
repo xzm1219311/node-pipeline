@@ -27,7 +27,7 @@ proxies:
   type: vless
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-- name: US | vless-2136521324
+- name: US | vless-2135168959
   network: tcp
   port: 443
   server: 154.36.141.5
@@ -141,6 +141,14 @@ proxies:
   reality-opts:
     public-key: O8AF53e8IMV5TKnIzohgInkW5CD0bRCQnyXhmZUiJyk
     short-id: 4d74686c4207cc92
+- name: US | [2882ms] 🇺🇸US_1329|1.2MB/s|A004-260618 [5e40972e
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 140.150.199.42
+  sub_tag: A004-260618
+  type: ss
+  udp: true
 - name: US | 🇺🇸US_924|1.0MB/s|A004-260618 [082c9276368e]
   type: vless
   server: 82.148.230.249
@@ -154,6 +162,19 @@ proxies:
   reality-opts:
     public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
     short-id: ae003b493b7cb759
+- name: US | 🇺🇸US_861|592KB/s|M003-260806 [f8197646da6e]
+  type: vless
+  server: 142.214.215.218
+  port: 8443
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: adfstat.yandex.ru
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 - name: US | 🇺🇸US_1611|979KB/s|M003-260806 [06e5a631f1c1]
   type: ss
   server: 23.175.145.172
@@ -166,7 +187,7 @@ proxy-groups:
   proxies:
   - US | vless-2115983729
   - US | vless-2115983736
-  - US | vless-2136521324
+  - US | vless-2135168959
   - US | vmess-2193746956
   - US | vmess-2203622487
   - US | vless-2207352493
@@ -176,7 +197,9 @@ proxy-groups:
   - US | vmess-2210456539
   - US | vmess-2210456540
   - US | EE 🇪🇪 | @Raydikalx | 458846
+  - US | [2882ms] 🇺🇸US_1329|1.2MB/s|A004-260618 [5e40972e
   - US | 🇺🇸US_924|1.0MB/s|A004-260618 [082c9276368e]
+  - US | 🇺🇸US_861|592KB/s|M003-260806 [f8197646da6e]
   - US | 🇺🇸US_1611|979KB/s|M003-260806 [06e5a631f1c1]
 rules:
 - MATCH,1A 美国家宽+原生
