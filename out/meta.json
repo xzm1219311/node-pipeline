@@ -1,31 +1,31 @@
 {
- "updated_utc": "2026-12-27T15:04:33Z",
- "updated_cst": "2026-12-27 23:04 CST",
+ "updated_utc": "2026-12-27T21:04:30Z",
+ "updated_cst": "2026-12-28 05:04 CST",
  "mode": "verify",
  "chain_enabled": true,
  "verify_ran": true,
  "funnel": {
-  "raw": 26057,
+  "raw": 26032,
   "deduped": 4000,
-  "tcp_alive": 3830,
-  "verified_alive": 673,
-  "published_total": 820
+  "tcp_alive": 3828,
+  "verified_alive": 666,
+  "published_total": 803
  },
  "counts": {
-  "1a-us-home": 16,
-  "1b-other-home": 68,
-  "1c-dc": 202,
+  "1a-us-home": 11,
+  "1b-other-home": 66,
+  "1c-dc": 199,
   "1d-general": 300,
   "2-fast": 150,
-  "3a-us-home-chain": 16,
-  "3b-other-home-chain": 68
+  "3a-us-home-chain": 11,
+  "3b-other-home-chain": 66
  },
  "txt_skipped_no_uri": 0,
  "sources": [
   {
    "name": "Au1rxx-isp",
    "ok": true,
-   "parsed": 1744
+   "parsed": 1768
   },
   {
    "name": "OgdenThomas-us-resi",
@@ -40,17 +40,17 @@
   {
    "name": "0xRadikal-top100",
    "ok": true,
-   "parsed": 75
+   "parsed": 100
   },
   {
    "name": "Au1rxx-full",
    "ok": true,
-   "parsed": 1996
+   "parsed": 1995
   },
   {
    "name": "wzmwayne-aio",
    "ok": true,
-   "parsed": 3648
+   "parsed": 3460
   },
   {
    "name": "nodesradar",
@@ -75,17 +75,17 @@
   {
    "name": "igareck-vless-black",
    "ok": true,
-   "parsed": 393
+   "parsed": 402
   },
   {
    "name": "igareck-ss-black",
    "ok": true,
-   "parsed": 86
+   "parsed": 90
   },
   {
    "name": "goida-mirror-1",
    "ok": true,
-   "parsed": 7567
+   "parsed": 7669
   },
   {
    "name": "goida-mirror-7",
@@ -93,7 +93,7 @@
    "parsed": 640
   }
  ],
- "runtime_sec": 208,
+ "runtime_sec": 206,
  "notes": [
   "流水线运行在海外主机（Enzonic 免费服务器，美国节点）上：存活与延迟均为海外视角实测。",
   "国内直连可达性无法从海外实测，未做验证，请勿把本订阅当作已验证国内直连。",

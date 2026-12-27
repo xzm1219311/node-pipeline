@@ -15,47 +15,57 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: HK | vless-2237366152
+  network: raw
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 157.254.25.25
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - cipher: aes-256-gcm
-  name: US | shadowsocks-2175252744
+  name: US | shadowsocks-2185170060
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 172.111.38.161
+  server: 23.154.136.231
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2179486814
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 142.202.49.109
-  type: ss
-  udp: true
-- name: US | [401ms] 🇺🇸US_632|1.3MB/s|A004-260618 [42e73a84a6
+- name: US | [301ms] 🇺🇸US_1318|763KB/s|A004-260618 [f9ab72e70
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.107.226.37
+  server: 172.111.38.130
   sub_tag: A004-260618
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2186688380
+- name: US | [301ms] 🇺🇸US_155|1.2MB/s|A004-260618 [1c80f77f83
+  cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 23.154.136.13
+  server: 23.154.136.130
+  sub_tag: A004-260618
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2181824999
+- name: US | [305ms] 🇺🇸US_630|1.2MB/s|A004-260618 [fbd42f8d4d
+  cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 172.111.38.129
+  server: 216.106.176.109
+  sub_tag: A004-260618
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2175252774
+- name: US | [295ms] 🇺🇸US_1303|939KB/s|A004-260618 [8a40380f1
+  cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 172.111.38.143
+  server: 23.154.136.117
+  sub_tag: A004-260618
   type: ss
   udp: true
 - client-fingerprint: safari
@@ -180,75 +190,27 @@ proxies:
   udp: true
   uuid: 63638584-4792-444d-9ead-685b554a43b7
   dialer-proxy: FRONT
-- name: US | US 🇺🇸 | @Raydikalx | 7C5E74
+- name: US | EE 🇪🇪 | @Raydikalx | 458846
   type: vless
-  server: 0592efg.us8.h1clayd.click
+  server: 84.75.64.193
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  network: grpc
-  tls: true
-  servername: 0592efg.us8.h1clayd.click
-  client-fingerprint: edge
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  grpc-opts:
-    grpc-service-name: 99f2107b03f8
-  dialer-proxy: FRONT
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2205943001
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 109.104.152.86
-  type: ss
-  udp: true
-  dialer-proxy: FRONT
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2178649079
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 140.150.199.42
-  type: ss
-  udp: true
-  dialer-proxy: FRONT
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2205942990
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 109.104.152.96
-  type: ss
-  udp: true
-  dialer-proxy: FRONT
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2213750797
-  password: m13uRzJs5YfZXFkaPTuxYdI8Ee+4nvvg
-  port: 8443
-  server: 16.8.9.3
-  type: ss
-  udp: true
-  dialer-proxy: FRONT
-- name: US | 🇺🇸US_763|1.1MB/s|F003-260618 [e595831314a3]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.175.145.150
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-  dialer-proxy: FRONT
-- name: US | 🇺🇸US_825|954KB/s|A004-260618 [7e8ee5732853]
-  type: vless
-  server: 142.214.215.218
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
   network: tcp
   tls: true
-  servername: cloudflare.com
+  servername: 652d3et.ee5.h1clayd.shop
   flow: xtls-rprx-vision
-  client-fingerprint: random
+  client-fingerprint: firefox
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
+    public-key: O8AF53e8IMV5TKnIzohgInkW5CD0bRCQnyXhmZUiJyk
+    short-id: 4d74686c4207cc92
+  dialer-proxy: FRONT
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2205943009
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 140.150.199.26
+  type: ss
+  udp: true
   dialer-proxy: FRONT
 proxy-groups:
 - name: FRONT
@@ -258,12 +220,12 @@ proxy-groups:
   proxies:
   - HK | 🇺🇸US_20|1.6MB/s
   - HK | 🇭🇰 香港 | HKG 2
-  - US | shadowsocks-2175252744
-  - US | shadowsocks-2179486814
-  - US | [401ms] 🇺🇸US_632|1.3MB/s|A004-260618 [42e73a84a6
-  - US | shadowsocks-2186688380
-  - US | shadowsocks-2181824999
-  - US | shadowsocks-2175252774
+  - HK | vless-2237366152
+  - US | shadowsocks-2185170060
+  - US | [301ms] 🇺🇸US_1318|763KB/s|A004-260618 [f9ab72e70
+  - US | [301ms] 🇺🇸US_155|1.2MB/s|A004-260618 [1c80f77f83
+  - US | [305ms] 🇺🇸US_630|1.2MB/s|A004-260618 [fbd42f8d4d
+  - US | [295ms] 🇺🇸US_1303|939KB/s|A004-260618 [8a40380f1
 - name: 3A 美国家宽硬骨头(链式)
   type: select
   proxies:
@@ -276,12 +238,7 @@ proxy-groups:
   - US | vless-2207670799
   - US | shadowsocks-2233462806
   - US | vless-2233474130
-  - US | US 🇺🇸 | @Raydikalx | 7C5E74
-  - US | shadowsocks-2205943001
-  - US | shadowsocks-2178649079
-  - US | shadowsocks-2205942990
-  - US | shadowsocks-2213750797
-  - US | 🇺🇸US_763|1.1MB/s|F003-260618 [e595831314a3]
-  - US | 🇺🇸US_825|954KB/s|A004-260618 [7e8ee5732853]
+  - US | EE 🇪🇪 | @Raydikalx | 458846
+  - US | shadowsocks-2205943009
 rules:
 - MATCH,3A 美国家宽硬骨头(链式)
