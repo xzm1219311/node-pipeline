@@ -163,6 +163,81 @@ proxies:
     short-id: bd8f712209a9c283
   grpc-opts:
     grpc-service-name: 99f2107b03f8
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2205943009
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 140.150.199.26
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2178649079
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 140.150.199.42
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2169848517
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 109.104.152.88
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: US | shadowsocks-2205942982
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 109.104.152.98
+  type: ss
+  udp: true
+- name: US | 🇺🇸US_763|1.1MB/s|F003-260618 [e595831314a3]
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.175.145.150
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- name: US | 🇺🇸US_924|1.0MB/s|A004-260618 [082c9276368e]
+  type: vless
+  server: 82.148.230.249
+  port: 443
+  uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
+  network: raw
+  tls: true
+  servername: www.apple.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
+    short-id: ae003b493b7cb759
+- name: US | 🇺🇸US_825|954KB/s|A004-260618 [7e8ee5732853]
+  type: vless
+  server: 142.214.215.218
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US | 🇺🇸US_861|592KB/s|M003-260806 [f8197646da6e]
+  type: vless
+  server: 142.214.215.218
+  port: 8443
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: adfstat.yandex.ru
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 proxy-groups:
 - name: 1A 美国家宽+原生
   type: select
@@ -181,5 +256,13 @@ proxy-groups:
   - US | shadowsocks-2233462806
   - US | vless-2233474130
   - US | US 🇺🇸 | @Raydikalx | 7C5E74
+  - US | shadowsocks-2205943009
+  - US | shadowsocks-2178649079
+  - US | shadowsocks-2169848517
+  - US | shadowsocks-2205942982
+  - US | 🇺🇸US_763|1.1MB/s|F003-260618 [e595831314a3]
+  - US | 🇺🇸US_924|1.0MB/s|A004-260618 [082c9276368e]
+  - US | 🇺🇸US_825|954KB/s|A004-260618 [7e8ee5732853]
+  - US | 🇺🇸US_861|592KB/s|M003-260806 [f8197646da6e]
 rules:
 - MATCH,1A 美国家宽+原生

@@ -624,6 +624,18 @@ proxies:
   type: vless
   udp: true
   uuid: 4be71a5d-e218-4eff-9c03-314744957519
+- alterId: 0
+  cipher: auto
+  name: GB | vmess-2238582566
+  network: tcp
+  port: 11371
+  server: 87.82.61.105
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: TH | TH 🇹🇭 | @Raydikalx | AF18D9
   type: vless
   server: 103.27.202.82
@@ -637,6 +649,18 @@ proxies:
   reality-opts:
     public-key: TIr-8ozyw0MyUFRLDa24E7suZGRpATO3wLyHcH-avEw
     short-id: 4cb9141a44121f49
+- name: IL | PL 🇵🇱 | @Raydikalx | 055CD3
+  type: vless
+  server: 109.66.98.170
+  port: 443
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  network: tcp
+  tls: true
+  servername: 6bab49t.pl4.fernpath.top
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
+    short-id: 3fa7061ba75a8305
 - name: SA | SA 🇸🇦 | @Raydikalx | 6B9AC0
   type: vless
   server: 130.94.57.31
@@ -650,18 +674,49 @@ proxies:
   reality-opts:
     public-key: c3LqBd6Y42puabvL9Q3IPxGSwhxUke-Mmn9VqlN3ZSc
     short-id: e268aaad66c7383e
-- name: IL | PL 🇵🇱 | @Raydikalx | 055CD3
+- name: IL | PL 🇵🇱 | @Raydikalx | 76CAC3
   type: vless
-  server: 109.66.98.170
+  server: 109.66.98.207
   port: 443
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
-  network: tcp
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  network: grpc
   tls: true
-  servername: 6bab49t.pl4.fernpath.top
+  servername: dc56f0g.pl6.hopnode.icu
   client-fingerprint: firefox
   reality-opts:
-    public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
-    short-id: 3fa7061ba75a8305
+    public-key: TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E
+    short-id: 943707aa6d8f9300
+  grpc-opts:
+    grpc-service-name: f285e2f0f29d
+- name: HK | 🇺🇸US_20|1.6MB/s
+  type: ss
+  server: 157.254.25.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: HK | 🇭🇰 香港 | HKG 2
+  type: vmess
+  server: 157.254.25.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: MX | 🇲🇽MX_8|1.0MB/s|A001-260618 [b7415edb484e]
+  type: vless
+  server: 151.242.20.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
@@ -721,8 +776,13 @@ proxy-groups:
   - HK | vless-2235854856
   - PT | vless-2235854876
   - TR | vless-2236290250
+  - GB | vmess-2238582566
   - TH | TH 🇹🇭 | @Raydikalx | AF18D9
-  - SA | SA 🇸🇦 | @Raydikalx | 6B9AC0
   - IL | PL 🇵🇱 | @Raydikalx | 055CD3
+  - SA | SA 🇸🇦 | @Raydikalx | 6B9AC0
+  - IL | PL 🇵🇱 | @Raydikalx | 76CAC3
+  - HK | 🇺🇸US_20|1.6MB/s
+  - HK | 🇭🇰 香港 | HKG 2
+  - MX | 🇲🇽MX_8|1.0MB/s|A001-260618 [b7415edb484e]
 rules:
 - MATCH,1B 其他国家家宽+原生
