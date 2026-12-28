@@ -544,13 +544,6 @@ proxies:
   server: 87.82.61.81
   type: ss
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: TR | shadowsocks-2209581485
-  password: H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA
-  port: 4050
-  server: 206.1.96.242
-  type: ss
-  udp: true
 - alterId: 0
   cipher: auto
   name: GB | vmess-2210616726
@@ -643,19 +636,29 @@ proxies:
   type: vless
   udp: true
   uuid: 4be71a5d-e218-4eff-9c03-314744957519
-- name: SE | AE 🇦🇪 | @Raydikalx | 0E73E2
-  type: vless
-  server: 157.22.19.8
-  port: 8443
-  uuid: b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c
-  network: grpc
-  tls: true
-  servername: res.cdn.office.net
-  client-fingerprint: firefox
+- alterId: 0
+  cipher: auto
+  name: DE | vmess-2245828558
+  network: tcp
+  port: 47810
+  server: 61.28.172.162
+  type: vmess
+  udp: true
+  uuid: de90d806-05d1-46a0-aa83-0aaf53bcca97
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: TR | vless-2246745626
+  network: tcp
+  port: 443
   reality-opts:
-    public-key: WtLZK1KyhSpI3K-R4M3sLAHWPOgGPMgkL6RneL0OfCY
-  grpc-opts:
-    grpc-service-name: TunService
+    public-key: vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI
+    short-id: ''
+  server: 206.1.98.213
+  servername: tr01.importmsk.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4be71a5d-e218-4eff-9c03-314744957519
 - name: PL | PL 🇵🇱 | @Raydikalx | 2C1403
   type: vless
   server: 91.108.249.147
@@ -669,51 +672,126 @@ proxies:
   reality-opts:
     public-key: rK1-GO3M7h-87QfV7vTL8RrlyAH9YJbYQgAx-czi-gs
     short-id: 4cc13b9ea2272f0e
-- name: DE | DE 🇩🇪 | @Raydikalx | 40DC2A
+- name: HK | HK 🇭🇰 | @Raydikalx | 41F631
+  type: vmess
+  server: 103.225.22.54
+  port: 56780
+  uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
+  alterId: 0
+  cipher: auto
+  network: ws
+  servername: www.bing.com
+  ws-opts:
+    path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
+    headers:
+      Host: www.bing.com
+- name: RU | FI 🇫🇮 | @Raydikalx | CEB563
   type: vless
-  server: de2.lalibobi.online
+  server: claude.prem-ai.shop
   port: 443
-  uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
-  network: tcp
+  uuid: 3825dcb0-bc7e-4c8a-832e-b6d74c98e219
+  network: ws
   tls: true
-  servername: rheinmode.rtxownerez.com
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
-    short-id: 569eb4ca6edbd45f
-- name: TH | TH 🇹🇭 | @Raydikalx | AF18D9
+  servername: claude.prem-ai.shop
+  client-fingerprint: chrome
+  ws-opts:
+    path: /gateway/v1/ws/0b9a45f442be0384dc7d896585f0f588
+    headers:
+      Host: claude.prem-ai.shop
+- name: RU | DE 🇩🇪 | @Raydikalx | 8028FB
   type: vless
-  server: 103.27.202.82
+  server: cdn.dobrotogether.fun
   port: 443
-  uuid: b44f9be6-c8e0-4cc9-8d5e-b63976d16e22
+  uuid: 00000000-0000-0001-0000-000000000000
+  network: ws
+  tls: true
+  servername: cdn.dobrotogether.fun
+  client-fingerprint: chrome
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.dobrotogether.fun
+- name: TW | TW 🇹🇼 | @Raydikalx | 8D9A17
+  type: vless
+  server: 130.94.36.68
+  port: 443
+  uuid: 1e95ba10-cae4-4ecc-b8c9-f170fb71e401
   network: tcp
   tls: true
   servername: www.ubuntu.com
   flow: xtls-rprx-vision
   client-fingerprint: chrome
   reality-opts:
-    public-key: TIr-8ozyw0MyUFRLDa24E7suZGRpATO3wLyHcH-avEw
-    short-id: 4cb9141a44121f49
-- name: HK | 🇺🇸US_20|1.6MB/s
-  type: ss
-  server: 157.254.25.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: HK | 🇭🇰 香港 | HKG 2
-  type: vmess
-  server: 157.254.25.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+    public-key: G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs
+    short-id: 5d8f27f6f68c50ed
+- name: IT | FI 🇫🇮 | @Raydikalx | 47B0A7
+  type: vless
+  server: 82.24.154.48
+  port: 443
+  uuid: add05ce6-327b-49b5-82bd-afb237489d8d
   network: tcp
   tls: true
-  servername: xmfhlpy.com
+  servername: 0fae36t.fi6.kettlemoor.icu
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: OE7t-Vk4zbpHvDl_wLxrdPXKklJlqijiznx01wHdGCo
+    short-id: 7ee3ff432097d589
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: HK | vless-2236318453
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 157.254.25.25
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: RU | [1430ms] U⚪🏳️ukn[🎮🔍]_dokng.com_dee47700
+  network: ws
+  port: 443
+  server: cdn.playremote.stream
+  servername: cdn.playremote.stream
+  tls: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  ws-opts:
+    headers:
+      Host: cdn.playremote.stream
+    path: /session-ws
+  x-toolall-mihomo: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: RU | [2595ms] C🟠🇫🇮hos[🤖💬🔮🧩]_dokng.com_52cbc07a
+  network: ws
+  port: 443
+  server: hub.victoriamet.net
+  servername: hub.victoriamet.net
+  tls: true
+  type: vless
+  uuid: 3825dcb0-bc7e-4c8a-832e-b6d74c98e219
+  ws-opts:
+    headers:
+      Host: hub.victoriamet.net
+    path: /gateway/v1/ws/0b9a45f442be0384dc7d896585f0f588
+  x-toolall-mihomo: true
 - name: HK | 🇺🇸 US美国(mibei77.com 米贝节点分享)
   type: ss
   server: 157.254.25.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 'HK | 🇺🇸 US美国(mibei77.com 米贝节点分享) #2'
+  type: ss
+  server: 157.254.25.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -770,7 +848,6 @@ proxy-groups:
   - GB | shadowsocks-2208015667
   - GB | shadowsocks-2208264286
   - GB | shadowsocks-2208264287
-  - TR | shadowsocks-2209581485
   - GB | vmess-2210616726
   - KR | vless-2233831614
   - GB | vmess-2234104022
@@ -778,12 +855,18 @@ proxy-groups:
   - TR | vless-2236290250
   - GB | vmess-2238582566
   - TR | vless-2240058320
-  - SE | AE 🇦🇪 | @Raydikalx | 0E73E2
+  - DE | vmess-2245828558
+  - TR | vless-2246745626
   - PL | PL 🇵🇱 | @Raydikalx | 2C1403
-  - DE | DE 🇩🇪 | @Raydikalx | 40DC2A
-  - TH | TH 🇹🇭 | @Raydikalx | AF18D9
-  - HK | 🇺🇸US_20|1.6MB/s
-  - HK | 🇭🇰 香港 | HKG 2
+  - HK | HK 🇭🇰 | @Raydikalx | 41F631
+  - RU | FI 🇫🇮 | @Raydikalx | CEB563
+  - RU | DE 🇩🇪 | @Raydikalx | 8028FB
+  - TW | TW 🇹🇼 | @Raydikalx | 8D9A17
+  - IT | FI 🇫🇮 | @Raydikalx | 47B0A7
+  - HK | vless-2236318453
+  - RU | [1430ms] U⚪🏳️ukn[🎮🔍]_dokng.com_dee47700
+  - RU | [2595ms] C🟠🇫🇮hos[🤖💬🔮🧩]_dokng.com_52cbc07a
   - HK | 🇺🇸 US美国(mibei77.com 米贝节点分享)
+  - 'HK | 🇺🇸 US美国(mibei77.com 米贝节点分享) #2'
 rules:
 - MATCH,1B 其他国家家宽+原生

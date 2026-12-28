@@ -112,6 +112,20 @@ proxies:
   type: vless
   udp: true
   uuid: 63638584-4792-444d-9ead-685b554a43b7
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: US | vless-2247617854
+  network: tcp
+  port: 34247
+  reality-opts:
+    public-key: PDKDqD2oqZ_gMG2ax4oBDyTkLx3JlZLaEG3MThTYeQI
+    short-id: f5
+  server: 216.36.83.191
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f3ebaaa2-fe29-4b87-9672-07aa9a2af78e
 - name: US | EE 🇪🇪 | @Raydikalx | 458846
   type: vless
   server: 84.75.64.193
@@ -125,7 +139,7 @@ proxies:
   reality-opts:
     public-key: O8AF53e8IMV5TKnIzohgInkW5CD0bRCQnyXhmZUiJyk
     short-id: 4d74686c4207cc92
-- name: US | [670ms] 🇺🇸US_763|1.1MB/s|F003-260618 [e595831314
+- name: US | [661ms] 🇺🇸US_763|1.1MB/s|F003-260618 [e595831314
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -133,6 +147,19 @@ proxies:
   sub_tag: F003-260618
   type: ss
   udp: true
+- name: US | 🇺🇸US_825|954KB/s|A004-260618 [7e8ee5732853]
+  type: vless
+  server: 142.214.215.218
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 proxy-groups:
 - name: 1A 美国家宽+原生
   type: select
@@ -146,7 +173,9 @@ proxy-groups:
   - US | vless-2207670799
   - US | shadowsocks-2233462806
   - US | vless-2233474130
+  - US | vless-2247617854
   - US | EE 🇪🇪 | @Raydikalx | 458846
-  - US | [670ms] 🇺🇸US_763|1.1MB/s|F003-260618 [e595831314
+  - US | [661ms] 🇺🇸US_763|1.1MB/s|F003-260618 [e595831314
+  - US | 🇺🇸US_825|954KB/s|A004-260618 [7e8ee5732853]
 rules:
 - MATCH,1A 美国家宽+原生
