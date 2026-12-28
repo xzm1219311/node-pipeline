@@ -5,6 +5,12 @@ proxies:
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: HK | 🇺🇸 US美国(mibei77.com 米贝节点分享)
+  type: ss
+  server: 157.254.25.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: HK | 🇭🇰 香港 | HKG 2
   type: vmess
   server: 157.254.25.8
@@ -15,57 +21,53 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: HK | vless-2237366152
-  network: raw
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 157.254.25.25
-  servername: cloudflare.com
+- name: SG | 🇺🇸US_313|891KB/s|M003-260806 [8e5e379c346a]
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 43.174.195.1
+  sub_tag: M003-260806
   tls: true
   type: vless
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2185170060
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.154.136.231
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: v1n3.11676767.xyz
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/37.0.2062.120 Safari/537.36
+    path: /go.php/products
+  xudp: true
+  packet-encoding: xudp
+  servername: v1n3.11676767.xyz
+- name: US | shadowsocks-2232644984
   type: ss
-  udp: true
-- name: US | [301ms] 🇺🇸US_1318|763KB/s|A004-260618 [f9ab72e70
+  server: 216.106.176.28
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US | [4706ms] 🇺🇸US_1576|1.2MB/s|P002-260618 [6314d4ac
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 172.111.38.130
-  sub_tag: A004-260618
+  server: 23.154.136.113
+  sub_tag: P002-260618
   type: ss
   udp: true
-- name: US | [301ms] 🇺🇸US_155|1.2MB/s|A004-260618 [1c80f77f83
+- name: US | [202ms] 🇺🇸US_1721|874KB/s|B007-260618 [494325c62
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 23.154.136.130
-  sub_tag: A004-260618
+  server: 38.86.135.35
+  sub_tag: B007-260618
   type: ss
   udp: true
-- name: US | [305ms] 🇺🇸US_630|1.2MB/s|A004-260618 [fbd42f8d4d
+- name: US | 🇺🇸US_776|886KB/s|F003-260618 [35b6d0afb2ad]
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 216.106.176.109
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: US | [295ms] 🇺🇸US_1303|939KB/s|A004-260618 [8a40380f1
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.154.136.117
-  sub_tag: A004-260618
+  server: 38.107.226.124
+  sub_tag: F003-260618
   type: ss
   udp: true
 - client-fingerprint: safari
@@ -204,11 +206,12 @@ proxies:
     public-key: O8AF53e8IMV5TKnIzohgInkW5CD0bRCQnyXhmZUiJyk
     short-id: 4d74686c4207cc92
   dialer-proxy: FRONT
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2205943009
+- name: US | [670ms] 🇺🇸US_763|1.1MB/s|F003-260618 [e595831314
+  cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 140.150.199.26
+  server: 23.175.145.150
+  sub_tag: F003-260618
   type: ss
   udp: true
   dialer-proxy: FRONT
@@ -219,13 +222,13 @@ proxy-groups:
   interval: 300
   proxies:
   - HK | 🇺🇸US_20|1.6MB/s
+  - HK | 🇺🇸 US美国(mibei77.com 米贝节点分享)
   - HK | 🇭🇰 香港 | HKG 2
-  - HK | vless-2237366152
-  - US | shadowsocks-2185170060
-  - US | [301ms] 🇺🇸US_1318|763KB/s|A004-260618 [f9ab72e70
-  - US | [301ms] 🇺🇸US_155|1.2MB/s|A004-260618 [1c80f77f83
-  - US | [305ms] 🇺🇸US_630|1.2MB/s|A004-260618 [fbd42f8d4d
-  - US | [295ms] 🇺🇸US_1303|939KB/s|A004-260618 [8a40380f1
+  - SG | 🇺🇸US_313|891KB/s|M003-260806 [8e5e379c346a]
+  - US | shadowsocks-2232644984
+  - US | [4706ms] 🇺🇸US_1576|1.2MB/s|P002-260618 [6314d4ac
+  - US | [202ms] 🇺🇸US_1721|874KB/s|B007-260618 [494325c62
+  - US | 🇺🇸US_776|886KB/s|F003-260618 [35b6d0afb2ad]
 - name: 3A 美国家宽硬骨头(链式)
   type: select
   proxies:
@@ -239,6 +242,6 @@ proxy-groups:
   - US | shadowsocks-2233462806
   - US | vless-2233474130
   - US | EE 🇪🇪 | @Raydikalx | 458846
-  - US | shadowsocks-2205943009
+  - US | [670ms] 🇺🇸US_763|1.1MB/s|F003-260618 [e595831314
 rules:
 - MATCH,3A 美国家宽硬骨头(链式)

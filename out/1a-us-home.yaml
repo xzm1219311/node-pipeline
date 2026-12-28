@@ -125,11 +125,12 @@ proxies:
   reality-opts:
     public-key: O8AF53e8IMV5TKnIzohgInkW5CD0bRCQnyXhmZUiJyk
     short-id: 4d74686c4207cc92
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2205943009
+- name: US | [670ms] 🇺🇸US_763|1.1MB/s|F003-260618 [e595831314
+  cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 140.150.199.26
+  server: 23.175.145.150
+  sub_tag: F003-260618
   type: ss
   udp: true
 proxy-groups:
@@ -146,6 +147,6 @@ proxy-groups:
   - US | shadowsocks-2233462806
   - US | vless-2233474130
   - US | EE 🇪🇪 | @Raydikalx | 458846
-  - US | shadowsocks-2205943009
+  - US | [670ms] 🇺🇸US_763|1.1MB/s|F003-260618 [e595831314
 rules:
 - MATCH,1A 美国家宽+原生
