@@ -544,6 +544,13 @@ proxies:
   server: 87.82.61.81
   type: ss
   udp: true
+- cipher: chacha20-ietf-poly1305
+  name: TR | shadowsocks-2209581485
+  password: H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA
+  port: 4050
+  server: 206.1.96.242
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
   name: GB | vmess-2210616726
@@ -621,9 +628,22 @@ proxies:
     path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
     headers:
       Host: www.bing.com
-- name: DE | DE 🇩🇪 | @Raydikalx | 40DC2A
+- name: HK | HK 🇭🇰 | @Raydikalx | A6A37E
   type: vless
-  server: de2.lalibobi.online
+  server: 213.110.70.181
+  port: 443
+  uuid: a43d2226-c682-4bd5-a23b-45af981ee9d4
+  network: tcp
+  tls: true
+  servername: addons.mozilla.org
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: zyEPy9K43T5moVytmxh3ecUXkfZ9tEmM6xNEMMPe8XQ
+    short-id: 3f5079f57e81ab41
+- name: DE | DE 🇩🇪 | @Raydikalx | 8F64DE
+  type: vless
+  server: 157.173.16.220
   port: 443
   uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
   network: tcp
@@ -634,6 +654,18 @@ proxies:
   reality-opts:
     public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
     short-id: 569eb4ca6edbd45f
+- name: HK | HK 🇭🇰 | @Raydikalx | 75BFA2
+  type: vless
+  server: 202.85.53.7
+  port: 48826
+  uuid: c190fa36-269d-4de8-9a34-79125242f061
+  network: ws
+  servername: 202.85.53.7
+  client-fingerprint: chrome
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: 202.85.53.7
 - name: TW | TW 🇹🇼 | @Raydikalx | 8D9A17
   type: vless
   server: 130.94.36.68
@@ -647,6 +679,19 @@ proxies:
   reality-opts:
     public-key: G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs
     short-id: 5d8f27f6f68c50ed
+- name: RU | DE 🇩🇪 | @Raydikalx | 8028FB
+  type: vless
+  server: cdn.dobrotogether.fun
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  network: ws
+  tls: true
+  servername: cdn.dobrotogether.fun
+  client-fingerprint: chrome
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.dobrotogether.fun
 - cipher: aes-256-gcm
   name: HK | shadowsocks-2241549823
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -668,22 +713,6 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: RU | [1430ms] U⚪🏳️ukn[🎮🔍]_dokng.com_dee47700
-  network: ws
-  port: 443
-  server: cdn.playremote.stream
-  servername: cdn.playremote.stream
-  tls: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  ws-opts:
-    headers:
-      Host: cdn.playremote.stream
-    path: /session-ws
-  x-toolall-mihomo: true
 - name: HK | 🇺🇸 US美国(mibei77.com 米贝节点分享)
   type: ss
   server: 157.254.25.18
@@ -749,17 +778,20 @@ proxy-groups:
   - GB | shadowsocks-2208015667
   - GB | shadowsocks-2208264286
   - GB | shadowsocks-2208264287
+  - TR | shadowsocks-2209581485
   - GB | vmess-2210616726
   - KR | vless-2233831614
   - GB | vmess-2234104022
   - PT | vless-2235854876
   - GB | vmess-2238582566
   - HK | HK 🇭🇰 | @Raydikalx | 41F631
-  - DE | DE 🇩🇪 | @Raydikalx | 40DC2A
+  - HK | HK 🇭🇰 | @Raydikalx | A6A37E
+  - DE | DE 🇩🇪 | @Raydikalx | 8F64DE
+  - HK | HK 🇭🇰 | @Raydikalx | 75BFA2
   - TW | TW 🇹🇼 | @Raydikalx | 8D9A17
+  - RU | DE 🇩🇪 | @Raydikalx | 8028FB
   - HK | shadowsocks-2241549823
   - HK | vless-2236318453
-  - RU | [1430ms] U⚪🏳️ukn[🎮🔍]_dokng.com_dee47700
   - HK | 🇺🇸 US美国(mibei77.com 米贝节点分享)
   - 'HK | 🇺🇸 US美国(mibei77.com 米贝节点分享) #2'
 rules:

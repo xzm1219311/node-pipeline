@@ -1,24 +1,24 @@
 {
- "updated_utc": "2026-12-28T15:04:35Z",
- "updated_cst": "2026-12-28 23:04 CST",
+ "updated_utc": "2026-12-28T21:04:35Z",
+ "updated_cst": "2026-12-29 05:04 CST",
  "mode": "verify",
  "chain_enabled": true,
  "verify_ran": true,
  "funnel": {
-  "raw": 26855,
+  "raw": 26829,
   "deduped": 4000,
-  "tcp_alive": 3821,
-  "verified_alive": 615,
-  "published_total": 799
+  "tcp_alive": 3822,
+  "verified_alive": 644,
+  "published_total": 809
  },
  "counts": {
-  "1a-us-home": 17,
-  "1b-other-home": 62,
-  "1c-dc": 191,
+  "1a-us-home": 16,
+  "1b-other-home": 65,
+  "1c-dc": 197,
   "1d-general": 300,
   "2-fast": 150,
-  "3a-us-home-chain": 17,
-  "3b-other-home-chain": 62
+  "3a-us-home-chain": 16,
+  "3b-other-home-chain": 65
  },
  "txt_skipped_no_uri": 0,
  "sources": [
@@ -50,7 +50,7 @@
   {
    "name": "wzmwayne-aio",
    "ok": true,
-   "parsed": 3465
+   "parsed": 3648
   },
   {
    "name": "nodesradar",
@@ -75,12 +75,12 @@
   {
    "name": "igareck-vless-black",
    "ok": true,
-   "parsed": 402
+   "parsed": 220
   },
   {
    "name": "igareck-ss-black",
    "ok": true,
-   "parsed": 104
+   "parsed": 77
   },
   {
    "name": "goida-mirror-1",

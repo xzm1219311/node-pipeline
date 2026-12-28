@@ -33,32 +33,39 @@ proxies:
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - cipher: aes-256-gcm
-  name: US | shadowsocks-2175252753
+  name: US | shadowsocks-2181825016
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 172.111.38.114
+  server: 172.111.38.206
   type: ss
   udp: true
-- name: US | [1210ms] 🇺🇸US_630|1.2MB/s|A004-260618 [fbd42f8d4
+- name: US | [148ms] 🇺🇸US_155|1.2MB/s|A004-260618 [1c80f77f83
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 216.106.176.109
+  server: 23.154.136.130
   sub_tag: A004-260618
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2179486814
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 142.202.49.109
-  type: ss
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: US | vless-2228231765
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 216.106.176.109
+  servername: cloudflare.com
+  tls: true
+  type: vless
   udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - cipher: aes-256-gcm
-  name: US | shadowsocks-2175252718
+  name: US | shadowsocks-2179486751
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 23.154.136.42
+  server: 172.111.38.130
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -655,6 +662,14 @@ proxies:
   type: ss
   udp: true
   dialer-proxy: FRONT
+- cipher: chacha20-ietf-poly1305
+  name: TR | shadowsocks-2209581485
+  password: H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA
+  port: 4050
+  server: 206.1.96.242
+  type: ss
+  udp: true
+  dialer-proxy: FRONT
 - alterId: 0
   cipher: auto
   name: GB | vmess-2210616726
@@ -738,9 +753,23 @@ proxies:
     headers:
       Host: www.bing.com
   dialer-proxy: FRONT
-- name: DE | DE 🇩🇪 | @Raydikalx | 40DC2A
+- name: HK | HK 🇭🇰 | @Raydikalx | A6A37E
   type: vless
-  server: de2.lalibobi.online
+  server: 213.110.70.181
+  port: 443
+  uuid: a43d2226-c682-4bd5-a23b-45af981ee9d4
+  network: tcp
+  tls: true
+  servername: addons.mozilla.org
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: zyEPy9K43T5moVytmxh3ecUXkfZ9tEmM6xNEMMPe8XQ
+    short-id: 3f5079f57e81ab41
+  dialer-proxy: FRONT
+- name: DE | DE 🇩🇪 | @Raydikalx | 8F64DE
+  type: vless
+  server: 157.173.16.220
   port: 443
   uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
   network: tcp
@@ -751,6 +780,19 @@ proxies:
   reality-opts:
     public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
     short-id: 569eb4ca6edbd45f
+  dialer-proxy: FRONT
+- name: HK | HK 🇭🇰 | @Raydikalx | 75BFA2
+  type: vless
+  server: 202.85.53.7
+  port: 48826
+  uuid: c190fa36-269d-4de8-9a34-79125242f061
+  network: ws
+  servername: 202.85.53.7
+  client-fingerprint: chrome
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: 202.85.53.7
   dialer-proxy: FRONT
 - name: TW | TW 🇹🇼 | @Raydikalx | 8D9A17
   type: vless
@@ -765,6 +807,20 @@ proxies:
   reality-opts:
     public-key: G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs
     short-id: 5d8f27f6f68c50ed
+  dialer-proxy: FRONT
+- name: RU | DE 🇩🇪 | @Raydikalx | 8028FB
+  type: vless
+  server: cdn.dobrotogether.fun
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  network: ws
+  tls: true
+  servername: cdn.dobrotogether.fun
+  client-fingerprint: chrome
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.dobrotogether.fun
   dialer-proxy: FRONT
 - cipher: aes-256-gcm
   name: 'HK | shadowsocks-2241549823 #2'
@@ -786,23 +842,6 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  dialer-proxy: FRONT
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: RU | [1430ms] U⚪🏳️ukn[🎮🔍]_dokng.com_dee47700
-  network: ws
-  port: 443
-  server: cdn.playremote.stream
-  servername: cdn.playremote.stream
-  tls: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  ws-opts:
-    headers:
-      Host: cdn.playremote.stream
-    path: /session-ws
-  x-toolall-mihomo: true
   dialer-proxy: FRONT
 - name: 'HK | 🇺🇸 US美国(mibei77.com 米贝节点分享) #3'
   type: ss
@@ -828,10 +867,10 @@ proxy-groups:
   - 'HK | 🇺🇸 US美国(mibei77.com 米贝节点分享) #2'
   - HK | shadowsocks-2241549823
   - HK | vless-2236318453
-  - US | shadowsocks-2175252753
-  - US | [1210ms] 🇺🇸US_630|1.2MB/s|A004-260618 [fbd42f8d4
-  - US | shadowsocks-2179486814
-  - US | shadowsocks-2175252718
+  - US | shadowsocks-2181825016
+  - US | [148ms] 🇺🇸US_155|1.2MB/s|A004-260618 [1c80f77f83
+  - US | vless-2228231765
+  - US | shadowsocks-2179486751
 - name: 3B 其他家宽硬骨头(链式)
   type: select
   proxies:
@@ -884,17 +923,20 @@ proxy-groups:
   - GB | shadowsocks-2208015667
   - GB | shadowsocks-2208264286
   - GB | shadowsocks-2208264287
+  - TR | shadowsocks-2209581485
   - GB | vmess-2210616726
   - KR | vless-2233831614
   - GB | vmess-2234104022
   - PT | vless-2235854876
   - GB | vmess-2238582566
   - HK | HK 🇭🇰 | @Raydikalx | 41F631
-  - DE | DE 🇩🇪 | @Raydikalx | 40DC2A
+  - HK | HK 🇭🇰 | @Raydikalx | A6A37E
+  - DE | DE 🇩🇪 | @Raydikalx | 8F64DE
+  - HK | HK 🇭🇰 | @Raydikalx | 75BFA2
   - TW | TW 🇹🇼 | @Raydikalx | 8D9A17
+  - RU | DE 🇩🇪 | @Raydikalx | 8028FB
   - 'HK | shadowsocks-2241549823 #2'
   - 'HK | vless-2236318453 #2'
-  - RU | [1430ms] U⚪🏳️ukn[🎮🔍]_dokng.com_dee47700
   - 'HK | 🇺🇸 US美国(mibei77.com 米贝节点分享) #3'
   - 'HK | 🇺🇸 US美国(mibei77.com 米贝节点分享) #4'
 rules:
