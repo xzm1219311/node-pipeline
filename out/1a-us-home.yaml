@@ -122,19 +122,42 @@ proxies:
   type: vless
   udp: true
   uuid: 63638584-4792-444d-9ead-685b554a43b7
-- name: US | US 🇺🇸 | @Raydikalx | D747C8
+- name: US | PL 🇵🇱 | @Raydikalx | C92CF9
   type: vless
-  server: 38.65.92.161
-  port: 22707
-  uuid: 469739d2-5bac-4955-86b2-08d48b810441
+  server: 84.75.64.238
+  port: 443
+  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
+  network: xhttp
+  tls: true
+  servername: ad9b92x.pl4.fernpath.top
+  client-fingerprint: random
+  reality-opts:
+    public-key: U4KImCJ38rfcb5KnL4dTGstVuAtXcfek2SoMUn6mmyU
+    short-id: dfc038354e83b80e
+- name: US | US 🇺🇸 | @Raydikalx | B2DCED
+  type: vless
+  server: 04535dt.us8.h1clayd.click
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   network: tcp
   tls: true
-  servername: apple.com
-  flow: xtls-rprx-vision
+  servername: 04535dt.us8.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY
+    short-id: ba2a3dce62b99092
+- name: US | NG 🇳🇬 | @Raydikalx | 5430EB
+  type: vless
+  server: b99f90x.es2.hopnode.icu
+  port: 443
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  network: xhttp
+  tls: true
+  servername: b99f90x.es2.hopnode.icu
   client-fingerprint: chrome
   reality-opts:
-    public-key: R_CCwN5zf2CiYJ3QvrysK8eukBNiRTTpbzw-KzPYAE4
-    short-id: 2bec4cf2
+    public-key: tr6X8GNw07O9IWZDjEMbpAtZADdxINCV4R_cQe2BlGQ
+    short-id: dcbb9788acdda38b
 - cipher: aes-256-gcm
   name: US | shadowsocks-2178649001
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -142,29 +165,30 @@ proxies:
   server: 140.150.199.18
   type: ss
   udp: true
-- name: US | 🇺🇸US_1704|1.2MB/s|A004-260618 [00212c77f2b7]
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 1270
-  server: 140.150.199.50
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
-- name: US | 🇺🇸US_449|1.2MB/s|C001-260618 [eee0eb0be59d]
+- name: US | [605ms] 🇺🇸US_763|1.1MB/s|F003-260618 [e595831314
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 142.214.215.218
-  sub_tag: C001-260618
+  server: 23.175.145.150
+  sub_tag: F003-260618
   type: ss
   udp: true
+- name: US | 🇺🇸 United States 09
+  type: ss
+  server: 140.150.199.26
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 'US | 🇺🇸 美国 | USA #7'
+  type: vless
+  server: 95.181.173.109
+  port: 443
+  uuid: 9a0080f8-1ee8-4dac-2cbd-7e9e0441a5bd
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
 - name: US | 🇺🇸US_924|1.0MB/s|A004-260618 [082c9276368e]
   type: vless
   server: 82.148.230.249
@@ -192,10 +216,13 @@ proxy-groups:
   - US | vless-2207670799
   - US | shadowsocks-2233462806
   - US | vless-2233474130
-  - US | US 🇺🇸 | @Raydikalx | D747C8
+  - US | PL 🇵🇱 | @Raydikalx | C92CF9
+  - US | US 🇺🇸 | @Raydikalx | B2DCED
+  - US | NG 🇳🇬 | @Raydikalx | 5430EB
   - US | shadowsocks-2178649001
-  - US | 🇺🇸US_1704|1.2MB/s|A004-260618 [00212c77f2b7]
-  - US | 🇺🇸US_449|1.2MB/s|C001-260618 [eee0eb0be59d]
+  - US | [605ms] 🇺🇸US_763|1.1MB/s|F003-260618 [e595831314
+  - US | 🇺🇸 United States 09
+  - 'US | 🇺🇸 美国 | USA #7'
   - US | 🇺🇸US_924|1.0MB/s|A004-260618 [082c9276368e]
 rules:
 - MATCH,1A 美国家宽+原生
