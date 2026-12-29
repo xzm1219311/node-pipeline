@@ -1,16 +1,4 @@
 proxies:
-- name: HK | 🇺🇸 US美国(mibei77.com 米贝节点分享)
-  type: ss
-  server: 157.254.25.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 'HK | 🇺🇸 US美国(mibei77.com 米贝节点分享) #2'
-  type: ss
-  server: 157.254.25.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - cipher: aes-256-gcm
   name: HK | shadowsocks-2241549823
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -18,6 +6,38 @@ proxies:
   server: 157.254.25.27
   type: ss
   udp: true
+- name: HK | 🇺🇸 US美国(mibei77.com 米贝节点分享)
+  type: ss
+  server: 157.254.25.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: HK | 🇭🇰 香港 | HKG 2
+  type: vmess
+  server: 157.254.25.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: HK | 🇭🇰 香港 | HKG 4
+  type: vmess
+  server: 157.254.25.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 'HK | 🇺🇸 US美国(mibei77.com 米贝节点分享) #2'
+  type: ss
+  server: 157.254.25.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: HK | vless-2236318453
@@ -32,40 +52,30 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2181825016
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.38.206
-  type: ss
-  udp: true
-- name: US | [148ms] 🇺🇸US_155|1.2MB/s|A004-260618 [1c80f77f83
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.154.136.130
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: US | vless-2228231765
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 216.106.176.109
-  servername: cloudflare.com
+- name: SG | [1119ms] 🇺🇸US_313|891KB/s|M003-260806 [8e5e379c3
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 43.174.195.1
+  sub_tag: M003-260806
   tls: true
   type: vless
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: v1n3.11676767.xyz
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/37.0.2062.120 Safari/537.36
+    path: /go.php/products
+  xudp: true
+  packet-encoding: xudp
+  servername: v1n3.11676767.xyz
 - cipher: aes-256-gcm
-  name: US | shadowsocks-2179486751
+  name: US | shadowsocks-2175252774
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 172.111.38.130
+  server: 172.111.38.143
   type: ss
   udp: true
 - client-fingerprint: safari
@@ -97,17 +107,6 @@ proxies:
   type: vless
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-  dialer-proxy: FRONT
-- name: US | vless-2135168959
-  network: tcp
-  port: 443
-  server: 154.36.141.5
-  servername: tt.hysenvedio.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
   dialer-proxy: FRONT
 - alterId: 0
   cipher: auto
@@ -230,21 +229,6 @@ proxies:
     public-key: R_CCwN5zf2CiYJ3QvrysK8eukBNiRTTpbzw-KzPYAE4
     short-id: 2bec4cf2
   dialer-proxy: FRONT
-- name: US | US 🇺🇸 | @Raydikalx | 7C5E74
-  type: vless
-  server: 0592efg.us8.h1clayd.click
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  network: grpc
-  tls: true
-  servername: 0592efg.us8.h1clayd.click
-  client-fingerprint: edge
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  grpc-opts:
-    grpc-service-name: 99f2107b03f8
-  dialer-proxy: FRONT
 - cipher: aes-256-gcm
   name: US | shadowsocks-2178649001
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -253,12 +237,23 @@ proxies:
   type: ss
   udp: true
   dialer-proxy: FRONT
-- name: US | [626ms] 🇺🇸US_763|1.1MB/s|F003-260618 [e595831314
+- name: US | US 🇺🇸 | @Raydikalx | 8E3B98
+  type: vmess
+  server: 140.150.199.50
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+  dialer-proxy: FRONT
+- name: US | 🇺🇸US_449|1.2MB/s|C001-260618 [eee0eb0be59d]
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 23.175.145.150
-  sub_tag: F003-260618
+  server: 142.214.215.218
+  sub_tag: C001-260618
   type: ss
   udp: true
   dialer-proxy: FRONT
@@ -276,26 +271,39 @@ proxies:
     public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
     short-id: ae003b493b7cb759
   dialer-proxy: FRONT
+- name: US | 🇺🇸US_861|592KB/s|M003-260806 [f8197646da6e]
+  type: vless
+  server: 142.214.215.218
+  port: 8443
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: adfstat.yandex.ru
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  dialer-proxy: FRONT
 proxy-groups:
 - name: FRONT
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - HK | 🇺🇸 US美国(mibei77.com 米贝节点分享)
-  - 'HK | 🇺🇸 US美国(mibei77.com 米贝节点分享) #2'
   - HK | shadowsocks-2241549823
+  - HK | 🇺🇸 US美国(mibei77.com 米贝节点分享)
+  - HK | 🇭🇰 香港 | HKG 2
+  - HK | 🇭🇰 香港 | HKG 4
+  - 'HK | 🇺🇸 US美国(mibei77.com 米贝节点分享) #2'
   - HK | vless-2236318453
-  - US | shadowsocks-2181825016
-  - US | [148ms] 🇺🇸US_155|1.2MB/s|A004-260618 [1c80f77f83
-  - US | vless-2228231765
-  - US | shadowsocks-2179486751
+  - SG | [1119ms] 🇺🇸US_313|891KB/s|M003-260806 [8e5e379c3
+  - US | shadowsocks-2175252774
 - name: 3A 美国家宽硬骨头(链式)
   type: select
   proxies:
   - US | vless-2115983729
   - US | vless-2115983736
-  - US | vless-2135168959
   - US | vmess-2193746956
   - US | vmess-2203622487
   - US | vless-2207352493
@@ -305,9 +313,10 @@ proxy-groups:
   - US | vless-2233474130
   - US | vless-2247617854
   - US | US 🇺🇸 | @Raydikalx | D747C8
-  - US | US 🇺🇸 | @Raydikalx | 7C5E74
   - US | shadowsocks-2178649001
-  - US | [626ms] 🇺🇸US_763|1.1MB/s|F003-260618 [e595831314
+  - US | US 🇺🇸 | @Raydikalx | 8E3B98
+  - US | 🇺🇸US_449|1.2MB/s|C001-260618 [eee0eb0be59d]
   - US | 🇺🇸US_924|1.0MB/s|A004-260618 [082c9276368e]
+  - US | 🇺🇸US_861|592KB/s|M003-260806 [f8197646da6e]
 rules:
 - MATCH,3A 美国家宽硬骨头(链式)

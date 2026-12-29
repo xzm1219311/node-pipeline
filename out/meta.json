@@ -1,24 +1,24 @@
 {
- "updated_utc": "2026-12-28T21:04:35Z",
- "updated_cst": "2026-12-29 05:04 CST",
+ "updated_utc": "2026-12-29T03:04:33Z",
+ "updated_cst": "2026-12-29 11:04 CST",
  "mode": "verify",
  "chain_enabled": true,
  "verify_ran": true,
  "funnel": {
-  "raw": 26829,
+  "raw": 27352,
   "deduped": 4000,
-  "tcp_alive": 3822,
-  "verified_alive": 644,
-  "published_total": 809
+  "tcp_alive": 3820,
+  "verified_alive": 872,
+  "published_total": 922
  },
  "counts": {
   "1a-us-home": 16,
-  "1b-other-home": 65,
-  "1c-dc": 197,
+  "1b-other-home": 70,
+  "1c-dc": 300,
   "1d-general": 300,
   "2-fast": 150,
   "3a-us-home-chain": 16,
-  "3b-other-home-chain": 65
+  "3b-other-home-chain": 70
  },
  "txt_skipped_no_uri": 0,
  "sources": [
@@ -50,7 +50,7 @@
   {
    "name": "wzmwayne-aio",
    "ok": true,
-   "parsed": 3648
+   "parsed": 3963
   },
   {
    "name": "nodesradar",
@@ -60,7 +60,7 @@
   {
    "name": "node-sub-zixf",
    "ok": true,
-   "parsed": 1594
+   "parsed": 1615
   },
   {
    "name": "Barabama-clash",
@@ -75,12 +75,12 @@
   {
    "name": "igareck-vless-black",
    "ok": true,
-   "parsed": 220
+   "parsed": 256
   },
   {
    "name": "igareck-ss-black",
    "ok": true,
-   "parsed": 77
+   "parsed": 228
   },
   {
    "name": "goida-mirror-1",
@@ -93,7 +93,7 @@
    "parsed": 640
   }
  ],
- "runtime_sec": 210,
+ "runtime_sec": 209,
  "notes": [
   "流水线运行在海外主机（Enzonic 免费服务器，美国节点）上：存活与延迟均为海外视角实测。",
   "国内直连可达性无法从海外实测，未做验证，请勿把本订阅当作已验证国内直连。",
