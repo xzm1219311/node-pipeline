@@ -13,6 +13,30 @@ proxies:
   type: vless
   udp: true
   uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: US | vless-2115983736
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
+    short-id: 472c65f5eb2cec18
+  server: 38.125.120.177
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
+- name: US | vless-2135168959
+  network: tcp
+  port: 443
+  server: 154.36.141.5
+  servername: tt.hysenvedio.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
 - alterId: 0
   cipher: auto
   name: US | vmess-2193746956
@@ -112,6 +136,19 @@ proxies:
     short-id: bd8f712209a9c283
   grpc-opts:
     grpc-service-name: 99f2107b03f8
+- name: US | NG 🇳🇬 | @Raydikalx | 181CB0
+  type: vless
+  server: 84.75.64.134
+  port: 443
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  network: tcp
+  tls: true
+  servername: da1c91t.es2.hopnode.icu
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
+    short-id: 495b02e4ce9bacd3
 - cipher: aes-256-gcm
   name: US | shadowsocks-2178649001
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -119,7 +156,7 @@ proxies:
   server: 140.150.199.18
   type: ss
   udp: true
-- name: US | [677ms] 🇺🇸US_763|1.1MB/s|F003-260618 [e595831314
+- name: US | [617ms] 🇺🇸US_472|1.1MB/s|F003-260618 [e595831314
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -127,11 +164,11 @@ proxies:
   sub_tag: F003-260618
   type: ss
   udp: true
-- name: US | 🇺🇸US_2038|1.4MB/s|A004-260618 [4070582f3f6e]
+- name: US | [2984ms] 🇺🇸US_771|1.3MB/s|A004-260618 [5e40972e0
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 109.104.152.123
+  server: 140.150.199.42
   sub_tag: A004-260618
   type: ss
   udp: true
@@ -140,6 +177,8 @@ proxy-groups:
   type: select
   proxies:
   - US | vless-2115983729
+  - US | vless-2115983736
+  - US | vless-2135168959
   - US | vmess-2193746956
   - US | vmess-2203622487
   - US | vless-2207352493
@@ -148,8 +187,9 @@ proxy-groups:
   - US | shadowsocks-2233462806
   - US | vless-2233474130
   - US | US 🇺🇸 | @Raydikalx | 7C5E74
+  - US | NG 🇳🇬 | @Raydikalx | 181CB0
   - US | shadowsocks-2178649001
-  - US | [677ms] 🇺🇸US_763|1.1MB/s|F003-260618 [e595831314
-  - US | 🇺🇸US_2038|1.4MB/s|A004-260618 [4070582f3f6e]
+  - US | [617ms] 🇺🇸US_472|1.1MB/s|F003-260618 [e595831314
+  - US | [2984ms] 🇺🇸US_771|1.3MB/s|A004-260618 [5e40972e0
 rules:
 - MATCH,1A 美国家宽+原生

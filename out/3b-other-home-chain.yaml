@@ -1,20 +1,4 @@
 proxies:
-- cipher: aes-256-gcm
-  name: HK | shadowsocks-2241549823
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 157.254.25.27
-  type: ss
-  udp: true
-- type: ss
-  name: HK | US美国(mibei77.com 米贝节点分享) (36)
-  server: 157.254.25.9
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: HK | vless-2236318453
@@ -29,8 +13,15 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- cipher: aes-256-gcm
+  name: HK | shadowsocks-2241549823
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 157.254.25.27
+  type: ss
+  udp: true
 - type: ss
-  name: HK | US美国(mibei77.com 米贝节点分享) (41)
+  name: HK | [766ms] US美国(mibei77.com 米贝节点分享) (41)
   server: 157.254.25.18
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -38,14 +29,15 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- cipher: aes-256-gcm
-  name: US | shadowsocks-2175252718
+- name: HK | [593ms] 🇺🇸US_3066|1.2MB/s|S001-260618 [0b04d8c4c
+  cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 23.154.136.42
+  server: 157.254.25.9
+  sub_tag: S001-260618
   type: ss
   udp: true
-- name: US | 🇺🇸US_1284|1.2MB/s|A004-260618 [04d0266d90c3]
+- name: US | [228ms] 🇺🇸US_1284|1.2MB/s|A004-260618 [04d0266d9
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -54,17 +46,25 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: US | shadowsocks-2178649045
+  name: US | shadowsocks-2179486814
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 142.202.49.106
+  server: 142.202.49.109
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: US | shadowsocks-2181825016
+  name: US | shadowsocks-2175252718
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 172.111.38.206
+  server: 23.154.136.42
+  type: ss
+  udp: true
+- name: US | [148ms] 🇺🇸US_1205|887KB/s|A004-260618 [6474bf43d
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.111.38.157
+  sub_tag: A004-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -730,7 +730,32 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   dialer-proxy: FRONT
-- name: RU | DE 🇩🇪 | @Raydikalx | 49F93B
+- name: HK | HK 🇭🇰 | @Raydikalx | A6B275
+  type: vless
+  server: 202.85.53.7
+  port: 48826
+  uuid: c190fa36-269d-4de8-9a34-79125242f061
+  network: ws
+  ws-opts:
+    path: /?ed
+    headers:
+      Host: 202.85.53.7
+  dialer-proxy: FRONT
+- name: PH | PH 🇵🇭 | @Raydikalx | A22D04
+  type: vless
+  server: 149.104.109.145
+  port: 443
+  uuid: a9604957-abf4-477a-8fa9-626e56b42713
+  network: tcp
+  tls: true
+  servername: www.ubuntu.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: fQKnKAFfRGtJlV9bZZ7sSs_Lsy6npGuk-5tLmmOZKmo
+    short-id: a3425860ed43dd7d
+  dialer-proxy: FRONT
+- name: RU | FI 🇫🇮 | @Raydikalx | D4CD11
   type: vless
   server: 95.129.236.176
   port: 443
@@ -743,20 +768,6 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.playremote.stream
-  dialer-proxy: FRONT
-- name: RU | FI 🇫🇮 | @Raydikalx | 8028FB
-  type: vless
-  server: cdn.dobrotogether.fun
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  network: ws
-  tls: true
-  servername: cdn.dobrotogether.fun
-  client-fingerprint: chrome
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.dobrotogether.fun
   dialer-proxy: FRONT
 - cipher: aes-256-gcm
   name: 'HK | shadowsocks-2241549823 #2'
@@ -779,35 +790,17 @@ proxies:
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   dialer-proxy: FRONT
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: RU | [1272ms] U⚪🏳️ukn[🎮🔍]_dokng.com_dee47700
-  network: ws
-  port: 443
-  server: cdn.playremote.stream
-  servername: cdn.playremote.stream
-  tls: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  ws-opts:
-    headers:
-      Host: cdn.playremote.stream
-    path: /session-ws
-  x-toolall-mihomo: true
-  dialer-proxy: FRONT
-- type: ss
-  name: 'HK | US美国(mibei77.com 米贝节点分享) (36) #2'
-  server: 157.254.25.9
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 'HK | [593ms] 🇺🇸US_3066|1.2MB/s|S001-260618 [0b04d8c4c #2'
   cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 157.254.25.9
+  sub_tag: S001-260618
+  type: ss
   udp: true
-  tls: false
-  skip-cert-verify: false
   dialer-proxy: FRONT
 - type: ss
-  name: 'HK | US美国(mibei77.com 米贝节点分享) (41) #2'
+  name: 'HK | [766ms] US美国(mibei77.com 米贝节点分享) (41) #2'
   server: 157.254.25.18
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -822,14 +815,14 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - HK | shadowsocks-2241549823
-  - HK | US美国(mibei77.com 米贝节点分享) (36)
   - HK | vless-2236318453
-  - HK | US美国(mibei77.com 米贝节点分享) (41)
+  - HK | shadowsocks-2241549823
+  - HK | [766ms] US美国(mibei77.com 米贝节点分享) (41)
+  - HK | [593ms] 🇺🇸US_3066|1.2MB/s|S001-260618 [0b04d8c4c
+  - US | [228ms] 🇺🇸US_1284|1.2MB/s|A004-260618 [04d0266d9
+  - US | shadowsocks-2179486814
   - US | shadowsocks-2175252718
-  - US | 🇺🇸US_1284|1.2MB/s|A004-260618 [04d0266d90c3]
-  - US | shadowsocks-2178649045
-  - US | shadowsocks-2181825016
+  - US | [148ms] 🇺🇸US_1205|887KB/s|A004-260618 [6474bf43d
 - name: 3B 其他家宽硬骨头(链式)
   type: select
   proxies:
@@ -887,12 +880,12 @@ proxy-groups:
   - GB | vmess-2234104022
   - PT | vless-2235854876
   - GB | vmess-2238582566
-  - RU | DE 🇩🇪 | @Raydikalx | 49F93B
-  - RU | FI 🇫🇮 | @Raydikalx | 8028FB
+  - HK | HK 🇭🇰 | @Raydikalx | A6B275
+  - PH | PH 🇵🇭 | @Raydikalx | A22D04
+  - RU | FI 🇫🇮 | @Raydikalx | D4CD11
   - 'HK | shadowsocks-2241549823 #2'
   - 'HK | vless-2236318453 #2'
-  - RU | [1272ms] U⚪🏳️ukn[🎮🔍]_dokng.com_dee47700
-  - 'HK | US美国(mibei77.com 米贝节点分享) (36) #2'
-  - 'HK | US美国(mibei77.com 米贝节点分享) (41) #2'
+  - 'HK | [593ms] 🇺🇸US_3066|1.2MB/s|S001-260618 [0b04d8c4c #2'
+  - 'HK | [766ms] US美国(mibei77.com 米贝节点分享) (41) #2'
 rules:
 - MATCH,3B 其他家宽硬骨头(链式)
