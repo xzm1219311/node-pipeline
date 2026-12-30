@@ -1,24 +1,24 @@
 {
- "updated_utc": "2026-12-30T09:04:32Z",
- "updated_cst": "2026-12-30 17:04 CST",
+ "updated_utc": "2026-12-30T15:04:33Z",
+ "updated_cst": "2026-12-30 23:04 CST",
  "mode": "verify",
  "chain_enabled": true,
  "verify_ran": true,
  "funnel": {
-  "raw": 26944,
+  "raw": 27791,
   "deduped": 4000,
-  "tcp_alive": 3779,
-  "verified_alive": 610,
-  "published_total": 774
+  "tcp_alive": 3726,
+  "verified_alive": 738,
+  "published_total": 833
  },
  "counts": {
-  "1a-us-home": 13,
-  "1b-other-home": 58,
-  "1c-dc": 182,
+  "1a-us-home": 12,
+  "1b-other-home": 61,
+  "1c-dc": 237,
   "1d-general": 300,
   "2-fast": 150,
-  "3a-us-home-chain": 13,
-  "3b-other-home-chain": 58
+  "3a-us-home-chain": 12,
+  "3b-other-home-chain": 61
  },
  "txt_skipped_no_uri": 0,
  "sources": [
@@ -65,22 +65,22 @@
   {
    "name": "Barabama-clash",
    "ok": true,
-   "parsed": 2931
+   "parsed": 4047
   },
   {
    "name": "Barabama-merged",
    "ok": true,
-   "parsed": 5386
+   "parsed": 5248
   },
   {
    "name": "igareck-vless-black",
    "ok": true,
-   "parsed": 274
+   "parsed": 153
   },
   {
    "name": "igareck-ss-black",
    "ok": true,
-   "parsed": 145
+   "parsed": 135
   },
   {
    "name": "goida-mirror-1",

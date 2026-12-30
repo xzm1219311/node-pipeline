@@ -608,7 +608,7 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: RU | NL 🇳🇱 | @Raydikalx | 49F93B
+- name: RU | DE 🇩🇪 | @Raydikalx | 49F93B
   type: vless
   server: 95.129.236.176
   port: 443
@@ -621,6 +621,19 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.playremote.stream
+- name: RU | FI 🇫🇮 | @Raydikalx | 8028FB
+  type: vless
+  server: cdn.dobrotogether.fun
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  network: ws
+  tls: true
+  servername: cdn.dobrotogether.fun
+  client-fingerprint: chrome
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.dobrotogether.fun
 - cipher: aes-256-gcm
   name: HK | shadowsocks-2241549823
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -658,6 +671,24 @@ proxies:
       Host: cdn.playremote.stream
     path: /session-ws
   x-toolall-mihomo: true
+- type: ss
+  name: HK | US美国(mibei77.com 米贝节点分享) (36)
+  server: 157.254.25.9
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: HK | US美国(mibei77.com 米贝节点分享) (41)
+  server: 157.254.25.18
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
 proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
@@ -716,9 +747,12 @@ proxy-groups:
   - GB | vmess-2234104022
   - PT | vless-2235854876
   - GB | vmess-2238582566
-  - RU | NL 🇳🇱 | @Raydikalx | 49F93B
+  - RU | DE 🇩🇪 | @Raydikalx | 49F93B
+  - RU | FI 🇫🇮 | @Raydikalx | 8028FB
   - HK | shadowsocks-2241549823
   - HK | vless-2236318453
   - RU | [1272ms] U⚪🏳️ukn[🎮🔍]_dokng.com_dee47700
+  - HK | US美国(mibei77.com 米贝节点分享) (36)
+  - HK | US美国(mibei77.com 米贝节点分享) (41)
 rules:
 - MATCH,1B 其他国家家宽+原生

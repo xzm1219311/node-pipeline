@@ -13,20 +13,6 @@ proxies:
   type: vless
   udp: true
   uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: US | vless-2115983736
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
-    short-id: 472c65f5eb2cec18
-  server: 38.125.120.177
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
 - alterId: 0
   cipher: auto
   name: US | vmess-2193746956
@@ -141,25 +127,19 @@ proxies:
   sub_tag: F003-260618
   type: ss
   udp: true
-- name: US | 🇺🇸US_924|1.0MB/s|A004-260618 [082c9276368e]
-  type: vless
-  server: 82.148.230.249
-  port: 443
-  uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
-  network: raw
-  tls: true
-  servername: www.apple.com
-  flow: xtls-rprx-vision
-  client-fingerprint: random
-  reality-opts:
-    public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
-    short-id: ae003b493b7cb759
+- name: US | 🇺🇸US_2038|1.4MB/s|A004-260618 [4070582f3f6e]
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 109.104.152.123
+  sub_tag: A004-260618
+  type: ss
+  udp: true
 proxy-groups:
 - name: 1A 美国家宽+原生
   type: select
   proxies:
   - US | vless-2115983729
-  - US | vless-2115983736
   - US | vmess-2193746956
   - US | vmess-2203622487
   - US | vless-2207352493
@@ -170,6 +150,6 @@ proxy-groups:
   - US | US 🇺🇸 | @Raydikalx | 7C5E74
   - US | shadowsocks-2178649001
   - US | [677ms] 🇺🇸US_763|1.1MB/s|F003-260618 [e595831314
-  - US | 🇺🇸US_924|1.0MB/s|A004-260618 [082c9276368e]
+  - US | 🇺🇸US_2038|1.4MB/s|A004-260618 [4070582f3f6e]
 rules:
 - MATCH,1A 美国家宽+原生
