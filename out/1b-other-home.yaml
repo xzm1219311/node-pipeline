@@ -608,6 +608,58 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: RU | DE 🇩🇪 | @Raydikalx | RU➜DE 89B7F7
+  type: vless
+  server: 82.148.239.201
+  port: 443
+  uuid: 90ee59a4-1c0f-5e76-a407-20e11674764a
+  network: tcp
+  tls: true
+  servername: cloudru.bravada-connect.online
+  flow: xtls-rprx-vision
+  client-fingerprint: edge
+  reality-opts:
+    public-key: -sth-SZlad_ntEw6qg-ECr-RR02dLWIAlB5dzMVOml4
+    short-id: 3b44c5926c4c7a86
+- name: DE | FI 🇫🇮 | @Raydikalx | CFDA27
+  type: vless
+  server: encoderviolet.bezl-self.co.uk
+  port: 443
+  uuid: 90797d58-86ea-48f7-9ecf-8972a73b6fee
+  network: ws
+  tls: true
+  servername: encoderviolet.bezl-self.co.uk
+  client-fingerprint: firefox
+  ws-opts:
+    path: /media/ws/
+    headers:
+      Host: ''
+- name: RU | PL 🇵🇱 | @Raydikalx | 5C2743
+  type: vless
+  server: sprout.sport.sowt2.app
+  port: 443
+  uuid: 61c48d35-1afe-44fd-a837-4a70e496f18c
+  network: ws
+  tls: true
+  servername: sprout.sport.sowt2.app
+  client-fingerprint: edge
+  ws-opts:
+    path: /gateway/v1/ws/d278a5202ad59252716893c94c3f5a37
+    headers:
+      Host: sprout.sport.sowt2.app
+- name: HK | HK 🇭🇰 | @Raydikalx | 14096C
+  type: vless
+  server: 42.200.230.114
+  port: 443
+  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
+  network: tcp
+  tls: true
+  servername: fastcdn.hoyoverse.com
+  flow: xtls-rprx-vision
+  client-fingerprint: ios
+  reality-opts:
+    public-key: 9yekigKaUTSYpxtiZ0LFCP7Axfy9s-TCHhX4wY0lZGA
+    short-id: f3d8f175622f37
 - name: TR | TR 🇹🇷 | @Raydikalx | EC7B7D
   type: vless
   server: 38.17.65.114
@@ -621,52 +673,19 @@ proxies:
   reality-opts:
     public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
     short-id: 35743ad235e9b7aa
-- name: DE | DE 🇩🇪 | @Raydikalx | 40DC2A
+- name: PL | PL 🇵🇱 | @Raydikalx | 08895B
   type: vless
-  server: de2.lalibobi.online
+  server: pl.bubahero.com
   port: 443
-  uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
+  uuid: cd77623e-2363-4589-be00-6eab19ef3c6f
   network: tcp
   tls: true
-  servername: rheinmode.rtxownerez.com
+  servername: pl.aether-runet.top
   flow: xtls-rprx-vision
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   reality-opts:
-    public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
-    short-id: 569eb4ca6edbd45f
-- name: RU | PL 🇵🇱 | @Raydikalx | 8028FB
-  type: vless
-  server: cdn.dobrotogether.fun
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  network: ws
-  tls: true
-  servername: cdn.dobrotogether.fun
-  client-fingerprint: chrome
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.dobrotogether.fun
-- name: RU | NL 🇳🇱 | @Raydikalx | D01626
-  type: vless
-  server: cdn.playremote.stream
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  network: ws
-  tls: true
-  servername: cdn.playremote.stream
-  client-fingerprint: chrome
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.playremote.stream
-- cipher: aes-256-gcm
-  name: HK | shadowsocks-2241549823
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 157.254.25.27
-  type: ss
-  udp: true
+    public-key: GmZv3anSeAeHr_cMFKr-6MPLli-nyKNatnY6P3AFK00
+    short-id: 9c2378562188c3cb
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: HK | vless-2236318453
@@ -739,11 +758,12 @@ proxy-groups:
   - GB | vmess-2234104022
   - PT | vless-2235854876
   - GB | vmess-2238582566
+  - RU | DE 🇩🇪 | @Raydikalx | RU➜DE 89B7F7
+  - DE | FI 🇫🇮 | @Raydikalx | CFDA27
+  - RU | PL 🇵🇱 | @Raydikalx | 5C2743
+  - HK | HK 🇭🇰 | @Raydikalx | 14096C
   - TR | TR 🇹🇷 | @Raydikalx | EC7B7D
-  - DE | DE 🇩🇪 | @Raydikalx | 40DC2A
-  - RU | PL 🇵🇱 | @Raydikalx | 8028FB
-  - RU | NL 🇳🇱 | @Raydikalx | D01626
-  - HK | shadowsocks-2241549823
+  - PL | PL 🇵🇱 | @Raydikalx | 08895B
   - HK | vless-2236318453
 rules:
 - MATCH,1B 其他国家家宽+原生
