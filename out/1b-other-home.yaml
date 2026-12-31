@@ -608,22 +608,22 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: RO | RO 🇷🇴 | @Raydikalx | 0C896A
+- name: RU | NL 🇳🇱 | @Raydikalx | D4CD11
   type: vless
-  server: 192.109.10.152
-  port: 8443
-  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
+  server: 95.129.236.176
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
   network: ws
   tls: true
-  servername: cdn-static.aleque-cdn.net
-  client-fingerprint: firefox
+  servername: cdn.playremote.stream
+  client-fingerprint: chrome
   ws-opts:
-    path: /entry/aleque/xzone
+    path: /session-ws
     headers:
-      Host: cdn-static.aleque-cdn.net
-- name: RU | FI 🇫🇮 | @Raydikalx | 8028FB
+      Host: cdn.playremote.stream
+- name: RU | FI 🇫🇮 | @Raydikalx | 9E787B
   type: vless
-  server: cdn.dobrotogether.fun
+  server: 91.215.42.128
   port: 443
   uuid: 00000000-0000-0001-0000-000000000000
   network: ws
@@ -672,20 +672,6 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- client-fingerprint: chrome
-  name: RU | [3521ms] U⚪🏳️ukn[🎮🔍]_dokng.com_f0a2321b
-  network: ws
-  port: 443
-  server: 95.129.236.176
-  servername: cdn.playremote.stream
-  tls: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  ws-opts:
-    headers:
-      Host: cdn.playremote.stream
-    path: /session-ws
-  x-toolall-mihomo: true
 proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
@@ -744,12 +730,11 @@ proxy-groups:
   - GB | vmess-2234104022
   - PT | vless-2235854876
   - GB | vmess-2238582566
-  - RO | RO 🇷🇴 | @Raydikalx | 0C896A
-  - RU | FI 🇫🇮 | @Raydikalx | 8028FB
+  - RU | NL 🇳🇱 | @Raydikalx | D4CD11
+  - RU | FI 🇫🇮 | @Raydikalx | 9E787B
   - HK | shadowsocks-2241549823
   - HK | vless-2236318453
   - HK | [880ms] 🇺🇸US_3066|1.2MB/s|S001-260618 [0b04d8c4c
   - HK | [939ms] US美国(mibei77.com 米贝节点分享) (41)
-  - RU | [3521ms] U⚪🏳️ukn[🎮🔍]_dokng.com_f0a2321b
 rules:
 - MATCH,1B 其他国家家宽+原生

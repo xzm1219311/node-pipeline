@@ -154,7 +154,7 @@ proxies:
   sub_tag: F003-260618
   type: ss
   udp: true
-- name: US | 🇺🇸 United States 40
+- name: US | 🇺🇸 United States 63
   type: ss
   server: 23.175.145.172
   port: 19999
@@ -178,6 +178,6 @@ proxy-groups:
   - US | NG 🇳🇬 | @Raydikalx | 181CB0
   - US | shadowsocks-2178649001
   - US | [691ms] 🇺🇸US_472|1.1MB/s|F003-260618 [e595831314
-  - US | 🇺🇸 United States 40
+  - US | 🇺🇸 United States 63
 rules:
 - MATCH,1A 美国家宽+原生
