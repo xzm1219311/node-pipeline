@@ -608,32 +608,19 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: RU | NL 🇳🇱 | @Raydikalx | D4CD11
+- name: TW | TW 🇹🇼 | @Raydikalx | 76F8D3
   type: vless
-  server: 95.129.236.176
+  server: b6d31f8a209c-4175-43e9-a2c8-9f601d73be54.2745918063.top
   port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  network: ws
+  uuid: 7dc278be-437f-4688-8a7b-09a487f13a54
+  network: tcp
   tls: true
-  servername: cdn.playremote.stream
-  client-fingerprint: chrome
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.playremote.stream
-- name: RU | FI 🇫🇮 | @Raydikalx | 9E787B
-  type: vless
-  server: 91.215.42.128
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  network: ws
-  tls: true
-  servername: cdn.dobrotogether.fun
-  client-fingerprint: chrome
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.dobrotogether.fun
+  servername: www.blender.org
+  flow: xtls-rprx-vision
+  client-fingerprint: edge
+  reality-opts:
+    public-key: rBFyJq1DxoyB3fpe3CKhmqxbtd6ZxXL10MwAk1_AmDk
+    short-id: afefc2e3
 - cipher: aes-256-gcm
   name: HK | shadowsocks-2241549823
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -655,7 +642,22 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: HK | [880ms] 🇺🇸US_3066|1.2MB/s|S001-260618 [0b04d8c4c
+- name: HK | [654ms] 🇺🇸US_2975|1.0MB/s|S001-260618 [7638cb33f
+  alterId: '0'
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 157.254.25.15
+  skip-cert-verify: false
+  sub_tag: S001-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: HK | [658ms] 🇺🇸US_2789|1.2MB/s|S001-260618 [0b04d8c4c
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -663,15 +665,87 @@ proxies:
   sub_tag: S001-260618
   type: ss
   udp: true
-- type: ss
-  name: HK | [939ms] US美国(mibei77.com 米贝节点分享) (41)
-  server: 157.254.25.18
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
+- name: HK | [700ms] 🇺🇸US_2875|1019KB/s|C001-260618 [99f96aa6
+  alterId: 0
+  cipher: auto
+  port: 1270
+  server: 157.254.25.8
+  skip-cert-verify: true
+  sub_tag: C001-260618
+  tls: true
+  type: vmess
   udp: true
-  tls: false
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: tcp
+  servername: xmfhlpy.com
+- name: HK | [706ms] 🇺🇸US_2877|1.0MB/s|K001-260618 [3bf3e05b5
+  alterId: '0'
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 157.254.25.24
   skip-cert-verify: false
+  sub_tag: K001-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: HK | [750ms] 🇺🇸US_2880|1.2MB/s|M003-260806 [381b8dc31
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 157.254.25.18
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: HK | [834ms] 🇺🇸US_2953|1.0MB/s|C001-260618 [47d855f53
+  alterId: 0
+  cipher: auto
+  port: 1270
+  server: 157.254.25.17
+  skip-cert-verify: true
+  sub_tag: C001-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: tcp
+  servername: xmfhlpy.com
+- type: vless
+  name: 'RU | [1246ms] ❓未知丨yoyapai.com (9) #2'
+  server: cdn.playremote.stream
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  servername: cdn.playremote.stream
+  sni: cdn.playremote.stream
+  skip-cert-verify: false
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.playremote.stream
+- client-fingerprint: chrome
+  name: RU | [1490ms] U⚪🏳️ukn[🎮🔍]_dokng.com_f0a2321b
+  network: ws
+  port: 443
+  server: 95.129.236.176
+  servername: cdn.playremote.stream
+  tls: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  ws-opts:
+    headers:
+      Host: cdn.playremote.stream
+    path: /session-ws
+  x-toolall-mihomo: true
 proxy-groups:
 - name: 1B 其他国家家宽+原生
   type: select
@@ -730,11 +804,16 @@ proxy-groups:
   - GB | vmess-2234104022
   - PT | vless-2235854876
   - GB | vmess-2238582566
-  - RU | NL 🇳🇱 | @Raydikalx | D4CD11
-  - RU | FI 🇫🇮 | @Raydikalx | 9E787B
+  - TW | TW 🇹🇼 | @Raydikalx | 76F8D3
   - HK | shadowsocks-2241549823
   - HK | vless-2236318453
-  - HK | [880ms] 🇺🇸US_3066|1.2MB/s|S001-260618 [0b04d8c4c
-  - HK | [939ms] US美国(mibei77.com 米贝节点分享) (41)
+  - HK | [654ms] 🇺🇸US_2975|1.0MB/s|S001-260618 [7638cb33f
+  - HK | [658ms] 🇺🇸US_2789|1.2MB/s|S001-260618 [0b04d8c4c
+  - HK | [700ms] 🇺🇸US_2875|1019KB/s|C001-260618 [99f96aa6
+  - HK | [706ms] 🇺🇸US_2877|1.0MB/s|K001-260618 [3bf3e05b5
+  - HK | [750ms] 🇺🇸US_2880|1.2MB/s|M003-260806 [381b8dc31
+  - HK | [834ms] 🇺🇸US_2953|1.0MB/s|C001-260618 [47d855f53
+  - 'RU | [1246ms] ❓未知丨yoyapai.com (9) #2'
+  - RU | [1490ms] U⚪🏳️ukn[🎮🔍]_dokng.com_f0a2321b
 rules:
 - MATCH,1B 其他国家家宽+原生

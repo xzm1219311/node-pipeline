@@ -146,20 +146,13 @@ proxies:
   server: 140.150.199.18
   type: ss
   udp: true
-- name: US | [691ms] 🇺🇸US_472|1.1MB/s|F003-260618 [e595831314
+- name: US | [585ms] 🇺🇸US_452|1.0MB/s|F003-260618 [e595831314
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.175.145.150
   sub_tag: F003-260618
   type: ss
-  udp: true
-- name: US | 🇺🇸 United States 63
-  type: ss
-  server: 23.175.145.172
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 proxy-groups:
 - name: 1A 美国家宽+原生
@@ -177,7 +170,6 @@ proxy-groups:
   - US | US 🇺🇸 | @Raydikalx | 7C5E74
   - US | NG 🇳🇬 | @Raydikalx | 181CB0
   - US | shadowsocks-2178649001
-  - US | [691ms] 🇺🇸US_472|1.1MB/s|F003-260618 [e595831314
-  - US | 🇺🇸 United States 63
+  - US | [585ms] 🇺🇸US_452|1.0MB/s|F003-260618 [e595831314
 rules:
 - MATCH,1A 美国家宽+原生

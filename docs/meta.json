@@ -1,24 +1,24 @@
 {
- "updated_utc": "2026-12-31T15:04:38Z",
- "updated_cst": "2026-12-31 23:04 CST",
+ "updated_utc": "2026-12-31T21:04:38Z",
+ "updated_cst": "2027-01-01 05:04 CST",
  "mode": "verify",
  "chain_enabled": true,
  "verify_ran": true,
  "funnel": {
-  "raw": 28697,
+  "raw": 28731,
   "deduped": 4000,
-  "tcp_alive": 3758,
-  "verified_alive": 755,
-  "published_total": 813
+  "tcp_alive": 3755,
+  "verified_alive": 735,
+  "published_total": 805
  },
  "counts": {
-  "1a-us-home": 14,
-  "1b-other-home": 60,
-  "1c-dc": 215,
+  "1a-us-home": 13,
+  "1b-other-home": 65,
+  "1c-dc": 199,
   "1d-general": 300,
   "2-fast": 150,
-  "3a-us-home-chain": 14,
-  "3b-other-home-chain": 60
+  "3a-us-home-chain": 13,
+  "3b-other-home-chain": 65
  },
  "txt_skipped_no_uri": 0,
  "sources": [
@@ -50,7 +50,7 @@
   {
    "name": "wzmwayne-aio",
    "ok": true,
-   "parsed": 4400
+   "parsed": 4356
   },
   {
    "name": "nodesradar",
@@ -60,7 +60,7 @@
   {
    "name": "node-sub-zixf",
    "ok": true,
-   "parsed": 1510
+   "parsed": 1480
   },
   {
    "name": "Barabama-clash",
@@ -75,12 +75,12 @@
   {
    "name": "igareck-vless-black",
    "ok": true,
-   "parsed": 122
+   "parsed": 159
   },
   {
    "name": "igareck-ss-black",
    "ok": true,
-   "parsed": 116
+   "parsed": 187
   },
   {
    "name": "goida-mirror-1",
