@@ -146,44 +146,20 @@ proxies:
   server: 140.150.199.18
   type: ss
   udp: true
-- name: US | [4479ms] 🇺🇸US_771|1.3MB/s|A004-260618 [5e40972e0
+- name: US | [691ms] 🇺🇸US_472|1.1MB/s|F003-260618 [e595831314
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 140.150.199.42
-  sub_tag: A004-260618
+  server: 23.175.145.150
+  sub_tag: F003-260618
   type: ss
   udp: true
-- name: US | [4404ms] 🇺🇸US_1703|1.4MB/s|A004-260618 [ea1b48a6
+- name: US | 🇺🇸 United States 40
+  type: ss
+  server: 23.175.145.172
+  port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 140.150.199.26
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: US | 🇺🇸US_1078|513KB/s|A004-260618 [00212c77f2b7]
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 1270
-  server: 140.150.199.50
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
-- name: US | 🇺🇸US_2394|677KB/s|Z001-260618 [5c20605a7931]
-  port: 443
-  server: 162.217.114.50
-  skip-cert-verify: true
-  sub_tag: Z001-260618
-  tls: true
-  type: http
   udp: true
 proxy-groups:
 - name: 1A 美国家宽+原生
@@ -201,9 +177,7 @@ proxy-groups:
   - US | US 🇺🇸 | @Raydikalx | 7C5E74
   - US | NG 🇳🇬 | @Raydikalx | 181CB0
   - US | shadowsocks-2178649001
-  - US | [4479ms] 🇺🇸US_771|1.3MB/s|A004-260618 [5e40972e0
-  - US | [4404ms] 🇺🇸US_1703|1.4MB/s|A004-260618 [ea1b48a6
-  - US | 🇺🇸US_1078|513KB/s|A004-260618 [00212c77f2b7]
-  - US | 🇺🇸US_2394|677KB/s|Z001-260618 [5c20605a7931]
+  - US | [691ms] 🇺🇸US_472|1.1MB/s|F003-260618 [e595831314
+  - US | 🇺🇸 United States 40
 rules:
 - MATCH,1A 美国家宽+原生
