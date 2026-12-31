@@ -27,16 +27,6 @@ proxies:
   type: vless
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-- name: US | vless-2135168959
-  network: tcp
-  port: 443
-  server: 154.36.141.5
-  servername: tt.hysenvedio.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
 - alterId: 0
   cipher: auto
   name: US | vmess-2193746956
@@ -156,15 +146,7 @@ proxies:
   server: 140.150.199.18
   type: ss
   udp: true
-- name: US | [617ms] 🇺🇸US_472|1.1MB/s|F003-260618 [e595831314
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.175.145.150
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- name: US | [2984ms] 🇺🇸US_771|1.3MB/s|A004-260618 [5e40972e0
+- name: US | [4479ms] 🇺🇸US_771|1.3MB/s|A004-260618 [5e40972e0
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -172,13 +154,43 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
+- name: US | [4404ms] 🇺🇸US_1703|1.4MB/s|A004-260618 [ea1b48a6
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 140.150.199.26
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- name: US | 🇺🇸US_1078|513KB/s|A004-260618 [00212c77f2b7]
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 140.150.199.50
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: US | 🇺🇸US_2394|677KB/s|Z001-260618 [5c20605a7931]
+  port: 443
+  server: 162.217.114.50
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
 proxy-groups:
 - name: 1A 美国家宽+原生
   type: select
   proxies:
   - US | vless-2115983729
   - US | vless-2115983736
-  - US | vless-2135168959
   - US | vmess-2193746956
   - US | vmess-2203622487
   - US | vless-2207352493
@@ -189,7 +201,9 @@ proxy-groups:
   - US | US 🇺🇸 | @Raydikalx | 7C5E74
   - US | NG 🇳🇬 | @Raydikalx | 181CB0
   - US | shadowsocks-2178649001
-  - US | [617ms] 🇺🇸US_472|1.1MB/s|F003-260618 [e595831314
-  - US | [2984ms] 🇺🇸US_771|1.3MB/s|A004-260618 [5e40972e0
+  - US | [4479ms] 🇺🇸US_771|1.3MB/s|A004-260618 [5e40972e0
+  - US | [4404ms] 🇺🇸US_1703|1.4MB/s|A004-260618 [ea1b48a6
+  - US | 🇺🇸US_1078|513KB/s|A004-260618 [00212c77f2b7]
+  - US | 🇺🇸US_2394|677KB/s|Z001-260618 [5c20605a7931]
 rules:
 - MATCH,1A 美国家宽+原生
