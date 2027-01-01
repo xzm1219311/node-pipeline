@@ -112,19 +112,6 @@ proxies:
   type: vless
   udp: true
   uuid: 63638584-4792-444d-9ead-685b554a43b7
-- name: US | US 🇺🇸 | @Raydikalx | E41E8B
-  type: vless
-  server: 216.167.91.169
-  port: 443
-  uuid: 31c94baf-cd77-41e0-b170-f1de6ae3d15c
-  network: tcp
-  tls: true
-  servername: www.microsoft.com
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: BwbIjnL51uMHllelEScL3Z3ElRhF9p5y-yD61OQ-lVU
-    short-id: d6cd640b1c990d5a
 - name: US | US 🇺🇸 | @Raydikalx | C38834
   type: vless
   server: 38.189.62.62
@@ -207,7 +194,6 @@ proxy-groups:
   - US | vless-2207670799
   - US | shadowsocks-2233462806
   - US | vless-2233474130
-  - US | US 🇺🇸 | @Raydikalx | E41E8B
   - US | US 🇺🇸 | @Raydikalx | C38834
   - US | US 🇺🇸 | @Raydikalx | 2C2E2A
   - US | US 🇺🇸 | @Raydikalx | 75D0E6
