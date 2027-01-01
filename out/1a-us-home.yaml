@@ -27,16 +27,6 @@ proxies:
   type: vless
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-- name: US | vless-2135168959
-  network: tcp
-  port: 443
-  server: 154.36.141.5
-  servername: tt.hysenvedio.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
 - alterId: 0
   cipher: auto
   name: US | vmess-2193746956
@@ -122,19 +112,45 @@ proxies:
   type: vless
   udp: true
   uuid: 63638584-4792-444d-9ead-685b554a43b7
-- name: US | US 🇺🇸 | @Raydikalx | E41E8B
+- name: US | US 🇺🇸 | @Raydikalx | C38834
   type: vless
-  server: 216.167.91.169
+  server: 38.189.62.62
   port: 443
-  uuid: 31c94baf-cd77-41e0-b170-f1de6ae3d15c
+  uuid: 129d2744-ba0e-4d71-89bf-fd25bdbe1abb
   network: tcp
   tls: true
-  servername: www.microsoft.com
+  servername: www.nvidia.com
   flow: xtls-rprx-vision
   client-fingerprint: firefox
   reality-opts:
-    public-key: BwbIjnL51uMHllelEScL3Z3ElRhF9p5y-yD61OQ-lVU
-    short-id: d6cd640b1c990d5a
+    public-key: 6BhtqrguCQnV4QSM176rTDAqcqgboIngiwhHY0YArmg
+    short-id: ce8ab04b
+- name: US | US 🇺🇸 | @Raydikalx | 68D20C
+  type: vless
+  server: 192.204.39.35
+  port: 443
+  uuid: cff8a6c7-0a3f-44b1-a933-6cdf7c33e344
+  network: tcp
+  tls: true
+  servername: www.amazon.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 2qI9UnDWuu_nPLZ-00Amu-Kj4eWK5wvL19p96HWMUT4
+    short-id: 24aec0f90c10846c
+- name: US | US 🇺🇸 | @Raydikalx | 2C2E2A
+  type: vless
+  server: 38.244.25.89
+  port: 443
+  uuid: 96acd1f8-8225-4694-82ec-7018285c800d
+  network: tcp
+  tls: true
+  servername: www.cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: etu3nw9EUlN4zZNQUy_S6e6SWH0XboXoCPIq_XLnwn8
+    short-id: 4786fc78d7727096
 - name: US | US 🇺🇸 | @Raydikalx | 75D0E6
   type: vless
   server: 38.246.235.82
@@ -184,7 +200,6 @@ proxy-groups:
   proxies:
   - US | vless-2115983729
   - US | vless-2115983736
-  - US | vless-2135168959
   - US | vmess-2193746956
   - US | vmess-2203622487
   - US | vless-2207352493
@@ -192,7 +207,9 @@ proxy-groups:
   - US | vless-2207670799
   - US | shadowsocks-2233462806
   - US | vless-2233474130
-  - US | US 🇺🇸 | @Raydikalx | E41E8B
+  - US | US 🇺🇸 | @Raydikalx | C38834
+  - US | US 🇺🇸 | @Raydikalx | 68D20C
+  - US | US 🇺🇸 | @Raydikalx | 2C2E2A
   - US | US 🇺🇸 | @Raydikalx | 75D0E6
   - US | shadowsocks-2178649001
   - US | [525ms] 🇺🇸US_434|1.1MB/s|F003-260618 [e595831314
