@@ -1,10 +1,18 @@
 proxies:
-- name: HK | [664ms] 🇺🇸US_2693|1.2MB/s|M003-260806 [381b8dc31
+- name: HK | [991ms] 🇺🇸US_2693|1.2MB/s|M003-260806 [381b8dc31
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 157.254.25.18
   sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: HK | [1165ms] 🇺🇸US_2620|1.2MB/s|S001-260618 [0b04d8c4
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 157.254.25.9
+  sub_tag: S001-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -14,19 +22,6 @@ proxies:
   server: 157.254.25.27
   type: ss
   udp: true
-- name: HK | [547ms] 🇺🇸US_2748|1016KB/s|C001-260618 [c6f62c6b
-  alterId: 0
-  cipher: auto
-  port: 11371
-  server: 157.254.25.15
-  skip-cert-verify: true
-  sub_tag: C001-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
-  servername: xmfhlpy.com
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: HK | vless-2236318453
@@ -41,20 +36,22 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: HK | [758ms] 🇺🇸US_2749|1.0MB/s|C001-260618 [47d855f53
+- name: HK | [1297ms] 🇺🇸US_2769|1010KB/s|A001-260618 [7721293
   alterId: 0
   cipher: auto
+  network: tcp
   port: 1270
   server: 157.254.25.17
-  skip-cert-verify: true
-  sub_tag: C001-260618
+  skip-cert-verify: false
+  sub_tag: A001-260618
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
+  xudp: true
+  packet-encoding: xudp
   servername: xmfhlpy.com
-- name: HK | 🇺🇸US_2690|995KB/s|K001-260618 [3bf3e05b5577]
+- name: HK | [1410ms] 🇺🇸US_2690|995KB/s|K001-260618 [3bf3e05b
   alterId: '0'
   cipher: auto
   network: tcp
@@ -69,22 +66,36 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
-- name: HK | 🇺🇸US_2620|1.2MB/s|S001-260618 [0b04d8c4c2b4]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 157.254.25.9
+- name: HK | [1301ms] 🇺🇸US_2681|1.1MB/s|A001-260618 [bcf44f09
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 157.254.25.8
+  skip-cert-verify: false
+  sub_tag: A001-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: HK | [1362ms] 🇺🇸US_2767|1.0MB/s|S001-260618 [7638cb33
+  alterId: '0'
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 157.254.25.15
+  skip-cert-verify: false
   sub_tag: S001-260618
-  type: ss
+  tls: true
+  type: vmess
   udp: true
-- name: US | [181ms] 🇺🇸US_358|1.2MB/s|A004-260618 [42e73a84a6
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.107.226.37
-  sub_tag: A004-260618
-  type: ss
-  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
 - client-fingerprint: safari
   flow: xtls-rprx-vision
   name: US | vless-2115983729
@@ -216,24 +227,10 @@ proxies:
   tls: true
   servername: www.amazon.com
   flow: xtls-rprx-vision
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   reality-opts:
     public-key: 2qI9UnDWuu_nPLZ-00Amu-Kj4eWK5wvL19p96HWMUT4
     short-id: 24aec0f90c10846c
-  dialer-proxy: FRONT
-- name: US | US 🇺🇸 | @Raydikalx | CBBDD3
-  type: vless
-  server: 192.220.35.23
-  port: 443
-  uuid: 7f23e991-37ac-4714-9abb-e5b1bf8b1161
-  network: tcp
-  tls: true
-  servername: www.apple.com
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: eqsVdvVdKt-E9SrP8jPaQSVE6f0oPYjNJWTxKGkXPRI
-    short-id: 6eb42a46a2e0564e
   dialer-proxy: FRONT
 - name: US | US 🇺🇸 | @Raydikalx | AB85C9
   type: ss
@@ -241,20 +238,6 @@ proxies:
   port: 8388
   cipher: chacha20-ietf-poly1305
   password: tQGA5RwJU3pc2WK3
-  dialer-proxy: FRONT
-- name: US | US 🇺🇸 | @Raydikalx | C38834
-  type: vless
-  server: 38.189.62.62
-  port: 443
-  uuid: 129d2744-ba0e-4d71-89bf-fd25bdbe1abb
-  network: tcp
-  tls: true
-  servername: www.nvidia.com
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 6BhtqrguCQnV4QSM176rTDAqcqgboIngiwhHY0YArmg
-    short-id: ce8ab04b
   dialer-proxy: FRONT
 - name: US | US 🇺🇸 | @Raydikalx | E41E8B
   type: vless
@@ -270,19 +253,47 @@ proxies:
     public-key: BwbIjnL51uMHllelEScL3Z3ElRhF9p5y-yD61OQ-lVU
     short-id: d6cd640b1c990d5a
   dialer-proxy: FRONT
-- name: US | US 🇺🇸 | @Raydikalx | 74EE83
+- name: US | US 🇺🇸 | @Raydikalx | C38834
   type: vless
-  server: 154.44.15.208
+  server: 38.189.62.62
   port: 443
-  uuid: db78b498-f9c7-4190-a895-21a3197723b4
+  uuid: 129d2744-ba0e-4d71-89bf-fd25bdbe1abb
   network: tcp
   tls: true
-  servername: www.cloudflare.com
+  servername: www.nvidia.com
   flow: xtls-rprx-vision
   client-fingerprint: firefox
   reality-opts:
-    public-key: Zy4W-dPKKCHqmJaeUle4eS6WaZnomDmBG7oWM7HvQhw
-    short-id: b2d63da4e7162433
+    public-key: 6BhtqrguCQnV4QSM176rTDAqcqgboIngiwhHY0YArmg
+    short-id: ce8ab04b
+  dialer-proxy: FRONT
+- name: US | NG 🇳🇬 | @Raydikalx | 181CB0
+  type: vless
+  server: 84.75.64.134
+  port: 443
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  network: tcp
+  tls: true
+  servername: da1c91t.es2.hopnode.icu
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
+    short-id: 495b02e4ce9bacd3
+  dialer-proxy: FRONT
+- name: US | US 🇺🇸 | @Raydikalx | 7F20FB
+  type: vless
+  server: 69.5.52.206
+  port: 2053
+  uuid: 980214a9-5ba0-4d61-841c-121cd46fab66
+  network: tcp
+  tls: true
+  servername: www.microsoft.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: DAFtorn8bHNlC-bhoh_9lht6zx5jPRxDuJVXNFpQjGY
+    short-id: 758126c639af0a43
   dialer-proxy: FRONT
 - cipher: aes-256-gcm
   name: US | shadowsocks-2178649001
@@ -292,46 +303,23 @@ proxies:
   type: ss
   udp: true
   dialer-proxy: FRONT
-- name: US | [3834ms] 🇺🇸US_697|1.2MB/s|A004-260618 [5e40972e0
+- name: US | [405ms] 🇺🇸US_3112|776KB/s|M003-260806 [bf0b221d0
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 140.150.199.42
-  sub_tag: A004-260618
+  server: 23.175.145.172
+  sub_tag: M003-260806
   type: ss
   udp: true
   dialer-proxy: FRONT
-- name: US | 🇺🇸US_972|1.1MB/s|A004-260618 [00212c77f2b7]
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 1270
-  server: 140.150.199.50
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
+- name: US | [751ms] 🇺🇸US_434|1.1MB/s|F003-260618 [e595831314
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.175.145.150
+  sub_tag: F003-260618
+  type: ss
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
-  dialer-proxy: FRONT
-- name: US | 🇺🇸US_898|1.1MB/s|A004-260618 [1814c54475d8]
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 1270
-  server: 140.150.199.18
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
   dialer-proxy: FRONT
 proxy-groups:
 - name: FRONT
@@ -339,14 +327,14 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - HK | [664ms] 🇺🇸US_2693|1.2MB/s|M003-260806 [381b8dc31
+  - HK | [991ms] 🇺🇸US_2693|1.2MB/s|M003-260806 [381b8dc31
+  - HK | [1165ms] 🇺🇸US_2620|1.2MB/s|S001-260618 [0b04d8c4
   - HK | shadowsocks-2241549823
-  - HK | [547ms] 🇺🇸US_2748|1016KB/s|C001-260618 [c6f62c6b
   - HK | vless-2236318453
-  - HK | [758ms] 🇺🇸US_2749|1.0MB/s|C001-260618 [47d855f53
-  - HK | 🇺🇸US_2690|995KB/s|K001-260618 [3bf3e05b5577]
-  - HK | 🇺🇸US_2620|1.2MB/s|S001-260618 [0b04d8c4c2b4]
-  - US | [181ms] 🇺🇸US_358|1.2MB/s|A004-260618 [42e73a84a6
+  - HK | [1297ms] 🇺🇸US_2769|1010KB/s|A001-260618 [7721293
+  - HK | [1410ms] 🇺🇸US_2690|995KB/s|K001-260618 [3bf3e05b
+  - HK | [1301ms] 🇺🇸US_2681|1.1MB/s|A001-260618 [bcf44f09
+  - HK | [1362ms] 🇺🇸US_2767|1.0MB/s|S001-260618 [7638cb33
 - name: 3A 美国家宽硬骨头(链式)
   type: select
   proxies:
@@ -360,14 +348,13 @@ proxy-groups:
   - US | shadowsocks-2233462806
   - US | vless-2233474130
   - US | US 🇺🇸 | @Raydikalx | 68D20C
-  - US | US 🇺🇸 | @Raydikalx | CBBDD3
   - US | US 🇺🇸 | @Raydikalx | AB85C9
-  - US | US 🇺🇸 | @Raydikalx | C38834
   - US | US 🇺🇸 | @Raydikalx | E41E8B
-  - US | US 🇺🇸 | @Raydikalx | 74EE83
+  - US | US 🇺🇸 | @Raydikalx | C38834
+  - US | NG 🇳🇬 | @Raydikalx | 181CB0
+  - US | US 🇺🇸 | @Raydikalx | 7F20FB
   - US | shadowsocks-2178649001
-  - US | [3834ms] 🇺🇸US_697|1.2MB/s|A004-260618 [5e40972e0
-  - US | 🇺🇸US_972|1.1MB/s|A004-260618 [00212c77f2b7]
-  - US | 🇺🇸US_898|1.1MB/s|A004-260618 [1814c54475d8]
+  - US | [405ms] 🇺🇸US_3112|776KB/s|M003-260806 [bf0b221d0
+  - US | [751ms] 🇺🇸US_434|1.1MB/s|F003-260618 [e595831314
 rules:
 - MATCH,3A 美国家宽硬骨头(链式)

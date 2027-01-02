@@ -1,10 +1,18 @@
 proxies:
-- name: HK | [664ms] 🇺🇸US_2693|1.2MB/s|M003-260806 [381b8dc31
+- name: HK | [991ms] 🇺🇸US_2693|1.2MB/s|M003-260806 [381b8dc31
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 157.254.25.18
   sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: HK | [1165ms] 🇺🇸US_2620|1.2MB/s|S001-260618 [0b04d8c4
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 157.254.25.9
+  sub_tag: S001-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -14,19 +22,6 @@ proxies:
   server: 157.254.25.27
   type: ss
   udp: true
-- name: HK | [547ms] 🇺🇸US_2748|1016KB/s|C001-260618 [c6f62c6b
-  alterId: 0
-  cipher: auto
-  port: 11371
-  server: 157.254.25.15
-  skip-cert-verify: true
-  sub_tag: C001-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
-  servername: xmfhlpy.com
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: HK | vless-2236318453
@@ -41,20 +36,22 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: HK | [758ms] 🇺🇸US_2749|1.0MB/s|C001-260618 [47d855f53
+- name: HK | [1297ms] 🇺🇸US_2769|1010KB/s|A001-260618 [7721293
   alterId: 0
   cipher: auto
+  network: tcp
   port: 1270
   server: 157.254.25.17
-  skip-cert-verify: true
-  sub_tag: C001-260618
+  skip-cert-verify: false
+  sub_tag: A001-260618
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
+  xudp: true
+  packet-encoding: xudp
   servername: xmfhlpy.com
-- name: HK | 🇺🇸US_2690|995KB/s|K001-260618 [3bf3e05b5577]
+- name: HK | [1410ms] 🇺🇸US_2690|995KB/s|K001-260618 [3bf3e05b
   alterId: '0'
   cipher: auto
   network: tcp
@@ -69,22 +66,36 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
-- name: HK | 🇺🇸US_2620|1.2MB/s|S001-260618 [0b04d8c4c2b4]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 157.254.25.9
+- name: HK | [1301ms] 🇺🇸US_2681|1.1MB/s|A001-260618 [bcf44f09
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 157.254.25.8
+  skip-cert-verify: false
+  sub_tag: A001-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: HK | [1362ms] 🇺🇸US_2767|1.0MB/s|S001-260618 [7638cb33
+  alterId: '0'
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 157.254.25.15
+  skip-cert-verify: false
   sub_tag: S001-260618
-  type: ss
+  tls: true
+  type: vmess
   udp: true
-- name: US | [181ms] 🇺🇸US_358|1.2MB/s|A004-260618 [42e73a84a6
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.107.226.37
-  sub_tag: A004-260618
-  type: ss
-  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
 - cipher: aes-256-gcm
   name: VN | shadowsocks-2169848529
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -761,6 +772,20 @@ proxies:
   type: hysteria2
   up: ''
   dialer-proxy: FRONT
+- name: MD | MD 🇲🇩 | @Raydikalx | DD3607
+  type: vless
+  server: 195.20.19.203
+  port: 443
+  uuid: 0bffd813-8ab5-490d-8a75-681661ca5481
+  network: tcp
+  tls: true
+  servername: www.ubuntu.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: NZyZcaGHgMSukCFHiZp2wFpAjqtZ-Ygpp0TPyVbpU1s
+    short-id: 5b98ad2859b5669b
+  dialer-proxy: FRONT
 - cipher: aes-256-gcm
   name: 'HK | shadowsocks-2241549823 #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -782,21 +807,7 @@ proxies:
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   dialer-proxy: FRONT
-- name: 'HK | [547ms] 🇺🇸US_2748|1016KB/s|C001-260618 [c6f62c6b #2'
-  alterId: 0
-  cipher: auto
-  port: 11371
-  server: 157.254.25.15
-  skip-cert-verify: true
-  sub_tag: C001-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
-  servername: xmfhlpy.com
-  dialer-proxy: FRONT
-- name: 'HK | [664ms] 🇺🇸US_2693|1.2MB/s|M003-260806 [381b8dc31 #2'
+- name: 'HK | [991ms] 🇺🇸US_2693|1.2MB/s|M003-260806 [381b8dc31 #2'
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -805,55 +816,7 @@ proxies:
   type: ss
   udp: true
   dialer-proxy: FRONT
-- name: 'HK | [758ms] 🇺🇸US_2749|1.0MB/s|C001-260618 [47d855f53 #2'
-  alterId: 0
-  cipher: auto
-  port: 1270
-  server: 157.254.25.17
-  skip-cert-verify: true
-  sub_tag: C001-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
-  servername: xmfhlpy.com
-  dialer-proxy: FRONT
-- type: vless
-  name: RU | [1115ms] ❓未知丨yoyapai.com (9)
-  server: cdn.playremote.stream
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  servername: cdn.playremote.stream
-  sni: cdn.playremote.stream
-  skip-cert-verify: false
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.playremote.stream
-  dialer-proxy: FRONT
-- client-fingerprint: chrome
-  name: RU | [3361ms] U⚪🏳️ukn[🎮🔍]_dokng.com_f0a2321b
-  network: ws
-  port: 443
-  server: 95.129.236.176
-  servername: cdn.playremote.stream
-  tls: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  ws-opts:
-    headers:
-      Host: cdn.playremote.stream
-    path: /session-ws
-  x-toolall-mihomo: true
-  dialer-proxy: FRONT
-- name: 'HK | 🇺🇸US_2620|1.2MB/s|S001-260618 [0b04d8c4c2b4] #2'
+- name: 'HK | [1165ms] 🇺🇸US_2620|1.2MB/s|S001-260618 [0b04d8c4 #2'
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -862,7 +825,55 @@ proxies:
   type: ss
   udp: true
   dialer-proxy: FRONT
-- name: 'HK | 🇺🇸US_2690|995KB/s|K001-260618 [3bf3e05b5577] #2'
+- name: 'HK | [1297ms] 🇺🇸US_2769|1010KB/s|A001-260618 [7721293 #2'
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 157.254.25.17
+  skip-cert-verify: false
+  sub_tag: A001-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+  dialer-proxy: FRONT
+- name: 'HK | [1301ms] 🇺🇸US_2681|1.1MB/s|A001-260618 [bcf44f09 #2'
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 157.254.25.8
+  skip-cert-verify: false
+  sub_tag: A001-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+  dialer-proxy: FRONT
+- name: 'HK | [1362ms] 🇺🇸US_2767|1.0MB/s|S001-260618 [7638cb33 #2'
+  alterId: '0'
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 157.254.25.15
+  skip-cert-verify: false
+  sub_tag: S001-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+  dialer-proxy: FRONT
+- name: 'HK | [1410ms] 🇺🇸US_2690|995KB/s|K001-260618 [3bf3e05b #2'
   alterId: '0'
   cipher: auto
   network: tcp
@@ -878,20 +889,53 @@ proxies:
   packet-encoding: xudp
   servername: xmfhlpy.com
   dialer-proxy: FRONT
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  flow: ''
+  name: RU | [1510ms] U⚪🏳️ukn[🎮🔍]_dokng.com_ae57fbdd
+  network: ws
+  port: 443
+  server: cdn.playremote.stream
+  servername: cdn.playremote.stream
+  tls: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  ws-opts:
+    headers:
+      Host: cdn.playremote.stream
+    path: /session-ws
+  x-toolall-mihomo: true
+  dialer-proxy: FRONT
+- client-fingerprint: chrome
+  name: RU | [4187ms] U⚪🏳️ukn[🎮🔍]_dokng.com_f0a2321b
+  network: ws
+  port: 443
+  server: 95.129.236.176
+  servername: cdn.playremote.stream
+  tls: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  ws-opts:
+    headers:
+      Host: cdn.playremote.stream
+    path: /session-ws
+  x-toolall-mihomo: true
+  dialer-proxy: FRONT
 proxy-groups:
 - name: FRONT
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - HK | [664ms] 🇺🇸US_2693|1.2MB/s|M003-260806 [381b8dc31
+  - HK | [991ms] 🇺🇸US_2693|1.2MB/s|M003-260806 [381b8dc31
+  - HK | [1165ms] 🇺🇸US_2620|1.2MB/s|S001-260618 [0b04d8c4
   - HK | shadowsocks-2241549823
-  - HK | [547ms] 🇺🇸US_2748|1016KB/s|C001-260618 [c6f62c6b
   - HK | vless-2236318453
-  - HK | [758ms] 🇺🇸US_2749|1.0MB/s|C001-260618 [47d855f53
-  - HK | 🇺🇸US_2690|995KB/s|K001-260618 [3bf3e05b5577]
-  - HK | 🇺🇸US_2620|1.2MB/s|S001-260618 [0b04d8c4c2b4]
-  - US | [181ms] 🇺🇸US_358|1.2MB/s|A004-260618 [42e73a84a6
+  - HK | [1297ms] 🇺🇸US_2769|1010KB/s|A001-260618 [7721293
+  - HK | [1410ms] 🇺🇸US_2690|995KB/s|K001-260618 [3bf3e05b
+  - HK | [1301ms] 🇺🇸US_2681|1.1MB/s|A001-260618 [bcf44f09
+  - HK | [1362ms] 🇺🇸US_2767|1.0MB/s|S001-260618 [7638cb33
 - name: 3B 其他家宽硬骨头(链式)
   type: select
   proxies:
@@ -950,14 +994,16 @@ proxy-groups:
   - PT | vless-2235854876
   - GB | vmess-2238582566
   - AT | 🇦🇹AT_1|2.7MB/s
+  - MD | MD 🇲🇩 | @Raydikalx | DD3607
   - 'HK | shadowsocks-2241549823 #2'
   - 'HK | vless-2236318453 #2'
-  - 'HK | [547ms] 🇺🇸US_2748|1016KB/s|C001-260618 [c6f62c6b #2'
-  - 'HK | [664ms] 🇺🇸US_2693|1.2MB/s|M003-260806 [381b8dc31 #2'
-  - 'HK | [758ms] 🇺🇸US_2749|1.0MB/s|C001-260618 [47d855f53 #2'
-  - RU | [1115ms] ❓未知丨yoyapai.com (9)
-  - RU | [3361ms] U⚪🏳️ukn[🎮🔍]_dokng.com_f0a2321b
-  - 'HK | 🇺🇸US_2620|1.2MB/s|S001-260618 [0b04d8c4c2b4] #2'
-  - 'HK | 🇺🇸US_2690|995KB/s|K001-260618 [3bf3e05b5577] #2'
+  - 'HK | [991ms] 🇺🇸US_2693|1.2MB/s|M003-260806 [381b8dc31 #2'
+  - 'HK | [1165ms] 🇺🇸US_2620|1.2MB/s|S001-260618 [0b04d8c4 #2'
+  - 'HK | [1297ms] 🇺🇸US_2769|1010KB/s|A001-260618 [7721293 #2'
+  - 'HK | [1301ms] 🇺🇸US_2681|1.1MB/s|A001-260618 [bcf44f09 #2'
+  - 'HK | [1362ms] 🇺🇸US_2767|1.0MB/s|S001-260618 [7638cb33 #2'
+  - 'HK | [1410ms] 🇺🇸US_2690|995KB/s|K001-260618 [3bf3e05b #2'
+  - RU | [1510ms] U⚪🏳️ukn[🎮🔍]_dokng.com_ae57fbdd
+  - RU | [4187ms] U⚪🏳️ukn[🎮🔍]_dokng.com_f0a2321b
 rules:
 - MATCH,3B 其他家宽硬骨头(链式)
