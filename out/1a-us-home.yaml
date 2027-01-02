@@ -112,19 +112,6 @@ proxies:
   type: vless
   udp: true
   uuid: 63638584-4792-444d-9ead-685b554a43b7
-- name: US | US 🇺🇸 | @Raydikalx | C38834
-  type: vless
-  server: 38.189.62.62
-  port: 443
-  uuid: 129d2744-ba0e-4d71-89bf-fd25bdbe1abb
-  network: tcp
-  tls: true
-  servername: www.nvidia.com
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 6BhtqrguCQnV4QSM176rTDAqcqgboIngiwhHY0YArmg
-    short-id: ce8ab04b
 - name: US | US 🇺🇸 | @Raydikalx | 68D20C
   type: vless
   server: 192.204.39.35
@@ -138,32 +125,64 @@ proxies:
   reality-opts:
     public-key: 2qI9UnDWuu_nPLZ-00Amu-Kj4eWK5wvL19p96HWMUT4
     short-id: 24aec0f90c10846c
-- name: US | US 🇺🇸 | @Raydikalx | 2C2E2A
+- name: US | US 🇺🇸 | @Raydikalx | CBBDD3
   type: vless
-  server: 38.244.25.89
+  server: 192.220.35.23
   port: 443
-  uuid: 96acd1f8-8225-4694-82ec-7018285c800d
+  uuid: 7f23e991-37ac-4714-9abb-e5b1bf8b1161
+  network: tcp
+  tls: true
+  servername: www.apple.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: eqsVdvVdKt-E9SrP8jPaQSVE6f0oPYjNJWTxKGkXPRI
+    short-id: 6eb42a46a2e0564e
+- name: US | US 🇺🇸 | @Raydikalx | AB85C9
+  type: ss
+  server: 216.36.111.121
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: tQGA5RwJU3pc2WK3
+- name: US | US 🇺🇸 | @Raydikalx | C38834
+  type: vless
+  server: 38.189.62.62
+  port: 443
+  uuid: 129d2744-ba0e-4d71-89bf-fd25bdbe1abb
+  network: tcp
+  tls: true
+  servername: www.nvidia.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 6BhtqrguCQnV4QSM176rTDAqcqgboIngiwhHY0YArmg
+    short-id: ce8ab04b
+- name: US | US 🇺🇸 | @Raydikalx | E41E8B
+  type: vless
+  server: 216.167.91.169
+  port: 443
+  uuid: 31c94baf-cd77-41e0-b170-f1de6ae3d15c
+  network: tcp
+  tls: true
+  servername: www.microsoft.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: BwbIjnL51uMHllelEScL3Z3ElRhF9p5y-yD61OQ-lVU
+    short-id: d6cd640b1c990d5a
+- name: US | US 🇺🇸 | @Raydikalx | 74EE83
+  type: vless
+  server: 154.44.15.208
+  port: 443
+  uuid: db78b498-f9c7-4190-a895-21a3197723b4
   network: tcp
   tls: true
   servername: www.cloudflare.com
   flow: xtls-rprx-vision
   client-fingerprint: firefox
   reality-opts:
-    public-key: etu3nw9EUlN4zZNQUy_S6e6SWH0XboXoCPIq_XLnwn8
-    short-id: 4786fc78d7727096
-- name: US | US 🇺🇸 | @Raydikalx | 75D0E6
-  type: vless
-  server: 38.246.235.82
-  port: 2053
-  uuid: 8e034402-8c46-486f-97fd-51d90b1e1fdd
-  network: tcp
-  tls: true
-  servername: www.microsoft.com
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: W43MrIotT8mjxafOuCParPf_eScQl4yBhHLo7eYhFVE
-    short-id: f8296be629de3832
+    public-key: Zy4W-dPKKCHqmJaeUle4eS6WaZnomDmBG7oWM7HvQhw
+    short-id: b2d63da4e7162433
 - cipher: aes-256-gcm
   name: US | shadowsocks-2178649001
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -171,12 +190,12 @@ proxies:
   server: 140.150.199.18
   type: ss
   udp: true
-- name: US | [525ms] 🇺🇸US_434|1.1MB/s|F003-260618 [e595831314
+- name: US | [3834ms] 🇺🇸US_697|1.2MB/s|A004-260618 [5e40972e0
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 23.175.145.150
-  sub_tag: F003-260618
+  server: 140.150.199.42
+  sub_tag: A004-260618
   type: ss
   udp: true
 - name: US | 🇺🇸US_972|1.1MB/s|A004-260618 [00212c77f2b7]
@@ -185,6 +204,21 @@ proxies:
   network: tcp
   port: 1270
   server: 140.150.199.50
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: US | 🇺🇸US_898|1.1MB/s|A004-260618 [1814c54475d8]
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 140.150.199.18
   skip-cert-verify: false
   sub_tag: A004-260618
   tls: true
@@ -207,12 +241,15 @@ proxy-groups:
   - US | vless-2207670799
   - US | shadowsocks-2233462806
   - US | vless-2233474130
-  - US | US 🇺🇸 | @Raydikalx | C38834
   - US | US 🇺🇸 | @Raydikalx | 68D20C
-  - US | US 🇺🇸 | @Raydikalx | 2C2E2A
-  - US | US 🇺🇸 | @Raydikalx | 75D0E6
+  - US | US 🇺🇸 | @Raydikalx | CBBDD3
+  - US | US 🇺🇸 | @Raydikalx | AB85C9
+  - US | US 🇺🇸 | @Raydikalx | C38834
+  - US | US 🇺🇸 | @Raydikalx | E41E8B
+  - US | US 🇺🇸 | @Raydikalx | 74EE83
   - US | shadowsocks-2178649001
-  - US | [525ms] 🇺🇸US_434|1.1MB/s|F003-260618 [e595831314
+  - US | [3834ms] 🇺🇸US_697|1.2MB/s|A004-260618 [5e40972e0
   - US | 🇺🇸US_972|1.1MB/s|A004-260618 [00212c77f2b7]
+  - US | 🇺🇸US_898|1.1MB/s|A004-260618 [1814c54475d8]
 rules:
 - MATCH,1A 美国家宽+原生
